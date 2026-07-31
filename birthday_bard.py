@@ -248,7 +248,10 @@ def build_birthday_embed(person: dict) -> dict:
 
     note = person.get("note")
     if note:
-        description += f"\n\n> {note}"
+        # Discord blockquotes only span one line, so prefix each line.
+        quoted = "\n".join(f"> {line}" if line.strip() else ">"
+                           for line in str(note).split("\n"))
+        description += f"\n\n{quoted}"
 
     description += f"\n\n{closer}"
 
