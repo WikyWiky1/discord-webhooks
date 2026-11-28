@@ -1,6 +1,5 @@
 {
  "ids": [
-  "CBMia0FVX3lxTFB4LVVqbXJwVzJQaXUxaWtoQWhDeGFOTUtmcnY0ZHpIbEJ4UHRSbzZ5ZHIyV05yc2M2c2JNdjYwTmRETHZUbnBIRUx3Z29jdlZoWTllaHpmWWVvWll2RVhwZUxjRDNGVHloTlRv",
   "CBMiqwFBVV95cUxPcVNvY0lPbFp1SlNTR1BlbUstUy1iMUtZcGJzSTBxLXVBdEpWajhoT0RuWklLUkxfM1dFd1pWLVJxMnlaQzFnQzVyMUJEVC1sbVJGbmJTd2p5RGhNaldxbkNicjBvNWJ4dXoxS3RobzN6NTRzeDM5TV9fME1FTTJWM1JaNVNvM0JsSGRXTWQ1TG03MmlGZU43TVJyS1NHT0xGRWRpXy1ETkx1Q1E",
   "https://www.bbc.co.uk/news/articles/c9j346xg0mkvo#1",
   "CBMie0FVX3lxTFAxcWNjUUxuZ2lvM29QWUdBcWpkZGdCaUpLSkJRT3pXbzNUcTh6ajFTN0d1NmpHTlN6d2p0TlNfRElGZV9ZTnR2SHdabGNxQ3FqUkMtN2N1LXppRmlxNGRlTHozQ0YxY3BqNnNNRGtaYUppX1ZyMjJVdkhiYw",
@@ -799,15 +798,10 @@
   "CBMisAFBVV95cUxNbEN2eWpEYnUtZ2NrX1RpUU8xRGc1ckpRQzBhdElncEpiLTNZeGFLeVlwUS10Y2p4eEdKYW5IWXFsQ0c4cHlkckxVM09qVW1tcURfRW9xYmg5b3U4dkpkRmEzZU5KMDVld29ycjM3Rms2aTFqcnVFUDJXM3JsZ0ZxNW5VcXJfQUhPT05mQm13SDNFcWFsdjZZLXFlUkFudEJxN0NScjdmbWxHUFE1bGpOcA",
   "https://www.bbc.co.uk/news/articles/cm752q30q5leo#0",
   "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
-  "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa"
+  "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa",
+  "CBMiqgFBVV95cUxPYzUtYTV6X3Q4bmhGV2JuaFZmSHd4aVk3OHp5SzB2VVgxalZBbk1TdHVuZ0dJcVh1endGSm9Sd0xoZDI0M2t5R0VlOF84clp1UzMzQ044OXFjWVVSOF9uOEJWMmk2Y3hTS0VJZlh0cnpsakJkMUFyWmMxSXdhRXYyYW93dG5FdllHSG1RRFEyTU85Y0ZuUU93ZTM5djhRNlhJT3IwRTZmNzNmQQ"
  ],
  "posts": [
-  {
-   "fp": "conditions confessed detailing dispute doctor living named police shooting suspect",
-   "title": "Doctor named as DC gym shooting suspect confessed, detailing dispute over living conditions, police say",
-   "source": "Guardian World",
-   "at": "2026-11-13T15:39:46.022517+00:00"
-  },
   {
    "fp": "attack bahrain claims downs drones iran iranian military radar strike",
    "title": "US military downs 2 Iranian attack drones as Iran claims a strike on a US radar in Bahrain",
@@ -3201,10 +3195,15 @@
    "title": "EPA finds no elevated lead levels in drinking water following Iowa explosion",
    "source": "Guardian World",
    "at": "2026-11-28T18:37:25.354030+00:00"
+  },
+  {
+   "fp": "125m alexander finally isak liverpool paid showing",
+   "title": "Alexander Isak is finally showing why Liverpool paid \u00a3125m for him",
+   "source": "Telegraph",
+   "at": "2026-11-28T18:44:01.964018+00:00"
   }
  ],
  "titles": [
-  "conditions confessed detailing dispute doctor living named police shooting suspect",
   "attack bahrain claims downs drones iran iranian military radar strike",
   "ahead discoveries helps hidden maths notebooks time transformed unlock",
   "been congress cortez ocasio republicans returned since stevens",
@@ -3603,6 +3602,7 @@
   "across downs drones killed least near number record reported russia ukraine",
   "dozens killed military myanmar school strikes venue wedding",
   "attack confirms cyber department pensions systems work",
-  "drinking elevated explosion finds following iowa lead levels water"
+  "drinking elevated explosion finds following iowa lead levels water",
+  "125m alexander finally isak liverpool paid showing"
  ]
 }
