@@ -1,7 +1,5 @@
 {
  "ids": [
-  "CBMiqwFBVV95cUxPcVNvY0lPbFp1SlNTR1BlbUstUy1iMUtZcGJzSTBxLXVBdEpWajhoT0RuWklLUkxfM1dFd1pWLVJxMnlaQzFnQzVyMUJEVC1sbVJGbmJTd2p5RGhNaldxbkNicjBvNWJ4dXoxS3RobzN6NTRzeDM5TV9fME1FTTJWM1JaNVNvM0JsSGRXTWQ1TG03MmlGZU43TVJyS1NHT0xGRWRpXy1ETkx1Q1E",
-  "https://www.bbc.co.uk/news/articles/c9j346xg0mkvo#1",
   "CBMie0FVX3lxTFAxcWNjUUxuZ2lvM29QWUdBcWpkZGdCaUpLSkJRT3pXbzNUcTh6ajFTN0d1NmpHTlN6d2p0TlNfRElGZV9ZTnR2SHdabGNxQ3FqUkMtN2N1LXppRmlxNGRlTHozQ0YxY3BqNnNNRGtaYUppX1ZyMjJVdkhiYw",
   "https://news.sky.com/story/british-troops-will-be-allowed-to-fire-back-at-russian-forces-if-attacked-in-mission-13607272",
   "https://nypost.com/?post_type=article&p=41646957",
@@ -799,21 +797,11 @@
   "https://www.bbc.co.uk/news/articles/cm752q30q5leo#0",
   "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
   "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa",
-  "CBMiqgFBVV95cUxPYzUtYTV6X3Q4bmhGV2JuaFZmSHd4aVk3OHp5SzB2VVgxalZBbk1TdHVuZ0dJcVh1endGSm9Sd0xoZDI0M2t5R0VlOF84clp1UzMzQ044OXFjWVVSOF9uOEJWMmk2Y3hTS0VJZlh0cnpsakJkMUFyWmMxSXdhRXYyYW93dG5FdllHSG1RRFEyTU85Y0ZuUU93ZTM5djhRNlhJT3IwRTZmNzNmQQ"
+  "CBMiqgFBVV95cUxPYzUtYTV6X3Q4bmhGV2JuaFZmSHd4aVk3OHp5SzB2VVgxalZBbk1TdHVuZ0dJcVh1endGSm9Sd0xoZDI0M2t5R0VlOF84clp1UzMzQ044OXFjWVVSOF9uOEJWMmk2Y3hTS0VJZlh0cnpsakJkMUFyWmMxSXdhRXYyYW93dG5FdllHSG1RRFEyTU85Y0ZuUU93ZTM5djhRNlhJT3IwRTZmNzNmQQ",
+  "https://thehill.com/?p=6246287",
+  "https://thehill.com/?p=6246205"
  ],
  "posts": [
-  {
-   "fp": "attack bahrain claims downs drones iran iranian military radar strike",
-   "title": "US military downs 2 Iranian attack drones as Iran claims a strike on a US radar in Bahrain",
-   "source": "AP",
-   "at": "2026-11-13T15:39:47.697615+00:00"
-  },
-  {
-   "fp": "ahead discoveries helps hidden maths notebooks time transformed unlock",
-   "title": "\u2018Ahead of his time\u2019: AI helps unlock discoveries hidden in notebooks of man who transformed maths",
-   "source": "Guardian World",
-   "at": "2026-11-13T18:26:57.915737+00:00"
-  },
   {
    "fp": "been congress cortez ocasio republicans returned since stevens",
    "title": "Ocasio Cortez: Stevens has 'been with the Republicans' since Congress returned",
@@ -3201,11 +3189,21 @@
    "title": "Alexander Isak is finally showing why Liverpool paid \u00a3125m for him",
    "source": "Telegraph",
    "at": "2026-11-28T18:44:01.964018+00:00"
+  },
+  {
+   "fp": "business capitol congress gaveling hill huang preview return rocks shows sunday unfinished",
+   "title": "Sunday Shows preview: Huang's return rocks Capitol Hill; Congress has unfinished business before gaveling out",
+   "source": "The Hill",
+   "at": "2026-11-28T23:24:43.447042+00:00"
+  },
+  {
+   "fp": "computing expressed google interest musk power renting spacex",
+   "title": "Musk says Google has 'expressed interest' in renting more AI computing power from SpaceX",
+   "source": "The Hill",
+   "at": "2026-11-28T23:24:45.181432+00:00"
   }
  ],
  "titles": [
-  "attack bahrain claims downs drones iran iranian military radar strike",
-  "ahead discoveries helps hidden maths notebooks time transformed unlock",
   "been congress cortez ocasio republicans returned since stevens",
   "2028 challenge chris gains hollen leadership live politics presidential rules senate support take",
   "15th achieve flight launch round seeking spacex starship trip unprecedented",
@@ -3603,6 +3601,8 @@
   "dozens killed military myanmar school strikes venue wedding",
   "attack confirms cyber department pensions systems work",
   "drinking elevated explosion finds following iowa lead levels water",
-  "125m alexander finally isak liverpool paid showing"
+  "125m alexander finally isak liverpool paid showing",
+  "business capitol congress gaveling hill huang preview return rocks shows sunday unfinished",
+  "computing expressed google interest musk power renting spacex"
  ]
 }
