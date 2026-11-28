@@ -1,6 +1,5 @@
 {
  "ids": [
-  "CBMie0FVX3lxTFAxcWNjUUxuZ2lvM29QWUdBcWpkZGdCaUpLSkJRT3pXbzNUcTh6ajFTN0d1NmpHTlN6d2p0TlNfRElGZV9ZTnR2SHdabGNxQ3FqUkMtN2N1LXppRmlxNGRlTHozQ0YxY3BqNnNNRGtaYUppX1ZyMjJVdkhiYw",
   "https://news.sky.com/story/british-troops-will-be-allowed-to-fire-back-at-russian-forces-if-attacked-in-mission-13607272",
   "https://nypost.com/?post_type=article&p=41646957",
   "https://www.washingtonexaminer.com/?p=4789114",
@@ -799,15 +798,10 @@
   "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa",
   "CBMiqgFBVV95cUxPYzUtYTV6X3Q4bmhGV2JuaFZmSHd4aVk3OHp5SzB2VVgxalZBbk1TdHVuZ0dJcVh1endGSm9Sd0xoZDI0M2t5R0VlOF84clp1UzMzQ044OXFjWVVSOF9uOEJWMmk2Y3hTS0VJZlh0cnpsakJkMUFyWmMxSXdhRXYyYW93dG5FdllHSG1RRFEyTU85Y0ZuUU93ZTM5djhRNlhJT3IwRTZmNzNmQQ",
   "https://thehill.com/?p=6246287",
-  "https://thehill.com/?p=6246205"
+  "https://thehill.com/?p=6246205",
+  "CBMivAFBVV95cUxQa1hJRFd3OHFRdXN1VlluNVQ3MEFpbElTbl9hQzIxdjltcFIwU1JKdTY0S1EtVXItb1JVc2x4ZHRvcDAzQU94OWZFZjc3cUVhd29vMTF6UjUtcUdEem5uVHlJRjVmTzBsWEpWMHZqQXJmMEcxTjlxbkNyWFhraXhFejgwTmZzM2ltRFdaOFNwWWtYRVVNOWpxTTlhWk1DWFp5UVlHYXR0MWRoYWFzM2t6RjF3Y0hTWGttTE5uVg"
  ],
  "posts": [
-  {
-   "fp": "been congress cortez ocasio republicans returned since stevens",
-   "title": "Ocasio Cortez: Stevens has 'been with the Republicans' since Congress returned",
-   "source": "The Hill",
-   "at": "2026-11-13T21:12:45.104428+00:00"
-  },
   {
    "fp": "2028 challenge chris gains hollen leadership live politics presidential rules senate support take",
    "title": "Chris Van Hollen rules out 2028 presidential bid as his challenge to take Senate leadership gains support \u2013 US politics live",
@@ -3201,10 +3195,15 @@
    "title": "Musk says Google has 'expressed interest' in renting more AI computing power from SpaceX",
    "source": "The Hill",
    "at": "2026-11-28T23:24:45.181432+00:00"
+  },
+  {
+   "fp": "attack australia award beach bondi bravery hero highest receives",
+   "title": "Bondi Beach attack hero receives Australia's highest bravery award",
+   "source": "Reuters",
+   "at": "2026-11-28T23:58:47.221816+00:00"
   }
  ],
  "titles": [
-  "been congress cortez ocasio republicans returned since stevens",
   "2028 challenge chris gains hollen leadership live politics presidential rules senate support take",
   "15th achieve flight launch round seeking spacex starship trip unprecedented",
   "2028 abolish calls filibuster hollen house rules senate white",
@@ -3603,6 +3602,7 @@
   "drinking elevated explosion finds following iowa lead levels water",
   "125m alexander finally isak liverpool paid showing",
   "business capitol congress gaveling hill huang preview return rocks shows sunday unfinished",
-  "computing expressed google interest musk power renting spacex"
+  "computing expressed google interest musk power renting spacex",
+  "attack australia award beach bondi bravery hero highest receives"
  ]
 }
