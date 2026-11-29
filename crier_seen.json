@@ -1,9 +1,5 @@
 {
  "ids": [
-  "CBMiqgFBVV95cUxNQ3B3LXRPWGNKYUZLNnRtQUNsaGwtSjFKdlVoSTRCNVljN1ZrTnNfckw1ZTVxYmpiU09Wbmlmc3BDdkgwZ0N0ZWxhNF95d0RXY09UZFdNZXl3ZE9VaXFxQTRXajB5X25FM1MxdnpYY1BWX3RIOWlDRmxlck5jeEVnUGtUTVg1ckRHUkFxdlBxaGtGX2lCN3pHWUxJUU03dGMwdGg0LXI3bzEtUQ",
-  "CBMiogFBVV95cUxPb0VlcDd4VEtEWWtPYUNnck5rekRyWlBCQmc5ZW9odGVWVDlLdDN3NlZzZHRuMXk5TDZ5YjY4QmpKc3RZc2RaTkVGc3hEbEIxb2c4aFRhNGhPM0gtSlRsaDM1Y2V3RWYwbXBVTjVBYlU5TnhLU0hiLVpfTldKbXg3UDZxbzEwMEppSEN0YzM1SDlrb0xETjMzWEtqSnNlMUhUSFE",
-  "https://www.washingtonexaminer.com/?p=4789808",
-  "https://www.bbc.co.uk/news/articles/c6wydqd4yxdyo#0",
   "https://thehill.com/?p=6194080",
   "https://nypost.com/?post_type=article&p=41656299",
   "https://thehill.com/?p=6193654/",
@@ -799,33 +795,13 @@
   "https://thehill.com/?p=6243190",
   "https://www.washingtonexaminer.com/?p=4817076",
   "https://nypost.com/?post_type=article&p=42215348",
-  "CBMiswFBVV95cUxNbkpTaDFMYlVwOUVJdnNVZXV0QXA2RGcwRWVJU1dtNDVCSzJNakp2WmJWNE4xQlNaTERRTkxHSE45TENBalZ1NWJ1WDZ2Z3lXMWN6dzV0SXRoLThKNGJUVkhielBidGRKbnFBdks1YjNhdkhCZGpUVVlVQm5HVFhlZF8taDc4b3cwYjhHd2lNeGp4LXh5U2J5THBQR09TdEVkbndXMDVHaTBWZXg3bkJLN0VSdw"
+  "CBMiswFBVV95cUxNbkpTaDFMYlVwOUVJdnNVZXV0QXA2RGcwRWVJU1dtNDVCSzJNakp2WmJWNE4xQlNaTERRTkxHSE45TENBalZ1NWJ1WDZ2Z3lXMWN6dzV0SXRoLThKNGJUVkhielBidGRKbnFBdks1YjNhdkhCZGpUVVlVQm5HVFhlZF8taDc4b3cwYjhHd2lNeGp4LXh5U2J5THBQR09TdEVkbndXMDVHaTBWZXg3bkJLN0VSdw",
+  "https://thehill.com/?p=6244314",
+  "CBMijgFBVV95cUxQc0JBV2ZLaGJCZGZONHM4WlBnMTlXeGlIeUQzeVhCdmZEVWltRXFzb2MzY2NKU1ViMFBEVnVyWHAzWmdBRTQ1SXdjX19FdldLQi1mSDVyX0xhLVhiVC10NGRPeUJaNVVrYkFaUl9wWVQ0djAzREM2WTd5YW5Nc1ppbEQ5WlJ4Q1h1Sy1xQm5R",
+  "CBMiogFBVV95cUxQS2N0aU1tVTRtaEgwbVRIOWp2VmZoa0ZQYjQxVW1PRUoyczJHNVVoVElkSERWM2tsNF9Cdm1aYkRlOFNkTG16cXpTdjV3Y2JTQUFkclQ5RGwzd0J0Sm9QNjhqWGVwUmFOMktyUTFzS3lYS2pmOHppNW5Nd3Z3NEtua1o4QW1ja3REcGFDR09kSUc1d3ROSUl6Nk9jU1lVazhpOWc",
+  "https://thehill.com/?p=6247269"
  ],
  "posts": [
-  {
-   "fp": "450k brooklyn building collapsed deadbeat debt notorious owes owner slumlord",
-   "title": "Owner of collapsed Brooklyn building is a notorious slumlord, tax deadbeat who owes $450K debt",
-   "source": "New York Post",
-   "at": "2026-11-14T15:18:37.322542+00:00"
-  },
-  {
-   "fp": "bomb ethanol evacuation forces illinois investigates plant",
-   "title": "Illinois ethanol plant bomb forces evacuation as FBI investigates",
-   "source": "Washington Examiner",
-   "at": "2026-11-14T15:18:38.943891+00:00"
-  },
-  {
-   "fp": "charged driver field kansas killed napping soccer sped truck whose",
-   "title": "Napping Kansas driver whose truck sped on to soccer field and killed two won\u2019t be charged",
-   "source": "Guardian World",
-   "at": "2026-11-14T15:18:40.606285+00:00"
-  },
-  {
-   "fp": "drone gaza israeli kills mideast news other palestinians strike",
-   "title": "Israeli drone strike kills 2 Palestinians in Gaza, and other Mideast news",
-   "source": "AP",
-   "at": "2026-11-14T15:18:42.320544+00:00"
-  },
   {
    "fp": "bomb ethanol evacuations found illinois plant prompting",
    "title": "Bomb found at Illinois ethanol plant, prompting evacuations",
@@ -3201,13 +3177,33 @@
    "title": "New Zealand build strong lead in second test after Jurel's defiant half-century for India",
    "source": "Reuters",
    "at": "2026-11-29T19:04:52.834362+00:00"
+  },
+  {
+   "fp": "break congress deadline hill nvidia returns shutdown spotlight week",
+   "title": "This week on the Hill: Congress returns from break with shutdown deadline, Nvidia CEO in spotlight",
+   "source": "The Hill",
+   "at": "2026-11-29T22:24:16.448819+00:00"
+  },
+  {
+   "fp": "hurricane notable opinion quotable season wasn",
+   "title": "Opinion | Notable & Quotable: The Hurricane Season That Wasn\u2019t",
+   "source": "WSJ",
+   "at": "2026-11-29T22:24:18.147235+00:00"
+  },
+  {
+   "fp": "cold dayton memphis shooting upends",
+   "title": "Dayton upends cold-shooting No. 24 Memphis",
+   "source": "Reuters",
+   "at": "2026-11-29T22:24:19.975737+00:00"
+  },
+  {
+   "fp": "attack false iran labels patently report spacex starlink using",
+   "title": "SpaceX labels report of Iran using Starlink to attack US 'patently false'",
+   "source": "The Hill",
+   "at": "2026-11-29T22:24:21.814182+00:00"
   }
  ],
  "titles": [
-  "450k brooklyn building collapsed deadbeat debt notorious owes owner slumlord",
-  "bomb ethanol evacuation forces illinois investigates plant",
-  "charged driver field kansas killed napping soccer sped truck whose",
-  "drone gaza israeli kills mideast news other palestinians strike",
   "bomb ethanol evacuations found illinois plant prompting",
   "closes distance interstellar light nasa record space voyager",
   "alaska declares democrat mary nears peltola race senate victory",
@@ -3603,6 +3599,10 @@
   "callisto china jupiter mission moon shooting",
   "breaking deadlock eisenkot government hold hopes netanyahu talks unity",
   "attack attempted found guilty high murders schizophrenic speed stabbing train",
-  "build century defiant half india jurel lead second strong test zealand"
+  "build century defiant half india jurel lead second strong test zealand",
+  "break congress deadline hill nvidia returns shutdown spotlight week",
+  "hurricane notable opinion quotable season wasn",
+  "cold dayton memphis shooting upends",
+  "attack false iran labels patently report spacex starlink using"
  ]
 }
