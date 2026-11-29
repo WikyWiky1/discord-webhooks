@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.theguardian.com/us-news/live/2026/nov/03/midterm-elections-live-updates-voting",
   "CBMiqgFBVV95cUxNQ3B3LXRPWGNKYUZLNnRtQUNsaGwtSjFKdlVoSTRCNVljN1ZrTnNfckw1ZTVxYmpiU09Wbmlmc3BDdkgwZ0N0ZWxhNF95d0RXY09UZFdNZXl3ZE9VaXFxQTRXajB5X25FM1MxdnpYY1BWX3RIOWlDRmxlck5jeEVnUGtUTVg1ckRHUkFxdlBxaGtGX2lCN3pHWUxJUU03dGMwdGg0LXI3bzEtUQ",
   "CBMiogFBVV95cUxPb0VlcDd4VEtEWWtPYUNnck5rekRyWlBCQmc5ZW9odGVWVDlLdDN3NlZzZHRuMXk5TDZ5YjY4QmpKc3RZc2RaTkVGc3hEbEIxb2c4aFRhNGhPM0gtSlRsaDM1Y2V3RWYwbXBVTjVBYlU5TnhLU0hiLVpfTldKbXg3UDZxbzEwMEppSEN0YzM1SDlrb0xETjMzWEtqSnNlMUhUSFE",
   "https://www.washingtonexaminer.com/?p=4789808",
@@ -799,15 +798,10 @@
   "CBMixwFBVV95cUxPMlR4dWVndlhrR3o0OVZzQ0VsVlhZZjB0RXQydC16Ym1fMTU5bnZBUVByQ1dsVzA2WVN4dHB2NkpFaHIzb3pydEM3NU9nZmR3Ql9wMWRhVDdFUGE5cTRBU3NpakZHa0R2dDFFdE9yNF9fM1psaGppWGloMm9rSnRhalZqazlzTUR4dVhLLVFvcjU1ams1ZjhzWDI0MUwwa05seDE5djVBcWg3SzVyZ3U1emZjTG1jelBkQmxaZnhRbHN3SzI0VU44",
   "https://thehill.com/?p=6243190",
   "https://www.washingtonexaminer.com/?p=4817076",
-  "https://nypost.com/?post_type=article&p=42215348"
+  "https://nypost.com/?post_type=article&p=42215348",
+  "CBMiswFBVV95cUxNbkpTaDFMYlVwOUVJdnNVZXV0QXA2RGcwRWVJU1dtNDVCSzJNakp2WmJWNE4xQlNaTERRTkxHSE45TENBalZ1NWJ1WDZ2Z3lXMWN6dzV0SXRoLThKNGJUVkhielBidGRKbnFBdks1YjNhdkhCZGpUVVlVQm5HVFhlZF8taDc4b3cwYjhHd2lNeGp4LXh5U2J5THBQR09TdEVkbndXMDVHaTBWZXg3bkJLN0VSdw"
  ],
  "posts": [
-  {
-   "fp": "2026 election michigan midterm results",
-   "title": "2026 Michigan Midterm Election Results",
-   "source": "AP",
-   "at": "2026-11-14T13:01:50.641960+00:00"
-  },
   {
    "fp": "450k brooklyn building collapsed deadbeat debt notorious owes owner slumlord",
    "title": "Owner of collapsed Brooklyn building is a notorious slumlord, tax deadbeat who owes $450K debt",
@@ -3201,10 +3195,15 @@
    "title": "Schizophrenic man found guilty of 14 attempted murders in stabbing attack on high-speed train",
    "source": "New York Post",
    "at": "2026-11-29T15:42:22.481352+00:00"
+  },
+  {
+   "fp": "build century defiant half india jurel lead second strong test zealand",
+   "title": "New Zealand build strong lead in second test after Jurel's defiant half-century for India",
+   "source": "Reuters",
+   "at": "2026-11-29T19:04:52.834362+00:00"
   }
  ],
  "titles": [
-  "2026 election michigan midterm results",
   "450k brooklyn building collapsed deadbeat debt notorious owes owner slumlord",
   "bomb ethanol evacuation forces illinois investigates plant",
   "charged driver field kansas killed napping soccer sped truck whose",
@@ -3603,6 +3602,7 @@
   "attack cassation church court deadly death jordan perpetrators sentences upholds",
   "callisto china jupiter mission moon shooting",
   "breaking deadlock eisenkot government hold hopes netanyahu talks unity",
-  "attack attempted found guilty high murders schizophrenic speed stabbing train"
+  "attack attempted found guilty high murders schizophrenic speed stabbing train",
+  "build century defiant half india jurel lead second strong test zealand"
  ]
 }
