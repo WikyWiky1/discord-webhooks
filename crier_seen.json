@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.npr.org/2026/11/04/g-s1-151833/2026-midterms-chuck-schumer-senate-democrats",
   "https://www.bbc.co.uk/news/articles/c98rz6penv86o#0",
   "https://nypost.com/?post_type=article&p=41681064",
   "https://thehill.com/?p=6199307",
@@ -799,15 +798,10 @@
   "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
   "https://www.theguardian.com/australia-news/2026/dec/01/greens-support-labor-eu-trade-deal",
   "CBMihAFBVV95cUxQakdCRzJSbmtkOUVZa3ZvQ1o1SW5iT2ZFUFBwVWNjaFNNLVhONzFtUVNXR19OS2w2OGJLZlNiVnA3X0ZNdDZuellvUEVudXZIQ1NOaWowOVh4TFhDTER0YnFjMnhSTk80dDJ4UHc0VFFfeUg4U3JsTUdPcGwwd1BDbjdoSy0",
-  "https://thehill.com/?p=6249353"
+  "https://thehill.com/?p=6249353",
+  "https://www.bbc.co.uk/news/articles/c6vg2vw4mee9o#1"
  ],
  "posts": [
-  {
-   "fp": "business hill house race recess senate week wrap",
-   "title": "This week on The Hill: House and Senate race to wrap up business before recess",
-   "source": "The Hill",
-   "at": "2026-11-15T18:31:24.945527+00:00"
-  },
   {
    "fp": "congress duffy funding ground lack pins stop",
    "title": "Duffy pins ground stop on Congress's lack of funding",
@@ -3201,10 +3195,15 @@
    "title": "Anthropic CEO outlines 5 principles for AI legislation",
    "source": "The Hill",
    "at": "2026-11-30T21:59:56.981849+00:00"
+  },
+  {
+   "fp": "plant protects rare scientist years",
+   "title": "Scientist, 100, protects rare plant 70 years on",
+   "source": "BBC Science",
+   "at": "2026-11-30T23:58:24.981134+00:00"
   }
  ],
  "titles": [
-  "business hill house race recess senate week wrap",
   "congress duffy funding ground lack pins stop",
   "blames congress duffy flight presidents prior sean secretary stoppage transportation",
   "cuba many marabana marathon protest sanctions thousands",
@@ -3603,6 +3602,7 @@
   "congress history identical making other replacing twins",
   "back bloc deal decade greens labor talks trade trading",
   "2027 across ahead cheer election elections europe leaders look results right spain",
-  "anthropic legislation outlines principles"
+  "anthropic legislation outlines principles",
+  "plant protects rare scientist years"
  ]
 }
