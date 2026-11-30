@@ -1,11 +1,5 @@
 {
  "ids": [
-  "CBMixgFBVV95cUxPSHY1TlZBQVBfQnRoa1RwSjFtWmdBdWMtR1Y4UEdVMlp2MzZMVmo4dVJkc1g5NEgweFU4bmkxdGtEem5XQ1c5VW5EamNIXzdURExVYUVpSzlIY01IWkItRHNSZW1SMnNhVVNCSGhDd3VjZnNJM1E5QTZvSXpyd18tVzdIZ2c4M3d4YXNFWUJaYV95YjF0RWlRTHQ3dW1ucFYxWUlfWjlrQmpUU055NzhQQlplcTNCVkxWYURMeGg2Qnk5RGk4SGc",
-  "CBMieEFVX3lxTE1DeXhyZ05CWkt2R0llZ2Z6OTFCWk9JYlVBOFB5d0dPSGd4LXlOS05wLTVGN01oLUw5bTQ2VS16U0FVNy0wdDV5emVHZWs0THZ4SDJ6Y2h2ejRiNUhkdm1LSEY5VVYzclpMSTdYUlBRMUNrZDl2ZGZ0SQ",
-  "CBMisAFBVV95cUxQemZtNHA3MndVd0YwZEZjYVZSdXA5NVpnXzhpUnY5Mkp5U2lBTnBtNEV6dVB0LUJZVXBDV2lUNnNHbTczNWFVVEtXUVhFdlUxdm5sOWl6U0JFMjhGXzgzQ19GNXdrNUVJMlB4czlkenlNOUctMGllMmFLRTJrVXl0T1hoQ1ZUcmI4N0xxU18wTEhuQUNHYm5mNFhNc0pVRjJqY0s0clotUW42czd0TTRCNw",
-  "https://thehill.com/?p=6198799",
-  "CBMiYkFVX3lxTE9zdU5tQ0k4c0Myc3B2Y2FxZ3Y2WDZrb2FGcjNGQURWUTdTY1BBYnNfNG40WklVZmJfN09NeHRTMktJQlIzSHNxZU02RUpiRFZiWmZCMzhJZmQwdmwyVk00ZGhR",
-  "CBMioAFBVV95cUxQbWpBY1VHMFd5a2tJXzM1RFFFQTl5Y09aVDgza095UkJKVzNnQ3F4VW1pMzBEazJKMGhlS21zUEdCLXJPOVhWdXRnZmlLRHliMDdqYmt2b2ZWYk5FeW85VnBSalpRd1E5b3BVSUZDU2VLMUNiQm41YWw1SUgxV2dWaUFZUkI2MllhY0Z5ZkZHcWNuQmdCaHBKbVRhck1meTRz",
   "https://www.npr.org/2026/11/04/g-s1-151833/2026-midterms-chuck-schumer-senate-democrats",
   "https://www.bbc.co.uk/news/articles/c98rz6penv86o#0",
   "https://nypost.com/?post_type=article&p=41681064",
@@ -799,45 +793,15 @@
   "https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea",
   "CBMiogFBVV95cUxQSFRSempXeV9KVENsMDl0NUR0WkxYVktXbjVOaWk1RGthWVhrM0RHT0lrM2RNdWgtcFpUR29FZ0R3ZnNZUHRwMWs3SnBOYV9lNGJVQTVJa0dtay1NQ2VSOXN4UjFmWTBTd3pLRjBtandoX0FaUVFxYzR5YlN2bnphcF9uWXBWZWF2d3JnVGRjd1o1ODVuWUFrcFQzenlfem5DQ2c",
   "https://nypost.com/?post_type=article&p=42238884",
-  "CBMiwwFBVV95cUxOLTdqWERqa2ZrNE9adjNtMGg0WnY5ZzFuOENPVUNDdTFGeVdhY0lWWVQxRUkxc3AyUmlrT3RlMzduMVh2RHM1eXNJRnNQTDFTb1psNjFYTlNQcFZsVGJidklXM1luLUdveEktMGVEUmdLbzVUVTNseHRZckhWZGtrdUFQMklxVllEQXhTYnpxUUp4LURIVmNuSHpPZU1lc09aRll4bTIyRDVhZ2NFa3pfODM5QVlmaUJaOEQ5SmJoWUJlRXM"
+  "CBMiwwFBVV95cUxOLTdqWERqa2ZrNE9adjNtMGg0WnY5ZzFuOENPVUNDdTFGeVdhY0lWWVQxRUkxc3AyUmlrT3RlMzduMVh2RHM1eXNJRnNQTDFTb1psNjFYTlNQcFZsVGJidklXM1luLUdveEktMGVEUmdLbzVUVTNseHRZckhWZGtrdUFQMklxVllEQXhTYnpxUUp4LURIVmNuSHpPZU1lc09aRll4bTIyRDVhZ2NFa3pfODM5QVlmaUJaOEQ5SmJoWUJlRXM",
+  "CBMi2wFBVV95cUxQbHUxQVZXb0ZjUmdGMzVIZmxtQkVIUFdYRXhKTE1aZjd0d2VNQVkzNDBCZVhiSU1WZWJCeVZIRzNJSjZIbldRZURlbEhucVpYWktvdHVEcVZLSzFqb2ZCaGdpSzNrc1ZsWElxTEpjdWJtRkZYUkItRXRYaTdORVQ0cXhJbXBBZGhIZEl0YXBxTDNCNkZpMU9VTHlFWENCaWhrNndRLVhhOXBsZ3dxdzdUMVpqMUJVRnRIa25XZjlUMXZnZ19PdGIyNmxieTFkejI2ejFObjYxMjdQalE",
+  "CBMirwFBVV95cUxPRlJmVlBoSVZOT3o1cWxPemdBdWhRWktXZWJLWDFXbTNTSXJvZUpteU93N0RSNmI4MURtUlBPVk1DX3p5dnRaV3oxM3ZrN25KRUpPMnhGWkFMbzVoQWVhTVliZTVmSEZtMGtlc3I2NEUxVTZXOUVNNWhOVXdocFdYVWxwM2NicU41LS1mM01OMTF3SzItYTJWWkFBRFFLclZOSXIyNGM0YngyTlloNlNR",
+  "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
+  "https://www.theguardian.com/australia-news/2026/dec/01/greens-support-labor-eu-trade-deal",
+  "CBMihAFBVV95cUxQakdCRzJSbmtkOUVZa3ZvQ1o1SW5iT2ZFUFBwVWNjaFNNLVhONzFtUVNXR19OS2w2OGJLZlNiVnA3X0ZNdDZuellvUEVudXZIQ1NOaWowOVh4TFhDTER0YnFjMnhSTk80dDJ4UHc0VFFfeUg4U3JsTUdPcGwwd1BDbjdoSy0",
+  "https://thehill.com/?p=6249353"
  ],
  "posts": [
-  {
-   "fp": "canadian cleveland cliffs laid operation recall steel workers",
-   "title": "Cleveland-Cliffs to Recall Laid-Off Workers at Canadian Steel Operation",
-   "source": "WSJ",
-   "at": "2026-11-15T11:58:48.003094+00:00"
-  },
-  {
-   "fp": "church death fatal jordan mass sentenced shooting three",
-   "title": "Three men sentenced to death in Jordan over fatal church mass shooting",
-   "source": "BBC World",
-   "at": "2026-11-15T11:58:49.694432+00:00"
-  },
-  {
-   "fp": "attack church deadly death jordan sentences three",
-   "title": "Jordan sentences three men to death over deadly church attack",
-   "source": "Reuters",
-   "at": "2026-11-15T11:58:51.542456+00:00"
-  },
-  {
-   "fp": "catches huge rocket spacex starship successfully time",
-   "title": "SpaceX successfully catches top of huge Starship rocket for first time",
-   "source": "BBC Science",
-   "at": "2026-11-15T17:37:41.290924+00:00"
-  },
-  {
-   "fp": "opinion policy president success tariff trump",
-   "title": "Opinion | The Success of President Trump\u2019s Tariff Policy",
-   "source": "WSJ",
-   "at": "2026-11-15T18:31:21.430305+00:00"
-  },
-  {
-   "fp": "boasts chris hollen lane leadership open schumer senate take very",
-   "title": "Dem Sen. Chris Van Hollen boasts he has \u2018very open lane\u2019 to take Senate leadership from Schumer",
-   "source": "New York Post",
-   "at": "2026-11-15T18:31:23.229374+00:00"
-  },
   {
    "fp": "business hill house race recess senate week wrap",
    "title": "This week on The Hill: House and Senate race to wrap up business before recess",
@@ -3201,15 +3165,45 @@
    "title": "'I have not killed people': Austria's ex-top diplomat fears being left stateless over Russia ties",
    "source": "Reuters",
    "at": "2026-11-30T14:46:34.708512+00:00"
+  },
+  {
+   "fp": "cancer china drug keytruda late licensed lung rivals stage summit trial",
+   "title": "Summit's China-licensed lung cancer drug rivals Keytruda in late-stage trial",
+   "source": "Reuters",
+   "at": "2026-11-30T21:59:48.098620+00:00"
+  },
+  {
+   "fp": "alphabet ends other rebounding stocks street wall",
+   "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
+   "source": "Reuters",
+   "at": "2026-11-30T21:59:49.860189+00:00"
+  },
+  {
+   "fp": "congress history identical making other replacing twins",
+   "title": "These identical twins are making history, with one replacing the other in Congress",
+   "source": "NPR News",
+   "at": "2026-11-30T21:59:51.691847+00:00"
+  },
+  {
+   "fp": "back bloc deal decade greens labor talks trade trading",
+   "title": "Greens to back Labor\u2019s EU trade deal after a decade of talks with trading bloc",
+   "source": "Guardian World",
+   "at": "2026-11-30T21:59:53.463710+00:00"
+  },
+  {
+   "fp": "2027 across ahead cheer election elections europe leaders look results right spain",
+   "title": "Far-right leaders across Europe cheer results of election in Spain and look ahead to 2027 elections",
+   "source": "AP",
+   "at": "2026-11-30T21:59:55.209780+00:00"
+  },
+  {
+   "fp": "anthropic legislation outlines principles",
+   "title": "Anthropic CEO outlines 5 principles for AI legislation",
+   "source": "The Hill",
+   "at": "2026-11-30T21:59:56.981849+00:00"
   }
  ],
  "titles": [
-  "canadian cleveland cliffs laid operation recall steel workers",
-  "church death fatal jordan mass sentenced shooting three",
-  "attack church deadly death jordan sentences three",
-  "catches huge rocket spacex starship successfully time",
-  "opinion policy president success tariff trump",
-  "boasts chris hollen lane leadership open schumer senate take very",
   "business hill house race recess senate week wrap",
   "congress duffy funding ground lack pins stop",
   "blames congress duffy flight presidents prior sean secretary stoppage transportation",
@@ -3603,6 +3597,12 @@
   "alaska bering earthquake magnitude prompts tsunami warning",
   "election leader loss minister nchez party prime resigns socialist spanish",
   "body following found himself hours kills missing police shootout woman",
-  "austria diplomat fears killed left people russia stateless ties"
+  "austria diplomat fears killed left people russia stateless ties",
+  "cancer china drug keytruda late licensed lung rivals stage summit trial",
+  "alphabet ends other rebounding stocks street wall",
+  "congress history identical making other replacing twins",
+  "back bloc deal decade greens labor talks trade trading",
+  "2027 across ahead cheer election elections europe leaders look results right spain",
+  "anthropic legislation outlines principles"
  ]
 }
