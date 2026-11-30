@@ -1,9 +1,5 @@
 {
  "ids": [
-  "https://www.theguardian.com/world/2026/nov/04/two-australians-dead-in-spain-high-speed-train-crash-ntwnfb",
-  "CBMiYkFVX3lxTE1oOFhNTXZLb2V3OHI1NWJrWmJDbkZ1VzEzWmNhLUhmOHFzVjIxc3ZaQnFrbkdydzd2bFJ4eE4wa05Cb2VqbGRtTXRwOEo4aUpXc2NYQlJrVVlkNUZQdkU1VjVR",
-  "https://www.washingtonexaminer.com/?p=4780192",
-  "https://nypost.com/?post_type=article&p=41661234",
   "https://www.theguardian.com/us-news/live/2026/nov/03/midterm-election-results-live-updates",
   "https://www.theguardian.com/us-news/2026/nov/03/jon-ossoff-mike-collins-georgia-senate",
   "CBMigAFBVV95cUxQenFFdlpfcXMxMDFlazQxQUZ0NF9aUmc1alFaUEExRUJDOTU2anRTUGt5c2syeTRsTXllelZCLUM1dWRNNUZPb3lUNUU5X29pcngwOUVoc1BIMTFELUdhT0RqZFN3ZU4ydThyMjkzT01wQm9peklScm9pMHRKU2p4TQ",
@@ -799,33 +795,13 @@
   "CBMinAFBVV95cUxNY0xwR1ZabHRNa3hfQ3VuNE5RQnQ5SHFsY1RwUU4tY3VodVQzVU5BV2V0T2dvOTlGb0Y4ZXBGeXo1cnBUR1plTDJ0b3JXTkw4aVBUZlRtSnR3OG0taThvNmlfRmJOelBDVERtYnRmekEtdVh0M0pPZEFMN3hWMWFSVl9NaUQ5QU9ieDUtZzhIcFFueUg3S0lybFUwMF8",
   "CBMiugFBVV95cUxQcENObzI3MDh3eEFMSURQZ2FmY18tRzVnQ0d3Y0lfQ2hMVUlCbUEzQjEtWDRuUzBTV1RUZlNpSzNmV2kzem1YZk41T0JzZ0xDdzQxTnZSNkJzY1dfRV80T3VmVnRtVHJjSUZhNEhhM0IzeGM1cnZiSlNuSG1HTzRPSWFPOU4yalRTQ093VUM5Y2dPVzRtVmVPcU51ajFDR0Vialg4VWRNdUg4RXZsWWhMWll3U1BWZ2Z6SXc",
   "https://www.foxnews.com/world/spanish-pm-pedro-sanchez-concedes-defeat-conservatives-secure-majority-parliamentary-election",
-  "https://thehill.com/?p=6247354"
+  "https://thehill.com/?p=6247354",
+  "CBMiwgFBVV95cUxONGFLTFFlYTNxNVRTMERGUHlhVkVmcFExbnpuTDk3YXN3eXBMMHVyazY3ZlJtaTdnU0pBbU5YZlItUW5zVUVHcVZGLWNsTWl3WjFnVkF6aWliTWhHUFZFclo2RDhTZGVCQmhWT1luQTBlVmR4Y2JUcnh2VldySUxBNTI5b0lSR0FqbmRvcGpVb0xMNFhwNzByVnk2TjViVnpYb25LQzBlblI3ZUY5ZnlkSERmR182UFNQT2k4dEZ2Tm1jZw",
+  "CBMisgFBVV95cUxPd0taYkdnbWxuMlYzTlRnWGlKZldtczhrNlpndkdudlA5ZWV1eVcyWVVtMGhObXlPSTVTUkZXSkkwWHFNb3dPUjdXbDc0VjFSN1h2ZVBNUEczamhGMGZwblI3M1FoRVJsaVU0Q1VKS2hXZWdRVkxPMUg0cGZfcHhWT0xhanp1SlE2TTRKbl9rc0lqVHJWZVlCUGF2R2x5bjhuc3pfM3ZFQkh3TzJZa05YV0xB",
+  "https://nypost.com/?post_type=article&p=42224789",
+  "https://nypost.com/?post_type=article&p=42222463"
  ],
  "posts": [
-  {
-   "fp": "alight answers attack desperate family watford woman",
-   "title": "Family of Watford woman set alight \u2018desperate for answers\u2019 after attack",
-   "source": "Guardian World",
-   "at": "2026-11-14T19:58:02.937108+00:00"
-  },
-  {
-   "fp": "bloody breaking fuel hours iran lines long november point protests rationing reaches system",
-   "title": "Iran\u2019s fuel rationing system reaches breaking point with hours-long lines, protests on eve of \u2018Bloody November\u2019",
-   "source": "New York Post",
-   "at": "2026-11-14T23:41:06.652889+00:00"
-  },
-  {
-   "fp": "canada carney deal making possible progress trade trump",
-   "title": "Carney says he's 'making progress' with Trump on possible US-Canada trade deal",
-   "source": "The Hill",
-   "at": "2026-11-15T00:47:29.259072+00:00"
-  },
-  {
-   "fp": "arms captured dramatic launch orbit returns spacex starship",
-   "title": "SpaceX\u2019s Starship returns from orbit and is captured by launch pad arms in a dramatic first",
-   "source": "Washington Examiner",
-   "at": "2026-11-15T00:47:30.939486+00:00"
-  },
   {
    "fp": "acing landing orbit returns reusable rockets spacex starship test",
    "title": "SpaceX Starship returns to landing pad from orbit, acing test for reusable rockets",
@@ -3201,13 +3177,33 @@
    "title": "Moreno calls on Khanna to sell stocks, bonds, equities, business interests 'immediately'",
    "source": "The Hill",
    "at": "2026-11-29T23:44:20.456694+00:00"
+  },
+  {
+   "fp": "alaska earthquake issued magnitude near strikes tsunami warning",
+   "title": "Earthquake of magnitude 7.5 strikes near Alaska, tsunami warning issued",
+   "source": "Reuters",
+   "at": "2026-11-30T03:40:31.986105+00:00"
+  },
+  {
+   "fp": "earthquake india kashmir magnitude strikes",
+   "title": "Magnitude 5.2 earthquake strikes India's Kashmir, GFZ says",
+   "source": "Reuters World",
+   "at": "2026-11-30T03:40:33.707144+00:00"
+  },
+  {
+   "fp": "california call earthquake incoming leaders swarm wake",
+   "title": "Earthquake swarm is a wake-up call to California\u2019s incoming leaders",
+   "source": "New York Post",
+   "at": "2026-11-30T03:40:35.478390+00:00"
+  },
+  {
+   "fp": "californians failures price shouldn state wildfire",
+   "title": "Californians shouldn\u2019t have to pay the price for the state\u2019s wildfire failures",
+   "source": "New York Post",
+   "at": "2026-11-30T03:40:37.158216+00:00"
   }
  ],
  "titles": [
-  "alight answers attack desperate family watford woman",
-  "bloody breaking fuel hours iran lines long november point protests rationing reaches system",
-  "canada carney deal making possible progress trade trump",
-  "arms captured dramatic launch orbit returns spacex starship",
   "acing landing orbit returns reusable rockets spacex starship test",
   "ashes asturias ceremony guatemala home honors mayan miguel ngel nobel return winner",
   "company launch orbit returns spacex starship victory",
@@ -3603,6 +3599,10 @@
   "campaign elects gagauzia moldova president proponent region russian",
   "conservatives election lead parliament spain take",
   "concedes conservatives defeat election majority parliamentary pedro sanchez secure spanish",
-  "bonds business calls equities immediately interests khanna moreno sell stocks"
+  "bonds business calls equities immediately interests khanna moreno sell stocks",
+  "alaska earthquake issued magnitude near strikes tsunami warning",
+  "earthquake india kashmir magnitude strikes",
+  "california call earthquake incoming leaders swarm wake",
+  "californians failures price shouldn state wildfire"
  ]
 }
