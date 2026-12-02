@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.washingtonexaminer.com/?p=4793480",
   "https://www.washingtonexaminer.com/?p=4793550",
   "https://pagesix.com/?post_type=article&p=9294736",
   "https://thehill.com/?p=6199935",
@@ -799,15 +798,10 @@
   "https://nypost.com/?post_type=article&p=42279572",
   "https://www.washingtonexaminer.com/?p=4819613",
   "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
-  "CBMioAFBVV95cUxQb3ZqZmZodGhRVUgzZ3M1RHlrNzdTeWJwSGVHc2hZaTd4cUFlTnJYeFVPRXMyZUtuR0MxVjAwbExwT2tFdU5teDZhQXd4dGtOOHNhNE91Ti1UdEJrQXR4M2ZKdHpra3F6VkRZOXNPYUlrWURhLUhZa2JDeEwyd2tKMXhzVXhZNmRkY05JNFFBdWpRVEx6endVb01ieE5MaTk4"
+  "CBMioAFBVV95cUxQb3ZqZmZodGhRVUgzZ3M1RHlrNzdTeWJwSGVHc2hZaTd4cUFlTnJYeFVPRXMyZUtuR0MxVjAwbExwT2tFdU5teDZhQXd4dGtOOHNhNE91Ti1UdEJrQXR4M2ZKdHpra3F6VkRZOXNPYUlrWURhLUhZa2JDeEwyd2tKMXhzVXhZNmRkY05JNFFBdWpRVEx6endVb01ieE5MaTk4",
+  "CBMitAFBVV95cUxQOU1tdDN2VlRUX0ZvR2lqWi0xd3UxX0plTzY1Y1VvS1hUcEVzemFWSTNZUjJVWW9ZdEtpMTdJUE5iYnFTb01wS2J2Z3dEdFd6QUVqMTk2NUlSMHlnaE5nQVc3ajZJSHViYVpLTEluaV81cFIyb0FvX1lES0R5SDY4bFdkNlktYUxvTmZvck9SYzRtWW1aRTR1bnpFSWUwY1lBZlJmX3RrVDNta1F0TnI2dFF2bEY"
  ],
  "posts": [
-  {
-   "fp": "attack bahrain base drone intercepts iranian",
-   "title": "Bahrain intercepts Iranian drone attack on US air base",
-   "source": "Washington Examiner",
-   "at": "2026-11-15T23:08:52.652804+00:00"
-  },
   {
    "fp": "congress doctor drug findings handling resigns",
    "title": "Congress\u2019s Top Doctor Resigns Amid IG Findings of Lax Drug Handling",
@@ -3201,10 +3195,15 @@
    "title": "Sanctioned Russian cargo ship said to have sunk off the coast of Egypt after coming under attack",
    "source": "AP",
    "at": "2026-12-02T00:16:09.161107+00:00"
+  },
+  {
+   "fp": "china exclusive october orbit sources space tested weapon",
+   "title": "EXCLUSIVE: China tested new space weapon in orbit in October, sources say",
+   "source": "Reuters",
+   "at": "2026-12-02T08:36:51.148887+00:00"
   }
  ],
  "titles": [
-  "attack bahrain base drone intercepts iranian",
   "congress doctor drug findings handling resigns",
   "acapulco dead found journalist mexican missing people reported",
   "another chase crashes dead police vehicle",
@@ -3603,6 +3602,7 @@
   "agenda already breaking campaign hakeem jeffries promise unaffordability",
   "buffett dead investor legendary warren",
   "california dead extreme flooding least live person powerful presumed pummels rainfall southern storm",
-  "attack cargo coast coming egypt russian sanctioned ship sunk under"
+  "attack cargo coast coming egypt russian sanctioned ship sunk under",
+  "china exclusive october orbit sources space tested weapon"
  ]
 }
