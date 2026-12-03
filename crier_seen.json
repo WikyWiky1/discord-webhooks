@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://nypost.com/?post_type=article&p=41687334",
   "https://nypost.com/?post_type=article&p=41687306",
   "https://www.npr.org/2026/11/05/nx-s1-5992908/libraries-and-cost-of-living",
   "https://nypost.com/?post_type=article&p=41687179",
@@ -799,15 +798,10 @@
   "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo#0",
   "https://nypost.com/?post_type=article&p=42309779",
   "https://thehill.com/?p=6254757",
-  "CBMimgFBVV95cUxNRWk0RTJmRGJzRUdpTFA4WE5qT08xbVFfdVcyVmFrT2RFLTlSdVRvU2RMMW9JVDJGbXhvSmNrVTU2bXRyZW5UTDFJbzZMMjVkS0ZfeVV2YWV5Ni1lS2Z4LTBGV0Yxdzk3YkhhYTY1T20wRGtrX0lGX25jZjhONmg2VXp3RXJKTHRQV3RnM0NWUmRNRWpvUjVMSFZ3"
+  "CBMimgFBVV95cUxNRWk0RTJmRGJzRUdpTFA4WE5qT08xbVFfdVcyVmFrT2RFLTlSdVRvU2RMMW9JVDJGbXhvSmNrVTU2bXRyZW5UTDFJbzZMMjVkS0ZfeVV2YWV5Ni1lS2Z4LTBGV0Yxdzk3YkhhYTY1T20wRGtrX0lGX25jZjhONmg2VXp3RXJKTHRQV3RnM0NWUmRNRWpvUjVMSFZ3",
+  "https://www.theguardian.com/environment/2026/dec/03/this-nz-hedgehog-scampered-a-record-breaking-4km-in-one-night-and-thats-a-big-worry"
  ],
  "posts": [
-  {
-   "fp": "amazon blood brothers cries demands justice killed people pope protecting",
-   "title": "\u2018The blood of these brothers cries out\u2019: Pope Leo demands justice for people killed protecting the Amazon",
-   "source": "Guardian World",
-   "at": "2026-11-16T02:46:38.352246+00:00"
-  },
   {
    "fp": "delaware november rare tornado",
    "title": "Delaware hit by rare November tornado",
@@ -3201,10 +3195,15 @@
    "title": "New Jersey man kills 2 children and a police officer, then dies in gunfight, authorities say",
    "source": "AP",
    "at": "2026-12-02T21:39:17.501481+00:00"
+  },
+  {
+   "fp": "breaking hedgehog night record scampered worry",
+   "title": "A hedgehog in NZ scampered a record-breaking 4km in one night ... and that\u2019s a big worry",
+   "source": "Guardian World",
+   "at": "2026-12-03T13:12:05.883254+00:00"
   }
  ],
  "titles": [
-  "amazon blood brothers cries demands justice killed people pope protecting",
   "delaware november rare tornado",
   "africa killed least people separate shootings south",
   "frenetic inside month shook street trade wall",
@@ -3603,6 +3602,7 @@
   "across attacks damaged embassy german killed kyiv officials russian ukraine",
   "attack brain chef dead family furious gloves left likely subway suspect treated",
   "americans congress declaration emergency oligarchs ordinary represents sanders tech",
-  "authorities children dies gunfight jersey kills officer police then"
+  "authorities children dies gunfight jersey kills officer police then",
+  "breaking hedgehog night record scampered worry"
  ]
 }
