@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.theguardian.com/business/2026/nov/06/global-stocks-plunge-amid-ai-slowdown-fears-after-democrats-midterm-triumph",
   "CBMiYkFVX3lxTE10SnF2czRFZktMVElNOWFRby1Ra21tSm50TXVWNXVsUUJYeVN6SjBIZmJBdEpFZ3JYR3ZqQllvNkNCYlhVZjJjZW5yZ2QzWkVydVNKWmx1OTFHWERDb29MMjRR",
   "https://nypost.com/?post_type=article&p=41705831",
   "CBMikAFBVV95cUxOMUlicGFDcFJmWW5nQnZ3R2wzY25vSzFIczhmanhycWtxaDVsOGhrSW9sUkFoN29MaTJKX1pKbmEwSl8wVVZhX1RpZ0JFTUMycHQwSXo1ejh0YVpSRkJkdkxZTVBUQ2dySDFFYlhBSEhZTFJpeElqZXU5MEJQQURwb0RHZU16YV8tczNyUVo0NF8",
@@ -799,15 +798,10 @@
   "CBMiwgFBVV95cUxPQkxsa2ZDdGpIUzRHUVBGTWM3czkxb3NfbHFCVDdmZ1kyXzBkcnItUVQybkNPaVVzV3ZsS3piUV8yMjB4aFc5VUNfek5IX3BaSDdOZFVieTJLRmpRLXNtWUZwWVdIY1hjdnVOdFJjY0Fpc0dyVi1mSnVsQy1peFBWQUdFaDN2Mlh3ZXg0eVV4aUpwcDBJeHZ3LXJyMlRvYjdWZXU4TDlQMW52VVcwWUFmZDJwR004ZDBUWkZtdkxqWGxydw",
   "CBMioAFBVV95cUxQRnFuNklsWmprbTRlQ1NEWHAtanU3UE81ZWtKWVNfeHNaZzBfN1MzckJKenQ4eF92WC1HRXhSMFpxZG5KaHVUdjJGYXlJam9HQW9senVlX0FCYzhWRHlkS3kwbnN4MWVjc3hDNkRYamxZVy1EdTdlbHVDekdYT1BfS3hoVDVFMzVsR2tEVkFzQzhVdmduSFRlTmc4V2tBU1pj",
   "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center",
-  "CBMinwFBVV95cUxQODNZVngyTU5xTlk3Mi0xam5ydDBLa3pPUWptZXBDOTJpd0xQN2V0bjRONXpHbVJZTFdYUm9vaFNCYWlaWU1DYjdOUHhxOWpQczhjTDgzMWRsRjFNZy0wSzB1a3hPemxfVjZ6VkViRWZLdklscFRlbUR0Wk5NRlFfekNUX0txZ1l0cklkV0lKR29NdjRfMHVfMXVuTS1WNGM"
+  "CBMinwFBVV95cUxQODNZVngyTU5xTlk3Mi0xam5ydDBLa3pPUWptZXBDOTJpd0xQN2V0bjRONXpHbVJZTFdYUm9vaFNCYWlaWU1DYjdOUHhxOWpQczhjTDgzMWRsRjFNZy0wSzB1a3hPemxfVjZ6VkViRWZLdklscFRlbUR0Wk5NRlFfekNUX0txZ1l0cklkV0lKR29NdjRfMHVfMXVuTS1WNGM",
+  "https://www.bbc.co.uk/sounds/play/w3ct978p#4"
  ],
  "posts": [
-  {
-   "fp": "alaska closely closes democrat live mary peltola race senate victory watched",
-   "title": "Democrat Mary Peltola closes in on victory in closely watched US Senate race in Alaska \u2013 live",
-   "source": "Guardian World",
-   "at": "2026-11-17T18:11:25.750417+00:00"
-  },
   {
    "fp": "anti arab election finds hate israel media report social speech surged",
    "title": "Anti-Arab hate speech surged on social media during Israel\u2019s election, report finds",
@@ -3201,10 +3195,15 @@
    "title": "Deputies are injured and a suspect is dead after a shooting north of Houston",
    "source": "AP",
    "at": "2026-12-04T19:31:57.925761+00:00"
+  },
+  {
+   "fp": "inside science",
+   "title": "BBC Inside Science",
+   "source": "BBC Science",
+   "at": "2026-12-04T19:39:14.121450+00:00"
   }
  ],
  "titles": [
-  "alaska closely closes democrat live mary peltola race senate victory watched",
   "anti arab election finds hate israel media report social speech surged",
   "earnings falls huang nvidia open return test wall",
   "agrees congress honored huang nvidia return testify",
@@ -3603,6 +3602,7 @@
   "backed energy hungary nuclear paks project reassesses russian shift",
   "explosion facility five kills nuclear research russian",
   "center fire five killed main nuclear people research russia weapons",
-  "dead deputies houston injured north shooting suspect"
+  "dead deputies houston injured north shooting suspect",
+  "inside science"
  ]
 }
