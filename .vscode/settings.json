@@ -1,0 +1,18 @@
+{
+    // Use this project's own Python (the .venv folder) automatically
+    "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+    "python.terminal.activateEnvironment": true,
+
+    // One-click commit + push: clicking Commit also pulls the robot's daily
+    // updates and pushes your change to GitHub.
+    "git.enableSmartCommit": true,
+    "git.postCommitCommand": "sync",
+    "git.rebaseWhenSync": true,
+    "git.confirmSync": false,
+    "git.autofetch": true,
+
+    // Hide clutter from the file list
+    "files.exclude": {
+        "**/__pycache__": true
+    }
+}
