@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://news.sky.com/story/two-dead-after-bus-carrying-schoolchildren-crashes-in-france-officials-say-13608677",
-  "CBMixgFBVV95cUxNTDM4YlUwUzVPa0VhbS1wVTlvVXpPbWZ5Y1EwUUFfSG1Cbk5xR1NSeTNLZnhNLU1Lekk0eDVuaWtCQndUSTd0bDRELWNXdGJJYllrYmJUYkRqMkl4b0VwWVRCWF9Tc2doN3lIRm42eV9YQlBha3JfNHByNDFLb1RxV3RkdkZyRFZJRnVsc0VybnBGUzdJRUw5LXVMMl9zMGNrb05EeWFXVm5KYnVnNGYzMTNQd3oxcGJDZVlVUlFDTlJSeHAtUGc",
-  "https://www.theguardian.com/us-news/2026/nov/06/idaho-hunters-newborn-wolf-pups",
   "https://nypost.com/?post_type=article&p=41694400",
   "https://nypost.com/?post_type=article&p=41696835",
   "https://thehill.com/?p=6202503",
@@ -799,27 +796,12 @@
   "CBMilwFBVV95cUxPY2Z3M2dMZkUtakFjQjFrcUtjTTFjeVdLV3pRVVo5ajNZWlpibUNtUFg2NU4wT2FpQjV2b2R2Q0lLR3dvOVdJVmtySEY2WE9ZaVFjWVhEZ3N0NTljelphell3ZjNndXVDeDBBYzg1YkZ3aXdna1ZPT2gtaVotU3RGR0VmbENsbllvOG5nOVRJWkRvR1JGMWdv",
   "https://thehill.com/?p=6260059",
   "CBMirAFBVV95cUxQOTZjZ2dyV0RDWmI2bmFEak5ZX0dxTjJYTmFFalRwaVpNVU1SRkNncXBDUTZBLVFqdFN3ZWFVVEVJYk1RazItRFRiV3NCV3RsRlowY0JuMTMyMUlYMUQyZ3p0Rk5BMkx6SEFnNTBXMDB5VnlQZDF3TjJSU0FjbTFXbXdwTjQyY09yZ2tGUTVyUENHRGh4blotQXFxNFpiVHR1c2pudjIxRHluYjBV",
-  "CBMiiwFBVV95cUxOSkRTUVVycHNyX2JzRDdyZExjem1neTFubEZndi1EUEV1T2RveVk1alByNDIwMTRDV1RSSUdsams2WDV5OEJhYUNmZE1mMTg2aG03ckRveXFMcGVlSDBUTUxPUEFwOFRqMk9HYVJuQUJBZ01IZDFSQU55U0hjdmJBalVRbDNkdUNmWEp3"
+  "CBMiiwFBVV95cUxOSkRTUVVycHNyX2JzRDdyZExjem1neTFubEZndi1EUEV1T2RveVk1alByNDIwMTRDV1RSSUdsams2WDV5OEJhYUNmZE1mMTg2aG03ckRveXFMcGVlSDBUTUxPUEFwOFRqMk9HYVJuQUJBZ01IZDFSQU55U0hjdmJBalVRbDNkdUNmWEp3",
+  "CBMiugFBVV95cUxNOU1OU213cGJwWXdycFBsT1R6VXcwR0paX2Zza0J2c3Q1d2RxSVA5M2ptMWJidDlJNmlqTnRwQjZ6QjJpMGNwN0oxTm5aQ0VTWkZsMC0xaWN2X2QwWi1OQlFhNE9ycmI2dWluQWQxMkozNGFjZDBVZjczOFlhbzlMVlFXUEQ2Y1kzblhRUVpsblltX3l4RVdILTNEMl96Z1F2OTcxcWlSUHA4OUt3Q3laMlU1clBnaXRySGc",
+  "https://nypost.com/?post_type=article&p=42349174",
+  "CBMimgFBVV95cUxQRmYzYU9ZVFdYejBVRFVvcG9iLUppVnhWMmVIRERsSC1mRGd4OGwwa0pKZlVscVVFSDVsOUVpUXlrNjY1Z3ZLUHB3VlhrWDlxVFo4TGVETTNUYkp3YkRRYUNGQlFodEZCRTcteVZDdlNFem9wbGRLalhKYUhqUE9uQnRyZkJjVnZTM0JrVEs2OUpyYjFRd05xZUdB"
  ],
  "posts": [
-  {
-   "fp": "agent assassinate iranian plot prison sentenced trump years",
-   "title": "Iranian agent sentenced to over 27 years in prison for plot to assassinate Trump",
-   "source": "Washington Examiner",
-   "at": "2026-11-18T02:33:39.608780+00:00"
-  },
-  {
-   "fp": "chair contributing intel network outages senate vice warner",
-   "title": "Senate Intel Vice Chair Warner says AI contributing to network outages",
-   "source": "The Hill",
-   "at": "2026-11-18T02:44:18.964091+00:00"
-  },
-  {
-   "fp": "become commissioner heidi house next nomination overton white withdraws",
-   "title": "White House withdraws Heidi Overton\u2019s nomination to become next FDA commissioner",
-   "source": "Washington Examiner",
-   "at": "2026-11-18T02:44:20.649013+00:00"
-  },
   {
    "fp": "heidi house nominee overton pulls republicans senate support wavering white",
    "title": "White House pulls FDA nominee Heidi Overton after wavering support from Senate Republicans",
@@ -3201,12 +3183,27 @@
    "title": "Asia Stocks Get Tech Boost But Gains Look Fragile",
    "source": "WSJ",
    "at": "2026-12-04T20:22:53.557886+00:00"
+  },
+  {
+   "fp": "court execution firing fort halt hasan hood killed nidal people squad supreme",
+   "title": "Supreme Court won\u2019t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+   "source": "AP",
+   "at": "2026-12-05T02:02:42.067136+00:00"
+  },
+  {
+   "fp": "boss brooklyn building collapse deadly inspectors short union",
+   "title": "NYC was short over 100 inspectors before deadly Brooklyn building collapse, union boss says",
+   "source": "New York Post",
+   "at": "2026-12-05T02:02:43.866089+00:00"
+  },
+  {
+   "fp": "huang interview know nvidia private recall times",
+   "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+   "source": "AP",
+   "at": "2026-12-05T02:02:45.591044+00:00"
   }
  ],
  "titles": [
-  "agent assassinate iranian plot prison sentenced trump years",
-  "chair contributing intel network outages senate vice warner",
-  "become commissioner heidi house next nomination overton white withdraws",
   "heidi house nominee overton pulls republicans senate support wavering white",
   "heidi house lead nomination overton pulls white",
   "attention beat call earnings estimates instant nvidia turns view",
@@ -3603,6 +3600,9 @@
   "asks britain broker deal iran peace",
   "commerce hearing join lutnick members push senate",
   "christine davos economic forum head host lagarde picked summit world",
-  "asia boost fragile gains look stocks tech"
+  "asia boost fragile gains look stocks tech",
+  "court execution firing fort halt hasan hood killed nidal people squad supreme",
+  "boss brooklyn building collapse deadly inspectors short union",
+  "huang interview know nvidia private recall times"
  ]
 }
