@@ -12,6 +12,10 @@ on:
     - cron: '3 11 * * *'
     - cron: '33 12 * * *'
     - cron: '33 14 * * *'
+    # Late-day catch-ups, in case the plate itself arrived late:
+    #   ~noon  (CDT 12:33 / CST 11:33)  and  ~5pm  (CDT 5:33 / CST 4:33)
+    - cron: '33 17 * * *'
+    - cron: '33 22 * * *'
   # Manual button: Actions tab -> Math Garden Poster -> Run workflow
   workflow_dispatch:
     inputs:

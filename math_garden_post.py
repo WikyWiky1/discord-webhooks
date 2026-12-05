@@ -3,7 +3,7 @@
 Math Garden Poster - posts the newest Math Garden plate to Discord each morning.
 
 Math Garden (a separate repo) grows a new psychedelic plate around 2am
-Chicago time. This script runs several times between 5am and 9am. The first
+Chicago time. This script runs several times between 5am and 5pm. The first
 run at or after 5am that finds a plate it hasn't posted yet posts it; every
 later run that day does nothing. If a run is skipped or delayed, a later one
 picks it up.
