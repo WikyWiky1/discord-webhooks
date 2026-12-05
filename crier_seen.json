@@ -1,6 +1,5 @@
 {
  "ids": [
-  "CBMiwAFBVV95cUxQanB1RlNfclNuTUN5SEpJTjFWWUM1UVR2V2xLclNnTjhfNnp0VjNGZE5qeDBiekZXOFpLR2hOTnFud1ZKYlgzaFF6dGpwbkdENXF5VldQSEl0MEE1X0dHbWMyWHFvOU82WC01SjNSamFuSFQtY1M4VHJMN1VEMzlyQnN3UkotaXhiTm4taGdud2w5Wnk0cmtVQlp1MjRvNEJreERfdzZZbmtRQWo5d3NTYnVpOThYRjUwU3BJSGRFSEE",
   "CBMisgFBVV95cUxNVHdSSjVhSmQwUkViRVA5b0prMDltYWNMekxDV182QV9WRDJvak1JbjBBWXJRcTdNVlVsbHhfTWs5RjJfbGlkMzZldXpNSDBzM3hUTnVNNjBwTFRQWFFmc0paSXFtYnhndEQwMDJqVVE4OGVwaWh0Snl1V2xwMGdmcDdPRFZrWFJac05QdTh2cVZJSTJ0LVI2TGFreXN4NDRGdlhTZXNMMVdHYjJfNWFqeHZn",
   "https://nypost.com/?post_type=article&p=41722305",
   "CBMizAFBVV95cUxPaDFVTWxqNmxoN1JVVzVfSVdkQ1hSOXFmbkxBUnk3Y3FFaFZMZ3RFU1R1eUFiZTlUWG5Vdk9NU2NrRF9LSHVlaklHTUlpS2ZWMXRuNnRBb0JacVkxTEhpdmVTRlRKSDlQUWpZU3ZwVjVES2VCZU9WbGVWdXZRNVlRaGZadUYtTXRBVzZrbWhLQUFDb1oxTlF0MEpBRFlubEhVNmJvcnNLRW1zdEhqdmEwc3FTbGpJMXVHSGNYRmRfUkpiWFhGa3NHUnVxeG0",
@@ -799,15 +798,10 @@
   "https://www.bbc.co.uk/news/articles/cm782xw1dw56o#0",
   "CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c",
   "https://nypost.com/?post_type=article&p=42338434",
-  "CBMiqAFBVV95cUxQZG0ydDZfUnN5a1QzWWFmakNXUEVsdVdzVVgyaWc5UVpzODBFbDd2cXd3ZmhXbnJGUEpZamxkdVdtek9UdjlkYUNJTTBOMGkzUVBRQUMzYlhyLUVBQUR4eGstVXVvb21MNjRHY1dURExEMU1rbnp6SVJTUVdMa0RoUVdCVXBsVzVTZXZCWkN4X2dEbklybUNtNEZER2FfX3JvLTFaYVpYb0g"
+  "CBMiqAFBVV95cUxQZG0ydDZfUnN5a1QzWWFmakNXUEVsdVdzVVgyaWc5UVpzODBFbDd2cXd3ZmhXbnJGUEpZamxkdVdtek9UdjlkYUNJTTBOMGkzUVBRQUMzYlhyLUVBQUR4eGstVXVvb21MNjRHY1dURExEMU1rbnp6SVJTUVdMa0RoUVdCVXBsVzVTZXZCWkN4X2dEbklybUNtNEZER2FfX3JvLTFaYVpYb0g",
+  "https://reason.com/?p=8414172"
  ],
  "posts": [
-  {
-   "fp": "activist alleged destruction indicted irish military plane",
-   "title": "Irish activist indicted in US over alleged destruction of $60M military plane",
-   "source": "Fox News World",
-   "at": "2026-11-19T01:14:48.366376+00:00"
-  },
   {
    "fp": "becerra budget california dangerous faces gets grim hole horrifying stage warning xavier",
    "title": "California faces horrifying budget hole as Xavier Becerra gets grim warning: \u2018Dangerous stage\u2019",
@@ -3201,10 +3195,15 @@
    "title": "Palace collapse for second time in four days to surrender three-goal lead at Villa",
    "source": "Telegraph",
    "at": "2026-12-05T19:01:06.666411+00:00"
+  },
+  {
+   "fp": "anti deepfake laws love politicians",
+   "title": "Why Politicians Love Anti-Deepfake Laws",
+   "source": "Reason",
+   "at": "2026-12-05T19:09:46.147206+00:00"
   }
  ],
  "titles": [
-  "activist alleged destruction indicted irish military plane",
   "becerra budget california dangerous faces gets grim hole horrifying stage warning xavier",
   "china concerns downplays live nvidia outages remarks security summit trump",
   "australia five foot high recession surges unemployment year",
@@ -3603,6 +3602,7 @@
   "attack eight foreigners killed militant mine pakistan three",
   "attack attackers camp dead died hostages mining pakistan",
   "ankle breaking cream jumping museum pool sprinkles sues woman",
-  "collapse days four goal lead palace second surrender three time villa"
+  "collapse days four goal lead palace second surrender three time villa",
+  "anti deepfake laws love politicians"
  ]
 }
