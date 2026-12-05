@@ -1,12 +1,5 @@
 {
  "ids": [
-  "https://thehill.com/?p=6204559",
-  "https://nypost.com/?post_type=article&p=41719782",
-  "CBMioAFBVV95cUxQb2ZjanctVTdKS0xQeHZPTW5zVk03dUkyLUtpcjZBVEkxcl9JNEVtaVFGQWhKZjZBV3VBWElqakJudlhRN3VhbGlOOEtnZmJjMFZnc25ZdThoNHlFS1NLZE8tb1c4UzhSTEQybm8zeDd4VXZGQmZzMVJsN0VMaFJaaTR3bXpXN2stWEZsUWdJbzBFcngwUmVSRDJ2YlpJTzhF",
-  "https://thehill.com/?p=6205607",
-  "https://nypost.com/?post_type=article&p=41717698",
-  "https://thehill.com/?p=6205580",
-  "CBMimAFBVV95cUxOR1p2cHVoU2tWUm44d1pxaTIxSldWelNQTWtrOGpJOXdtOGJYUGp1cjNDcVFHSDlEbXFvQ2ZHSVNsbGxPcHl1SU5MS0lMQzNhYW5zZHJRWmFnSzhpWHhpWHp6TXBqeVJBMTBnRVV2eG1McmE4d3RoNnoxc1dNMVU5UG5fcEs0eEw0bF9EY1F3OWlCcGpQcXZMbw",
   "CBMiwAFBVV95cUxQanB1RlNfclNuTUN5SEpJTjFWWUM1UVR2V2xLclNnTjhfNnp0VjNGZE5qeDBiekZXOFpLR2hOTnFud1ZKYlgzaFF6dGpwbkdENXF5VldQSEl0MEE1X0dHbWMyWHFvOU82WC01SjNSamFuSFQtY1M4VHJMN1VEMzlyQnN3UkotaXhiTm4taGdud2w5Wnk0cmtVQlp1MjRvNEJreERfdzZZbmtRQWo5d3NTYnVpOThYRjUwU3BJSGRFSEE",
   "CBMisgFBVV95cUxNVHdSSjVhSmQwUkViRVA5b0prMDltYWNMekxDV182QV9WRDJvak1JbjBBWXJRcTdNVlVsbHhfTWs5RjJfbGlkMzZldXpNSDBzM3hUTnVNNjBwTFRQWFFmc0paSXFtYnhndEQwMDJqVVE4OGVwaWh0Snl1V2xwMGdmcDdPRFZrWFJac05QdTh2cVZJSTJ0LVI2TGFreXN4NDRGdlhTZXNMMVdHYjJfNWFqeHZn",
   "https://nypost.com/?post_type=article&p=41722305",
@@ -799,51 +792,16 @@
   "https://www.washingtonexaminer.com/?p=4821305",
   "CBMiqwFBVV95cUxPVG5PUExma2IzRnFWSlpqY3ZRVEhkZXQ0dXdwZVBsTnpaUmNPNHl2eDdmQ2NaNTdaWkRQV0g5UUFfbktxdVYzcmpBbUR0S1VKLXFMYnpoWlVtREd0SUFzaC12Q3d1cFU4a29nVzV2amdwYm1zVUxsZlZGR1pWbHY0OU9QTldXNzAtb08xY29qUEsxY1NLczFRYmo4cHpHQU1meUJHbHpfWVdJZVk",
   "CBMitAFBVV95cUxPSVpEZEN1aGhEcXdVaXZmT0hPTXF4QVZ4WGl0bzAyOEhJRW9tM0hWQlg2cEVydFVTZjBDNTEwbGEtYVRjbm4xaV9ZQW9QU2YwejlIYndFWEgtN2JzMnRSeldYN0w2TzM5Qk4yTU1tdjNPdGlZbmFreWpNZmxGLWpzZ3k3Yk54NGFZR0wyRHBVdkdGa0tGOFBYaTU0Z3FaUm9QNEFjNDYwbDB2NnJjOXlmX29aSXY",
-  "CBMipwFBVV95cUxOUnlDNmE5cEwtUkw2UzlLSFBON0gwRWFERzB3enpNVmdjN3Y3MUZvbXdZY2hFWmEwMGl6NHFRYl9FbDNCWlg0SWV6LTU4NFFKYnNIZTFiX2tzTy1NM2ZFcFlGZGNKdWttUktvNXYzeDY3a3hHQVVNaU9lcXoxWk9tcXdqT3NvRVVLbGljLUZpb3VMU2FHN0s2OWVCNmxyRXprZ2NmNVNZbw"
+  "CBMipwFBVV95cUxOUnlDNmE5cEwtUkw2UzlLSFBON0gwRWFERzB3enpNVmdjN3Y3MUZvbXdZY2hFWmEwMGl6NHFRYl9FbDNCWlg0SWV6LTU4NFFKYnNIZTFiX2tzTy1NM2ZFcFlGZGNKdWttUktvNXYzeDY3a3hHQVVNaU9lcXoxWk9tcXdqT3NvRVVLbGljLUZpb3VMU2FHN0s2OWVCNmxyRXprZ2NmNVNZbw",
+  "CBMipwFBVV95cUxOZXpLN2MybzllU3B0ejRramQ1VVBfRUJpWC0yZEtXc1phQWxTYUdqdVZ0eHg1WDd3NnJJMzN4MDlQaVludWVPb2t1ODdfRU9YV3haQk5IV2VaRDdINUd5Vms1TlVGN0RHNzQ0V0U4YnJOMHM4aDIwTE4zanBQc0tnbDV2SDJpMGNWd21XZDk5SHpSVk5sWmtiQjNYWEs3QW5USEZTRTV1WQ",
+  "https://nypost.com/?post_type=article&p=42388052",
+  "https://nypost.com/?post_type=article&p=42387842",
+  "https://www.bbc.co.uk/news/articles/cm782xw1dw56o#0",
+  "CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c",
+  "https://nypost.com/?post_type=article&p=42338434",
+  "CBMiqAFBVV95cUxQZG0ydDZfUnN5a1QzWWFmakNXUEVsdVdzVVgyaWc5UVpzODBFbDd2cXd3ZmhXbnJGUEpZamxkdVdtek9UdjlkYUNJTTBOMGkzUVBRQUMzYlhyLUVBQUR4eGstVXVvb21MNjRHY1dURExEMU1rbnp6SVJTUVdMa0RoUVdCVXBsVzVTZXZCWkN4X2dEbklybUNtNEZER2FfX3JvLTFaYVpYb0g"
  ],
  "posts": [
-  {
-   "fp": "accusing congress intimidated letter responds schiff weaponizing",
-   "title": "Schiff responds to DOJ letter accusing him of weaponizing Congress: \u2018I won\u2019t be intimidated\u2019",
-   "source": "Washington Examiner",
-   "at": "2026-11-18T20:01:55.526712+00:00"
-  },
-  {
-   "fp": "attempts billion blowup election fifa outrun president",
-   "title": "FIFA President Attempts to Outrun a $20 Billion Blowup in Re-Election Bid",
-   "source": "WSJ",
-   "at": "2026-11-18T20:01:57.171543+00:00"
-  },
-  {
-   "fp": "anthropic spacex stacks",
-   "title": "How the Anthropic IPO stacks up against SpaceX",
-   "source": "Reuters",
-   "at": "2026-11-18T20:01:58.840890+00:00"
-  },
-  {
-   "fp": "area arrives atmospheric breaking california lashes rain record river",
-   "title": "Record-breaking rain lashes California\u2019s Bay area as \u2018atmospheric river\u2019 arrives",
-   "source": "Guardian World",
-   "at": "2026-11-19T01:14:41.364036+00:00"
-  },
-  {
-   "fp": "dead heavy issue medical metal revealing rock star",
-   "title": "Heavy metal rock star dead at 61 \u2014 after revealing \u2018medical issue\u2019",
-   "source": "New York Post",
-   "at": "2026-11-19T01:14:43.201044+00:00"
-  },
-  {
-   "fp": "causes collapsed flooding florida rainfall road roof south supercharged synagogue",
-   "title": "Rainfall supercharged by El Ni\u00f1o causes road flooding, collapsed synagogue roof in south Florida",
-   "source": "AP",
-   "at": "2026-11-19T01:14:44.934132+00:00"
-  },
-  {
-   "fp": "assassination charges convicted florida haitian jovenel pastor president related",
-   "title": "Florida pastor convicted of US charges related to assassination of Haitian President Jovenel Mo\u00efse",
-   "source": "AP",
-   "at": "2026-11-19T01:14:46.655375+00:00"
-  },
   {
    "fp": "activist alleged destruction indicted irish military plane",
    "title": "Irish activist indicted in US over alleged destruction of $60M military plane",
@@ -3201,16 +3159,51 @@
    "title": "Donald Trump is playing a dangerous game with the stock market",
    "source": "Telegraph",
    "at": "2026-12-05T11:31:39.759992+00:00"
+  },
+  {
+   "fp": "army execute fatally firing fort hasan hood nidal shooting squad",
+   "title": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
+   "source": "AP",
+   "at": "2026-12-05T19:00:56.205407+00:00"
+  },
+  {
+   "fp": "california crash driver duty involving killed southern violent",
+   "title": "Driver killed in violent crash involving on-duty cop in Southern California",
+   "source": "New York Post",
+   "at": "2026-12-05T19:00:57.911653+00:00"
+  },
+  {
+   "fp": "attack chef crime death heinous mamdani response slammed soft subway took week",
+   "title": "Mamdani slammed for his soft-on-crime response to NYC chef\u2019s death after heinous subway attack: \u2018Took you over a week\u2019",
+   "source": "New York Post",
+   "at": "2026-12-05T19:00:59.636064+00:00"
+  },
+  {
+   "fp": "attack eight foreigners killed militant mine pakistan three",
+   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "source": "BBC World",
+   "at": "2026-12-05T19:01:01.456488+00:00"
+  },
+  {
+   "fp": "attack attackers camp dead died hostages mining pakistan",
+   "title": "Pakistan says all attackers are dead in mining camp attack in which 8 hostages died",
+   "source": "AP",
+   "at": "2026-12-05T19:01:03.193183+00:00"
+  },
+  {
+   "fp": "ankle breaking cream jumping museum pool sprinkles sues woman",
+   "title": "Woman sues Museum of Ice Cream after breaking ankle jumping into pool of \u2018sprinkles\u2019",
+   "source": "New York Post",
+   "at": "2026-12-05T19:01:04.889209+00:00"
+  },
+  {
+   "fp": "collapse days four goal lead palace second surrender three time villa",
+   "title": "Palace collapse for second time in four days to surrender three-goal lead at Villa",
+   "source": "Telegraph",
+   "at": "2026-12-05T19:01:06.666411+00:00"
   }
  ],
  "titles": [
-  "accusing congress intimidated letter responds schiff weaponizing",
-  "attempts billion blowup election fifa outrun president",
-  "anthropic spacex stacks",
-  "area arrives atmospheric breaking california lashes rain record river",
-  "dead heavy issue medical metal revealing rock star",
-  "causes collapsed flooding florida rainfall road roof south supercharged synagogue",
-  "assassination charges convicted florida haitian jovenel pastor president related",
   "activist alleged destruction indicted irish military plane",
   "becerra budget california dangerous faces gets grim hole horrifying stage warning xavier",
   "china concerns downplays live nvidia outages remarks security summit trump",
@@ -3603,6 +3596,13 @@
   "aisle clergy congress democratic number side surprising",
   "airline atlantic bankruptcy budget files norse norwegian",
   "credit earnings fall loss provision quarterly rise scotiabank",
-  "dangerous donald game market playing stock trump"
+  "dangerous donald game market playing stock trump",
+  "army execute fatally firing fort hasan hood nidal shooting squad",
+  "california crash driver duty involving killed southern violent",
+  "attack chef crime death heinous mamdani response slammed soft subway took week",
+  "attack eight foreigners killed militant mine pakistan three",
+  "attack attackers camp dead died hostages mining pakistan",
+  "ankle breaking cream jumping museum pool sprinkles sues woman",
+  "collapse days four goal lead palace second surrender three time villa"
  ]
 }
