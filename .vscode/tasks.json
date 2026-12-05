@@ -1,0 +1,12 @@
+{
+    // Runs when you open this folder: pulls anything pushed from your phone or the bots.
+    "version": "2.0.0",
+    "tasks": [{
+        "label": "Get latest from GitHub",
+        "type": "shell",
+        "command": "git pull --rebase --autostash",
+        "runOptions": { "runOn": "folderOpen" },
+        "presentation": { "reveal": "silent" },
+        "problemMatcher": []
+    }]
+}
