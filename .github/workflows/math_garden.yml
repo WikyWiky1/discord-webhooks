@@ -1,0 +1,83 @@
+name: Math Garden Poster
+
+on:
+  schedule:
+    # GitHub Actions cron is ALWAYS UTC. Target is 5:00-6:00 AM Chicago.
+    #   CDT (Mar-Nov, UTC-5)  ->  10:00 UTC
+    #   CST (Nov-Mar, UTC-6)  ->  11:00 UTC
+    # The script's 5am floor drops runs that are too early for the season,
+    # and last_posted_date stops double posts. The later ones are catch-ups
+    # in case GitHub delays or skips a run, or the plate was late.
+    - cron: '3 10 * * *'
+    - cron: '3 11 * * *'
+    - cron: '33 12 * * *'
+    - cron: '33 14 * * *'
+  # Manual button: Actions tab -> Math Garden Poster -> Run workflow
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Post the latest plate right now (ignores time and once-per-day guards)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: math-garden-poster
+  cancel-in-progress: false
+
+jobs:
+  post:
+    name: Post today's plate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install requests tzdata
+
+      - name: Run Math Garden Poster
+        env:
+          MATH_GARDEN_WEBHOOK: ${{ secrets.MATH_GARDEN_WEBHOOK }}
+          FORCE_POST: ${{ github.event_name == 'workflow_dispatch' && inputs.force || 'false' }}
+        run: python math_garden_post.py
+
+      # Retries because the other bots in this repo commit state often.
+      - name: Commit updated state
+        run: |
+          if [[ -z "$(git status --porcelain math_garden_state.json)" ]]; then
+            echo "ℹ️ No state changes to commit."
+            exit 0
+          fi
+
+          git config user.name  "math-garden[bot]"
+          git config user.email "math-garden[bot]@users.noreply.github.com"
+          git add math_garden_state.json
+          git commit -m "🎨 Math Garden: update post state [skip ci]"
+
+          for attempt in 1 2 3 4 5; do
+            if git pull --rebase --autostash origin "${GITHUB_REF_NAME}" \
+               && git push origin "HEAD:${GITHUB_REF_NAME}"; then
+              echo "✅ State committed (attempt ${attempt})."
+              exit 0
+            fi
+            echo "⚠️ Push attempt ${attempt} failed — retrying..."
+            git rebase --abort 2>/dev/null || true
+            sleep $((attempt * 5))
+          done
+
+          echo "❌ Could not push state after 5 attempts."
+          exit 1
