@@ -1,10 +1,5 @@
 {
  "ids": [
-  "https://nypost.com/?post_type=article&p=41694400",
-  "https://nypost.com/?post_type=article&p=41696835",
-  "https://thehill.com/?p=6202503",
-  "CBMiwgFBVV95cUxQSW1qclJEWjVTQTNNU0hWWndTVFlOWFpNY1RqQ1I5Z0F2anRxTE5IQnlTTDhjeU9uUGV2anlLaVBfMFdPc0k5eDJVTVk4VTlVbnVZX0VwVnBEMnhHX19fTGRvX2NrQnNJeGN5MzBBaXBLb3d3Y25JdHpjSXFQMENoa01vNk0yLXVLRVBGZjlHLVFuUmI0QWp5aFBBRzRUSDdNMkpCQ1lJVExIei0zVFFiY0x2eVBPcFJ3d2NCeGN6REF0dw",
-  "CBMixwFBVV95cUxOMmlsU2hJcDdTX3k3M3pDbnVTb2MyY2ZxNnFnR0pxOTJGZ3lJQ05IN3VVUzRrS2RMalRfMTVJWEUweHplSllFLVkxZjN2akhUUnp4REZjanNMTVl1SFJGQTBJOXlpblNOb1RiT1NzVHFwLW5ESG5ieU1icU1qemI5NERsdWd1b3BpbWxRRWZLWXEzTzZrT2EwNExKb3R3NlU1RVBsNGtFWFZrNHlSbFN3ZTdJdFUzT1ZKVXVtV1BtSmc5aEg1Mi1r",
   "CBMiuAFBVV95cUxOczVJdExJemsyb3VJRXpub29Fb0tiLWxLY2JtZEtaYVdWdXJDZ0tZVDZmWm43TEpBVW41cV9uTnQtd2Z1WXdCdkZ1SXhtZHR5Zm1LNlF3Z0JkTGZaNG1qR083a2hnTnd3S2tpajVRSmxlMEptV1JxZEhRdmpvbkFCRzRrQWpZY3VOeGhGTnlZdEg3M3Z0RUU0WUhIaGdGUTR5UFpfbmN5MUk5LWQzT1NCVjdKeHNiNzc5",
   "CBMiuAFBVV95cUxPeFByUUZ4blNDWU4zaHpuR2hnNnp2eGJ6bDhMT1pkMXM0UnpHRHhrVndZWFJTNElLMFpUUTVPNE9tYVpsM09XWVRXWXUxUW0tX3Z3QXYwWFMyNGwzTHkzc0MyaV84TjBIeDVlbFZmRE1SeVN0OG1OTzRrNWp1Si1WRzdPbnltaWgtcTQtQmJZamFEeVlEWHI4bUNISU1Fc0oya18wZ01SV3gxUlRTd1JYTEx3YTYyZ1NU",
   "https://www.bbc.co.uk/news/articles/cw8rzzx46jd5o#1",
@@ -799,39 +794,14 @@
   "CBMiiwFBVV95cUxOSkRTUVVycHNyX2JzRDdyZExjem1neTFubEZndi1EUEV1T2RveVk1alByNDIwMTRDV1RSSUdsams2WDV5OEJhYUNmZE1mMTg2aG03ckRveXFMcGVlSDBUTUxPUEFwOFRqMk9HYVJuQUJBZ01IZDFSQU55U0hjdmJBalVRbDNkdUNmWEp3",
   "CBMiugFBVV95cUxNOU1OU213cGJwWXdycFBsT1R6VXcwR0paX2Zza0J2c3Q1d2RxSVA5M2ptMWJidDlJNmlqTnRwQjZ6QjJpMGNwN0oxTm5aQ0VTWkZsMC0xaWN2X2QwWi1OQlFhNE9ycmI2dWluQWQxMkozNGFjZDBVZjczOFlhbzlMVlFXUEQ2Y1kzblhRUVpsblltX3l4RVdILTNEMl96Z1F2OTcxcWlSUHA4OUt3Q3laMlU1clBnaXRySGc",
   "https://nypost.com/?post_type=article&p=42349174",
-  "CBMimgFBVV95cUxQRmYzYU9ZVFdYejBVRFVvcG9iLUppVnhWMmVIRERsSC1mRGd4OGwwa0pKZlVscVVFSDVsOUVpUXlrNjY1Z3ZLUHB3VlhrWDlxVFo4TGVETTNUYkp3YkRRYUNGQlFodEZCRTcteVZDdlNFem9wbGRLalhKYUhqUE9uQnRyZkJjVnZTM0JrVEs2OUpyYjFRd05xZUdB"
+  "CBMimgFBVV95cUxQRmYzYU9ZVFdYejBVRFVvcG9iLUppVnhWMmVIRERsSC1mRGd4OGwwa0pKZlVscVVFSDVsOUVpUXlrNjY1Z3ZLUHB3VlhrWDlxVFo4TGVETTNUYkp3YkRRYUNGQlFodEZCRTcteVZDdlNFem9wbGRLalhKYUhqUE9uQnRyZkJjVnZTM0JrVEs2OUpyYjFRd05xZUdB",
+  "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do#0",
+  "CBMiYkFVX3lxTE5jSlF0QWV1WXVJMnlURzFqU3AwYUVScmpnTU1tUGI3Y3FvWU9TV3ByaG41YldHUE5qZFhXSEJVMkdMM1lzbmdiTWswQmVlV2hTRm5VTDVtR2NXdjJiREM2RUJn",
+  "https://thehill.com/?p=6260781",
+  "https://thehill.com/?p=6260691",
+  "CBMifEFVX3lxTE4teFBwdjFzQUxCeGRaS1ZBZE1CTWtVNXpleFl5dF9zLWo5cTZzQWZJVG5HNER6NDM3ZjNhTW1jMjhReXRlN3NDelpuX0tvSGRiWHFtYzRiQjQ2UHhydm9OWDJzZ0l2MnUzdDh4OVJrTmxZak1NRU90UHhtMHg"
  ],
  "posts": [
-  {
-   "fp": "heidi house nominee overton pulls republicans senate support wavering white",
-   "title": "White House pulls FDA nominee Heidi Overton after wavering support from Senate Republicans",
-   "source": "AP",
-   "at": "2026-11-18T02:44:22.335298+00:00"
-  },
-  {
-   "fp": "heidi house lead nomination overton pulls white",
-   "title": "White House pulls nomination of Heidi Overton to lead FDA",
-   "source": "The Hill",
-   "at": "2026-11-18T02:44:24.097686+00:00"
-  },
-  {
-   "fp": "attention beat call earnings estimates instant nvidia turns view",
-   "title": "Instant view: Nvidia earnings beat estimates; attention turns to call",
-   "source": "Reuters",
-   "at": "2026-11-18T02:44:27.617434+00:00"
-  },
-  {
-   "fp": "agenda cede control democrats pressure schumer senate",
-   "title": "Senate Democrats pressure Schumer to cede more control over agenda",
-   "source": "The Hill",
-   "at": "2026-11-18T11:11:54.488379+00:00"
-  },
-  {
-   "fp": "apec china claims decline europe humiliating live putin speech summit trump visit welcomes",
-   "title": "Apec summit live: Xi welcomes Trump on China visit as Putin claims Europe in \u2018humiliating decline\u2019 in speech",
-   "source": "Guardian World",
-   "at": "2026-11-18T11:11:56.192307+00:00"
-  },
   {
    "fp": "anthropic broader despite frenzy prepares slump stock street wall",
    "title": "Wall Street prepares for Anthropic IPO frenzy, despite broader AI stock slump",
@@ -3201,14 +3171,39 @@
    "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
    "source": "AP",
    "at": "2026-12-05T02:02:45.591044+00:00"
+  },
+  {
+   "fp": "congress defends grilling huang jensen nvidia trump",
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "source": "BBC World",
+   "at": "2026-12-05T02:46:13.872229+00:00"
+  },
+  {
+   "fp": "edition journal print street wall",
+   "title": "Print Edition | Wall Street Journal",
+   "source": "WSJ",
+   "at": "2026-12-05T02:46:15.720839+00:00"
+  },
+  {
+   "fp": "2028 calendar follow hampshire incoming primary secretary state",
+   "title": "Incoming New Hampshire secretary of state says she won't follow DNC's 2028 primary calendar",
+   "source": "The Hill",
+   "at": "2026-12-05T02:46:17.694177+00:00"
+  },
+  {
+   "fp": "congress huang silicon splits valley",
+   "title": "Silicon Valley splits with Congress on Huang",
+   "source": "The Hill",
+   "at": "2026-12-05T02:46:19.404816+00:00"
+  },
+  {
+   "fp": "congress deal make opinion tariffs",
+   "title": "Opinion | Congress Can Make a Deal on Tariffs",
+   "source": "WSJ",
+   "at": "2026-12-05T02:46:21.228671+00:00"
   }
  ],
  "titles": [
-  "heidi house nominee overton pulls republicans senate support wavering white",
-  "heidi house lead nomination overton pulls white",
-  "attention beat call earnings estimates instant nvidia turns view",
-  "agenda cede control democrats pressure schumer senate",
-  "apec china claims decline europe humiliating live putin speech summit trump visit welcomes",
   "anthropic broader despite frenzy prepares slump stock street wall",
   "alaska began counting democrats midterms race senate weeks",
   "ahead fears genocide grow impose judges myanmar ruling sanctions",
@@ -3603,6 +3598,11 @@
   "asia boost fragile gains look stocks tech",
   "court execution firing fort halt hasan hood killed nidal people squad supreme",
   "boss brooklyn building collapse deadly inspectors short union",
-  "huang interview know nvidia private recall times"
+  "huang interview know nvidia private recall times",
+  "congress defends grilling huang jensen nvidia trump",
+  "edition journal print street wall",
+  "2028 calendar follow hampshire incoming primary secretary state",
+  "congress huang silicon splits valley",
+  "congress deal make opinion tariffs"
  ]
 }
