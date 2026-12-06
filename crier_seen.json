@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://nypost.com/?post_type=article&p=41731201",
-  "CBMiuAFBVV95cUxOTnBEUW41TWNTbkhWaldTVkdWYXIzWUJXSU1LUWU3REtScmJHSGYwZXVxelZuSlhUeFJsaHZudGp0OWlURDV2UDVlZW9XczdpX1JjU01INk91RzMyblp0aGIya2d1QjFkUHJpczJkbzk2ak4tVWd6UXJBYUpMeXJfZW5pTUQtMU9YUUs4T1Jjb3FWc1JKbDd1RmkzcGQ3d2JoNE9uY2lpUTk5WURHUUJGVFBrazRHZWho",
-  "https://www.theguardian.com/world/2026/nov/07/new-zealand-election-too-close-to-call-vote-count",
   "https://thehill.com/?p=6205511",
   "https://nypost.com/?post_type=article&p=41732860",
   "CBMiuAFBVV95cUxOX0ZKOWoxY3FXdTV4bkFLUzlJVm9aMjBTdVI2Qi02R1hBNjJ3Nmx4QnBWLVl3WkdKc1p2MWVuOHYySmFOVWJ6Y3JzOUVsQzFzQnJnZ2JIYlZPZEc1V0NmSkN1V2FuMXpocFNUSVhhekVFRWxaOXZFTGJqUWxXZUNiTlctLWFKQU84Z2FuZEJ6MjJ6QkpKRl9PeVpPMmNsMENMQkZpVlp1WUlYRjQ4WVY1QW14TjBBRUVW",
@@ -799,27 +796,12 @@
   "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo#1",
   "https://nypost.com/?post_type=article&p=42376472",
   "https://www.washingtonexaminer.com/?p=4824475",
-  "https://thehill.com/?p=6259735"
+  "https://thehill.com/?p=6259735",
+  "https://nypost.com/?post_type=article&p=42404623",
+  "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
+  "https://thehill.com/?p=6262365"
  ],
  "posts": [
-  {
-   "fp": "close complex island jail mamdani plan rikers unveils zohran",
-   "title": "Zohran Mamdani unveils plan to close Rikers Island jail complex",
-   "source": "Guardian World",
-   "at": "2026-11-20T10:57:39.264691+00:00"
-  },
-  {
-   "fp": "billion dime exclusive hasn mobilize nvidia pledged street wall",
-   "title": "Exclusive | Wall Street Pledged to Mobilize $500 Billion for Nvidia\u2014but Hasn\u2019t Put Up a Dime",
-   "source": "WSJ",
-   "at": "2026-11-20T10:57:40.971243+00:00"
-  },
-  {
-   "fp": "european intensifies selloff stocks tech tumble",
-   "title": "European Tech Stocks Tumble as AI Selloff Intensifies",
-   "source": "WSJ",
-   "at": "2026-11-20T10:57:42.620310+00:00"
-  },
   {
    "fp": "hold rare strengthen summit ties",
    "title": "The U.K. and EU hold a rare summit to strengthen ties",
@@ -3201,12 +3183,27 @@
    "title": "How to renew the partnership between Congress and higher education",
    "source": "The Hill",
    "at": "2026-12-06T19:55:56.757614+00:00"
+  },
+  {
+   "fp": "chase fire grandma grandson himself opens police turning year",
+   "title": "NJ grandson, 25, opens fire on 86-year-old grandma before turning gun on himself after police chase",
+   "source": "New York Post",
+   "at": "2026-12-06T23:37:27.693115+00:00"
+  },
+  {
+   "fp": "alleged boat caribbean drug kills military strike",
+   "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+   "source": "Guardian World",
+   "at": "2026-12-06T23:37:29.442587+00:00"
+  },
+  {
+   "fp": "commander gaza hamas israel killed strike",
+   "title": "Israel says it killed Hamas commander in Gaza strike",
+   "source": "The Hill",
+   "at": "2026-12-06T23:37:31.194278+00:00"
   }
  ],
  "titles": [
-  "close complex island jail mamdani plan rikers unveils zohran",
-  "billion dime exclusive hasn mobilize nvidia pledged street wall",
-  "european intensifies selloff stocks tech tumble",
   "hold rare strengthen summit ties",
   "africa killed months nearly south three within women",
   "cops himself kids kills mexico turning wife young",
@@ -3603,6 +3600,9 @@
   "election gambian president term third tight wins",
   "2026 congress editor huang jensen letters testifies",
   "2028 announces full read retirement schumer senate",
-  "between congress education higher partnership renew"
+  "between congress education higher partnership renew",
+  "chase fire grandma grandson himself opens police turning year",
+  "alleged boat caribbean drug kills military strike",
+  "commander gaza hamas israel killed strike"
  ]
 }
