@@ -1,10 +1,5 @@
 {
  "ids": [
-  "https://www.theguardian.com/uk-news/2026/nov/07/sword-attack-gloucester-school-men-arrested-boy-injured",
-  "CBMiuAFBVV95cUxPRTFhVC1uNVB5TFlvcHRtb2h6RmJPdjY0SDZjdWRJSUw0RlVLUUtnbkFlNGtZRlczbE5RU1U0NEhIRG9Ya3ZmNVlRb243YWQ5OTNkNThoaG1ZYUxONkZsaDJTeTctek9yX3hidk5lVU9qRUJidG5PNkczQVhKcEJKMG5nZzdGSVhUZUJ0S3RwWFJqbmVzSFU5YmE3dDgtRllhUVpDNkxxdnN6Q21MQ1A1cjFPNjc4cUdx",
-  "CBMimgFBVV95cUxOT3JpbnhmUWhOUkNrNkUwYVdXYkk1cDFHbEVsVGlsOElHU1dkOUNWa3JVLUdsWkdlQ1A1aWlqbkRQMmVxMk1iRko4Vng5cWdKWTA2cVdBR0xaVUVWU3pQbjJveEFwbzhmTktUX0dyQWFxX3R4eU9zbFFaWTBBM3FRaDE1TW1pZFJHUlBJbVpGMHZCVnpZVV9FUGVn",
-  "https://nypost.com/?post_type=article&p=41725400",
-  "https://nypost.com/?post_type=article&p=41725171",
   "https://nypost.com/?post_type=article&p=41711041",
   "CBMiYkFVX3lxTE05OTZNLUFxa2tpMng5SXpheFJHY1RDOWx6RGJYcGN5OG42TXpiaFM0WExhRlFpWTJuSU9ENmt3R0Z1d3FycGl4RnRINEpnaERiT0NxRmQ0S1Utc3JfSmJLVkRB",
   "CBMiZ0FVX3lxTFBoRXFabEpDYThvalh6ektrQXRqYldZRzNvMzFBRTFrZDlablN2aTRvWkdoQi1QdUx2Z0ZMTUVxQ3BFUk1XUFA3LTNGOWtfS1l0N2Nhd25TZlZkZzRiZEE1a0JwV0lNN2M",
@@ -799,39 +794,14 @@
   "https://nypost.com/?post_type=article&p=42390726",
   "https://nypost.com/?post_type=article&p=42393194",
   "https://nypost.com/?post_type=article&p=42391903",
-  "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast"
+  "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+  "CBMiowFBVV95cUxNdzBtZXJ5TlQ3b0JYZlpTcDc4eE5zMHJNOGQ0S2xFSENkQkdnUFFUaGFtZTVoOEdLSWFvNE8yaEpUY2xtcjdiYk5URnFvRndKN1NDVGx1WXlCWjhIdldNZHlUQl84Nm1OeXRxRmYycEdESVNTNHR6S0FuQjU4c19jdzRpY0xPOFVfamFpU01EWUhrR1FJcXNHZXh2YUFKNkZoTGVN",
+  "https://www.theguardian.com/australia-news/2026/dec/06/albanese-vows-to-contest-2028-federal-election-amid-labor-disquiet-over-victorian-wipeout",
+  "CBMiVkFVX3lxTE9URXB4Y3VyQ0NnQ2pORHg0c21QQzBTeXpKU1cyaC1QNXhQeFpDeTlBVktsNFA4bnlRc08xNDI4VXFTeVhjcldaY1cxVzNTaG4zRUxKUUtB",
+  "https://news.sky.com/story/mi6-chief-blaise-metreweli-warns-of-russian-lies-boosted-by-ai-set-to-sway-key-european-elections-13620602",
+  "https://thehill.com/?p=6261652"
  ],
  "posts": [
-  {
-   "fp": "anthropic debut futures hopes jump market nasdaq strong",
-   "title": "Nasdaq futures jump on hopes for strong Anthropic market debut",
-   "source": "Reuters",
-   "at": "2026-11-19T11:10:56.110696+00:00"
-  },
-  {
-   "fp": "candidates confirms election fifa gianni infantino presidential stand",
-   "title": "FIFA confirms candidates to stand against Gianni Infantino in presidential election",
-   "source": "Sky News",
-   "at": "2026-11-19T11:10:57.805028+00:00"
-  },
-  {
-   "fp": "brisk diplomacy historic knocks minute putin school summit trump",
-   "title": "Trump knocks \u2018old school\u2019 diplomacy at historic but brisk 80-minute summit with Xi, Putin",
-   "source": "New York Post",
-   "at": "2026-11-19T11:10:59.474843+00:00"
-  },
-  {
-   "fp": "apec china held japan putin summit takaichi talks",
-   "title": "Japan says PM Takaichi, Putin held talks at APEC summit in China",
-   "source": "Reuters",
-   "at": "2026-11-19T11:11:01.134305+00:00"
-  },
-  {
-   "fp": "2026 california election midterm results",
-   "title": "2026 California Midterm Election Results",
-   "source": "AP",
-   "at": "2026-11-19T11:11:02.805771+00:00"
-  },
   {
    "fp": "brooklyn building collapse deadly horrifying matter seconds shows video",
    "title": "Horrifying new video shows deadly Brooklyn building collapse in matter of seconds",
@@ -3201,14 +3171,39 @@
    "title": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
    "source": "Guardian World",
    "at": "2026-12-06T00:58:50.512352+00:00"
+  },
+  {
+   "fp": "decent spoil stocks surprisingly year",
+   "title": "The Fed Could Spoil a Surprisingly Decent Year for Stocks",
+   "source": "WSJ",
+   "at": "2026-12-06T02:05:09.102446+00:00"
+  },
+  {
+   "fp": "2028 albanese contest disquiet election federal labor victorian vows wipeout",
+   "title": "Albanese vows to contest 2028 federal election amid Labor disquiet over Victorian wipeout",
+   "source": "Guardian World",
+   "at": "2026-12-06T02:05:10.826656+00:00"
+  },
+  {
+   "fp": "2026 archive december journal news street wall",
+   "title": "The Wall Street Journal's News Archive for December 6, 2026 - WSJ.com",
+   "source": "WSJ",
+   "at": "2026-12-06T02:05:12.547527+00:00"
+  },
+  {
+   "fp": "boosted chief election lies russian warns weaponised year",
+   "title": "MI6 chief warns of weaponised Russian lies boosted by AI during key election year",
+   "source": "Sky News",
+   "at": "2026-12-06T02:05:14.243138+00:00"
+  },
+  {
+   "fp": "congress continues deadline down faces funding huang preview saga shows sunday",
+   "title": "Sunday shows preview: Huang saga continues as Congress faces down funding deadline",
+   "source": "The Hill",
+   "at": "2026-12-06T02:05:15.928718+00:00"
   }
  ],
  "titles": [
-  "anthropic debut futures hopes jump market nasdaq strong",
-  "candidates confirms election fifa gianni infantino presidential stand",
-  "brisk diplomacy historic knocks minute putin school summit trump",
-  "apec china held japan putin summit takaichi talks",
-  "2026 california election midterm results",
   "brooklyn building collapse deadly horrifying matter seconds shows video",
   "aboard bound cruise florida outbreak ship sickened unknown",
   "dangerous declarations emergency flooding florida grows prompts rain torrential",
@@ -3603,6 +3598,11 @@
   "california crops deadly disease outbreak potential revealed scale targets treasured",
   "carville james lunatic predicts resignation slams strategist trump unhinged",
   "beach california cliff collapses onto pedestrian suddenly terror walkway",
-  "attack coast found human missing remains search shark south surfer suspected"
+  "attack coast found human missing remains search shark south surfer suspected",
+  "decent spoil stocks surprisingly year",
+  "2028 albanese contest disquiet election federal labor victorian vows wipeout",
+  "2026 archive december journal news street wall",
+  "boosted chief election lies russian warns weaponised year",
+  "congress continues deadline down faces funding huang preview saga shows sunday"
  ]
 }
