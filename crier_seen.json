@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://nypost.com/?post_type=article&p=41711041",
-  "CBMiYkFVX3lxTE05OTZNLUFxa2tpMng5SXpheFJHY1RDOWx6RGJYcGN5OG42TXpiaFM0WExhRlFpWTJuSU9ENmt3R0Z1d3FycGl4RnRINEpnaERiT0NxRmQ0S1Utc3JfSmJLVkRB",
-  "CBMiZ0FVX3lxTFBoRXFabEpDYThvalh6ektrQXRqYldZRzNvMzFBRTFrZDlablN2aTRvWkdoQi1QdUx2Z0ZMTUVxQ3BFUk1XUFA3LTNGOWtfS1l0N2Nhd25TZlZkZzRiZEE1a0JwV0lNN2M",
   "CBMirwFBVV95cUxQSzNIeXVrMVZhMWtXZ1ppbU9Kd2NYLUR4Tl9XcDU1RVJ5REN5RTU0MEFCMUxjMl83Q1FQdkR1VVFmOWJwdEJ3d0pGd1FRSWZCeTFOWGVmTHA3MTRxcjdqWjBQYTRkMUdtQmYyNUV2dXMzakdCZU1OR2pWSFAyZ0tEeGU4c283QXRmV2RLWXFtclp4RFUzaFlPZlBLVmVFenVtVDR0SEJlTGFISDc3MXBr",
   "https://www.bbc.co.uk/news/articles/c3ewev11g1e0o#0",
   "CBMipgFBVV95cUxNVGE5cWdNNmdGUVUta195UWctb3dsWEp2d0ZDRE5FQU02SDRwckpqa25JM2QxNk1wOTV5aXF4NDJiZnRZRzlCcm85RzNjOEltYktuc1NDQ2Y2UzJOc2VMQm5HaFZUR2FGdkNDMVhoazNkN1FTYTBVdWRDQjItS2c2ZUVoemlwVVg4X3Z6cVhtTEx4NWtVbjhSMm5NR1loaXVaUkNFOTVB",
@@ -799,27 +796,12 @@
   "https://www.theguardian.com/australia-news/2026/dec/06/albanese-vows-to-contest-2028-federal-election-amid-labor-disquiet-over-victorian-wipeout",
   "CBMiVkFVX3lxTE9URXB4Y3VyQ0NnQ2pORHg0c21QQzBTeXpKU1cyaC1QNXhQeFpDeTlBVktsNFA4bnlRc08xNDI4VXFTeVhjcldaY1cxVzNTaG4zRUxKUUtB",
   "https://news.sky.com/story/mi6-chief-blaise-metreweli-warns-of-russian-lies-boosted-by-ai-set-to-sway-key-european-elections-13620602",
-  "https://thehill.com/?p=6261652"
+  "https://thehill.com/?p=6261652",
+  "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo#0",
+  "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+  "https://nypost.com/?post_type=article&p=42395932"
  ],
  "posts": [
-  {
-   "fp": "brooklyn building collapse deadly horrifying matter seconds shows video",
-   "title": "Horrifying new video shows deadly Brooklyn building collapse in matter of seconds",
-   "source": "New York Post",
-   "at": "2026-11-19T17:52:52.034434+00:00"
-  },
-  {
-   "fp": "aboard bound cruise florida outbreak ship sickened unknown",
-   "title": "148 aboard Florida-bound cruise ship sickened by 'unknown' GI outbreak: CDC",
-   "source": "The Hill",
-   "at": "2026-11-19T17:52:53.829002+00:00"
-  },
-  {
-   "fp": "dangerous declarations emergency flooding florida grows prompts rain torrential",
-   "title": "Torrential Florida rain prompts emergency declarations as dangerous flooding grows",
-   "source": "New York Post",
-   "at": "2026-11-19T17:52:55.651074+00:00"
-  },
   {
    "fp": "armored ceasefire hamas incursion israel launches since territory",
    "title": "Israel launches first armored incursion into Hamas territory since ceasefire",
@@ -3201,12 +3183,27 @@
    "title": "Sunday shows preview: Huang saga continues as Congress faces down funding deadline",
    "source": "The Hill",
    "at": "2026-12-06T02:05:15.928718+00:00"
+  },
+  {
+   "fp": "chief gaza hamas killed military overnight strike",
+   "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+   "source": "BBC World",
+   "at": "2026-12-06T08:37:18.943627+00:00"
+  },
+  {
+   "fp": "attack beach bondi gather honour sydney terror thousands victims",
+   "title": "Thousands gather at Sydney\u2019s Bondi beach to honour victims of terror attack",
+   "source": "Guardian World",
+   "at": "2026-12-06T08:37:20.573867+00:00"
+  },
+  {
+   "fp": "allegedly breaking chief confronting custody fatally minnesota police shot suspects",
+   "title": "Minnesota police chief fatally shot confronting suspects allegedly breaking into his car, 2 in custody",
+   "source": "New York Post",
+   "at": "2026-12-06T08:37:22.492393+00:00"
   }
  ],
  "titles": [
-  "brooklyn building collapse deadly horrifying matter seconds shows video",
-  "aboard bound cruise florida outbreak ship sickened unknown",
-  "dangerous declarations emergency flooding florida grows prompts rain torrential",
   "armored ceasefire hamas incursion israel launches since territory",
   "allege british find kill lured murdered prosecutors someone trying woman",
   "base food future moon potatoes scientists source space spuds",
@@ -3603,6 +3600,9 @@
   "2028 albanese contest disquiet election federal labor victorian vows wipeout",
   "2026 archive december journal news street wall",
   "boosted chief election lies russian warns weaponised year",
-  "congress continues deadline down faces funding huang preview saga shows sunday"
+  "congress continues deadline down faces funding huang preview saga shows sunday",
+  "chief gaza hamas killed military overnight strike",
+  "attack beach bondi gather honour sydney terror thousands victims",
+  "allegedly breaking chief confronting custody fatally minnesota police shot suspects"
  ]
 }
