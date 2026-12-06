@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://nypost.com/?post_type=article&p=41731670",
   "https://nypost.com/?post_type=article&p=41565245",
   "https://news.sky.com/story/british-national-among-six-killed-by-far-right-gunman-in-krakow-rampage-13609612",
   "CBMif0FVX3lxTE4tTFBxck1yQUZOejFWdUk0TUxZcDBlYjlRbnJIUWVXZ2YxZWUza2hIZUtHeFhzdkxyYU5ZcGcxZHl0RzdjYU1kYl9UeTZTY1ZybVJHU2xCcTJPVDJhel9VRDhpLVZjMUU0Q2RPRXVkYTRwOTBQNkc5YmE2UVJoS28",
@@ -799,15 +798,10 @@
   "https://nypost.com/?post_type=article&p=42397925",
   "CBMilwFBVV95cUxQMUZYN3ZuRENJTTEwQlpPV1VDcWpsdFk4SkEzZnhicks4M2VnMWRuSDlzaTZwRjNKVXMxZjU2bEZRU2lZalRsOEpmcWZkbFFZcXpPcVN1dDMxOUhWRXZKTHhGR192QjhWcGRnYmtTNXNlZmlKMFllUjJQNGpNNUJsTXhBME9jYU1sMW1TeXU5ZFNTSjg5SXdJ",
   "CBMijgFBVV95cUxPXzIxbUJqRlNXdkhaU2tUQk51dFFFbnJ4TXdVQUVobmFia0UyMkV0SnFrSzBNUDVtb2F3alB6ay1ueWQ4YjNORDZ3T2tXRmROa3V6T04tZHVmcEJvRld0N0ZDUFB5eHhabUc3aF9GR3FPeW9EZmd4LWxSVG15eGRmVjg1X2djVm5jSGduSUJB",
-  "https://www.washingtonexaminer.com/?p=4824448"
+  "https://www.washingtonexaminer.com/?p=4824448",
+  "CBMinwFBVV95cUxObDFBSU4zNFFNTGU5amE3Z1dzMGFHSVZGY1hFZE5pRnNyZ0QzU1psblNWNTkxWDBmckpNYnlhR1FBLWItYk1jWTdON3k0clNQcFp4azhLSUZiRkk2WTEyazZBMXhDR0dTeHpGRU5wdEo0LU5tQzFkRWszVElWVWp6STZjOGNPV0dzTjhEU1l1cDNQR3VaNEt5ZlQyRkVhUms"
  ],
  "posts": [
-  {
-   "fp": "anthropic becomes companies debut market public stock valuable world",
-   "title": "Anthropic becomes one of world's most valuable public companies in stock market debut",
-   "source": "BBC World",
-   "at": "2026-11-20T02:01:45.758491+00:00"
-  },
   {
    "fp": "attempt block bombings iran republicans senate stop",
    "title": "Senate Republicans block attempt to stop Iran bombings",
@@ -3201,10 +3195,15 @@
    "title": "Israeli strike kills Hamas military chief and three others in Gaza",
    "source": "Washington Examiner",
    "at": "2026-12-06T17:26:51.602674+00:00"
+  },
+  {
+   "fp": "boss huge london payday shows snubbed",
+   "title": "Arm boss\u2019s huge payday shows why it snubbed London",
+   "source": "Telegraph",
+   "at": "2026-12-06T19:07:22.566128+00:00"
   }
  ],
  "titles": [
-  "anthropic becomes companies debut market public stock valuable world",
   "attempt block bombings iran republicans senate stop",
   "about accused belongings brother dead fight identical shooting teen touching twin washington",
   "allegedly assaulted choked classmate college kill report sexually student threatened",
@@ -3603,6 +3602,7 @@
   "crash halloween killed kristine lapd nuys poulos shows video",
   "building collapses east indonesia java market",
   "across arkansas city damages dangerous pushes south storm system tornado",
-  "chief gaza hamas israeli kills military others strike three"
+  "chief gaza hamas israeli kills military others strike three",
+  "boss huge london payday shows snubbed"
  ]
 }
