@@ -1,9 +1,5 @@
 {
  "ids": [
-  "https://thehill.com/?p=6205511",
-  "https://nypost.com/?post_type=article&p=41732860",
-  "CBMiuAFBVV95cUxOX0ZKOWoxY3FXdTV4bkFLUzlJVm9aMjBTdVI2Qi02R1hBNjJ3Nmx4QnBWLVl3WkdKc1p2MWVuOHYySmFOVWJ6Y3JzOUVsQzFzQnJnZ2JIYlZPZEc1V0NmSkN1V2FuMXpocFNUSVhhekVFRWxaOXZFTGJqUWxXZUNiTlctLWFKQU84Z2FuZEJ6MjJ6QkpKRl9PeVpPMmNsMENMQkZpVlp1WUlYRjQ4WVY1QW14TjBBRUVW",
-  "CBMisgFBVV95cUxQSUgxREN6NVNtMUNLYktMTVN0WVNESXFSLTBnUWhXbXF1VGE0bHFxeGRKbU5hUUI2VmJEbHd3enVFSHZTaFR3LUtHX3hNVzZNSmRXNzdFYzR0MkRyTmNiQ3ZNMFFHcmtaLVl4Rjh6QnVGZHFXUTRRWUVQeDNGMDAxbEllS0hHV3FGV21VM1ZReE1hQndDcG5qYU9MbUVKMWNaWnhVTnEwUmtzeTdGejQ3ZHB3",
   "CBMiigFBVV95cUxNRlFBQUVJWlZsZk1TTHI1b05LMTNoc2RYUWE2ZjJ5ZERoTVpmNDBQdGJmOC1pOFBIRTVoUmVSZ3FwQjBaRklZbEhuNUlVMEJOWmVLc0thMi02UUxhcFkzU2o2SVlVUkM1OGI2VUt4Yy10MUFTSDJxTW80LXktdkxiQ0FpNVlhUnVlZEE",
   "CBMid0FVX3lxTE9XVkVGNG9SU0VuMVdUcTVEbjdicUdlUWhFTGdxX0RyZFRKR3RiY1N3OGR0UDZEbHBSRWIwTWhEOE5qNXJlNVhHUmZPZ0F3eGRDZG5zclVxREpCMC1tX2hGQ2dRVHdjX0xtRGpkZmVaNTZsc2RjcjZB",
   "https://thehill.com/?p=6206385",
@@ -799,33 +795,13 @@
   "https://thehill.com/?p=6259735",
   "https://nypost.com/?post_type=article&p=42404623",
   "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
-  "https://thehill.com/?p=6262365"
+  "https://thehill.com/?p=6262365",
+  "CBMiiwFBVV95cUxQYzlocHFQLWpVa0c5R05uRDMyd0c4MFJXTzNuQ2s3Nmg4cVhCaldYV3p5WUZTWFJ4aHpkYkMwZG51LWZLQWJkTlpaZFhUV3ZlSWxjS2RCdFlpdXVhcHJZT3pRZHhmU3UzLWFIX0FpX2FXazZpVlVmY3lmYWQtU051R1pHazNQX1MtWjk4",
+  "CBMijAFBVV95cUxNSjNrUmhFM3BNZmhxLU51THZNZl9DckdMbzB0YUF0QlN6N0F2WklrRU56Y2I4RUc5cFhRRzNMQlVaQU1lZmczNDd1UEk2LXUwS0ZQeVdJZFNHeFZhNzBXTEo0OHQ0b2x2SkxncGJBNDQybTg4UUZyTS1Ta3NIWEFPZDB0RGk5SmlNMTBncQ",
+  "CBMiswFBVV95cUxPNUtDUlhaTWE0WThsbW5LeEpTVW01bVBULTJjUHI3NXh4d1hYb2hxbXJFUXVTZTNIMjA2TXFHV2lEdFhpaDYyX184enQ2N2tqMVVlUHVoNVdZc1EyWEFHS1ZsZ0NNRmo5cjJQWTNEcEQ5XzI5cW40bTJndDAtSzl0UTJnakpEa182T3JFTzk5VC1rTE1yaVpOQzVLc0RSMzB4VlhmY2VhUnAweDJ4QTdHcVQwRQ",
+  "CBMigAFBVV95cUxNVkdqVzVaLWhncmk4SVJwRnBGallnbVJrVzZ1X01DOExnN1FXZ0NkQ0FXa0t5aHJiWlNndHM3TEtKOGZzXzNuNVNpZWM4QXJLNzNZc1RNbWdhR056NnFCS0dyWkYzWVJNWDV4VE9fMWkxVktkMGxUSm5ucnNBU2lYbw"
  ],
  "posts": [
-  {
-   "fp": "hold rare strengthen summit ties",
-   "title": "The U.K. and EU hold a rare summit to strengthen ties",
-   "source": "NPR News",
-   "at": "2026-11-20T10:57:44.323656+00:00"
-  },
-  {
-   "fp": "africa killed months nearly south three within women",
-   "title": "Nearly 600 women killed in South Africa within three months",
-   "source": "BBC World",
-   "at": "2026-11-20T16:19:55.463261+00:00"
-  },
-  {
-   "fp": "cops himself kids kills mexico turning wife young",
-   "title": "New Mexico dad kills wife, two young kids before turning gun on himself: cops",
-   "source": "New York Post",
-   "at": "2026-11-20T16:19:57.165579+00:00"
-  },
-  {
-   "fp": "breaking down ever guard knicks rotation unpredictable",
-   "title": "Breaking down the Knicks guard rotation \u2014 which is as unpredictable as ever",
-   "source": "New York Post",
-   "at": "2026-11-20T16:19:58.873690+00:00"
-  },
   {
    "fp": "chairman christians ethiopia foreign horrific killed relations senate trend warns",
    "title": "Senate foreign relations chairman warns of 'horrific trend' as Christians killed in Ethiopia",
@@ -3201,13 +3177,33 @@
    "title": "Israel says it killed Hamas commander in Gaza strike",
    "source": "The Hill",
    "at": "2026-12-06T23:37:31.194278+00:00"
+  },
+  {
+   "fp": "chip gains lead nikkei rises stocks",
+   "title": "Nikkei Rises 1.0%; Chip Stocks Lead Gains",
+   "source": "WSJ",
+   "at": "2026-12-07T02:16:57.801221+00:00"
+  },
+  {
+   "fp": "endless step stocks toward trade",
+   "title": "US stocks step toward era of endless trade",
+   "source": "Reuters",
+   "at": "2026-12-07T02:16:59.523081+00:00"
+  },
+  {
+   "fp": "about beginning nasdaq nyse only open overnight",
+   "title": "NYSE and Nasdaq Are About to Open Overnight. It\u2019s Only the Beginning.",
+   "source": "WSJ",
+   "at": "2026-12-07T02:17:01.591434+00:00"
+  },
+  {
+   "fp": "adama barrow controversial election gambia president secures term third",
+   "title": "President Adama Barrow secures controversial third term in Gambia\u2019s election",
+   "source": "AP",
+   "at": "2026-12-07T02:17:03.475138+00:00"
   }
  ],
  "titles": [
-  "hold rare strengthen summit ties",
-  "africa killed months nearly south three within women",
-  "cops himself kids kills mexico turning wife young",
-  "breaking down ever guard knicks rotation unpredictable",
   "chairman christians ethiopia foreign horrific killed relations senate trend warns",
   "about congo ebola learning outbreak rare scientists virus",
   "2026 anthropic correction dives enter gains loses nasdaq territory",
@@ -3603,6 +3599,10 @@
   "between congress education higher partnership renew",
   "chase fire grandma grandson himself opens police turning year",
   "alleged boat caribbean drug kills military strike",
-  "commander gaza hamas israel killed strike"
+  "commander gaza hamas israel killed strike",
+  "chip gains lead nikkei rises stocks",
+  "endless step stocks toward trade",
+  "about beginning nasdaq nyse only open overnight",
+  "adama barrow controversial election gambia president secures term third"
  ]
 }
