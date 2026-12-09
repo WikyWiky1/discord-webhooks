@@ -1,11 +1,5 @@
 {
  "ids": [
-  "https://nypost.com/?post_type=article&p=41742114",
-  "https://www.theguardian.com/world/2026/nov/09/krakow-shooting-suspected-gunman-dead",
-  "CBMiQ0FVX3lxTE8zbFZLTmlvQV92TXBRZ1JoakZqWFA1NGJTWGxTTGVvVmJWNVhnNmItd0VuOGpmb0Z4eUZ5REhnWURuelU",
-  "https://www.bbc.co.uk/news/articles/cq62y01r2313o#0",
-  "CBMipwFBVV95cUxQTjNxNGt4cHhqZGpjWXRWcXM3U1FLZVpPWVQtWjBwU3FMYmg4eDJzbzIwWEFNb0s5RUhIdHJYMGQtcVQwamNyOHBPQ1pzY1c3RGxtYWNDcHc0MmFETlgtTmoxRHFlUldZUXpRVzJBSVlFSHJ0U1p2SlBhLXJPV2R5cWI0d1o4MHFxa1lwTTl5VnVHVllRZnE0NjBlU1JSMVRGaTI2V0lJMA",
-  "CBMidkFVX3lxTFA4enRaeHJDeGpCMWZUekgtQm9USWtvTFczWlV6OFkxWmZzenllZFlKT0F6UUJXdDdrQmxnXzZmVW0wblZBaVBNeVh6QVR0Wmh6TGNDZk9UMTZfSWZ4MFIzVkZfamJpekhfM3ExNGduVjY2N1doMVE",
   "https://www.npr.org/2026/11/09/nx-s1-6030633/congress-is-coming-back-to-washington-heres-what-to-expect",
   "https://www.npr.org/2026/11/09/nx-s1-6029641/palantir-congress-jon-tester-investigations",
   "CBMid0FVX3lxTE9HMEZ1QUI4OGozSS1aN3Zrd0tSRDJIVVoyNmx2QldNczdqREhwaTFSRHlHR1c3dS1oNzRuc193NlhBOHBzVjcxUTNldHN0dXZjbXV6SDJ0Xy1qZk9HZ3VJb2xLcWV1ZkJ1ZnBkRDl0N0I3UEtmYVhN",
@@ -799,45 +793,15 @@
   "CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg",
   "CBMiwgFBVV95cUxNUVRid2VBRzhHSnVMcWh0NmhmVGdVa2UxNFJGbHpHYUdQVlJDRllsdmVtNmhBMEFQVG1IMnRma0dSX1NiUGQxR2V0OVIyR3hyWE5VMXJqLU15MHJkQUg0OWNBMmx1NTRvU2RCdlJSMjFuZ0E2RG82V19SdmxvM2pIMjlMV1hHQmg2ZHZFUE5GWWNCVDZ2WWIzVlU4M3B4ei01WS1UZmxuczd3eElUZV8yREVqaEJlQlpXUTBMdHNlOVlBQQ",
   "CBMiqAFBVV95cUxPMHg1N3ZNcE5XSzNBVTgzclNwVFVZVHVvWHl1V1NZdDd4SFdKeDBydDNIRHJyTFYwWmN4aTJSMjFlc1AtcjJoaTdBNG15SWxobXAzV2ZyazZLbWpHaFlzVlZPbzZqVWlJT0JCMGozYjcycnZGQ041cXpRQkdJeWIxYzVOWVliMFdybTRhQVc4cGdrQUNBbmVDcU5mOENmNHhQbGF2MEhvMy0",
-  "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting"
+  "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+  "CBMimwFBVV95cUxOU0piX0pGcWtfa1VfM0xLbU14eXFndzR2bFcwM2JEaGpZOWswQzcxNDRPUGFkWnVzcW9uU2hPOFk2X2V2akYxQjdXTEp3dUpqaXpOTEQ5XzN3RjBfTERkdnlEVDZmMnhXVDJFYnNLRHJ2RGRkalN1cG1PSUdLaWdaaWZ3ZlVOOFBWZXoxTHdHQjFiTTY1R1pmNmV3UQ",
+  "CBMiYkFVX3lxTE1DTEFZaXZGeldEcjhaY3d3TjJZMGNEZEcwTVU2akgxVEViLXhHWjFyZ05ONFctYXlhU1k2bGFtbDRIRmxOM1hqT1J4aTJWbWkwWnJ5VFJlaTVGcFlvTlRMNEZB",
+  "CBMiuwFBVV95cUxPOS1keEJkR3lrMzAtWEFLMkZDUlZ3VDBSZTVSV3E5Vy1aV0tlbWZ3MTVraXhWbXBXRnBpdjgwS3VJdVBUMk83Y2NRYklvcnY2YjJFclBsTGR3LWxweHJkMVR1dTJPdmUxWTBQZ2xTVEpxQ1dhRHBnb0M2LUhMS3QyQkU0eGFFZnJmTW9nM3dZYnV1Y20tWTlWdGVkY01oeEJ4VzNuNDBkQklCbUtiQ1hvUk4yc1l5N2ZmVElv",
+  "https://nypost.com/?post_type=article&p=42444197",
+  "https://www.washingtonexaminer.com/?p=4827441",
+  "CBMingFBVV95cUxNR1RoVFJWU1lPOElPVVhsanNRX0x4X011Vy1YaWYzNGFRc2tkc3V5RG9MRDJRR0FJR2FTLXpnbzEyY0tNZkxwY1FJbE9BOV9WRllTcEF4ajc4clNaVDcwZzlMNi1BQzZVZ2tXSWFhYXhDMG13U1czTE5zSVdkOHMwcTZfMDN2Vk51TVh1WEN4ZENWV2pJSFhJTWRaSU9LZw"
  ],
  "posts": [
-  {
-   "fp": "climate close cop31 deal final president summit talks",
-   "title": "COP31 climate talks close to final deal, says summit president",
-   "source": "Reuters World",
-   "at": "2026-11-22T00:58:21.416857+00:00"
-  },
-  {
-   "fp": "card credit interest rate trump",
-   "title": "Trump on credit card interest rate cap: \u2018I would do it\u2019",
-   "source": "Washington Examiner",
-   "at": "2026-11-22T00:58:23.143436+00:00"
-  },
-  {
-   "fp": "congress latest news updates",
-   "title": "U.S. Congress | Latest News & Updates",
-   "source": "AP",
-   "at": "2026-11-22T00:58:24.923913+00:00"
-  },
-  {
-   "fp": "baby brawl cops erupts girl help including killed mass ohio rush shooting shower teen then",
-   "title": "3 killed, including teen girl, in mass shooting at Ohio baby shower \u2014 then brawl erupts while cops rush in to help",
-   "source": "New York Post",
-   "at": "2026-11-22T03:28:28.789153+00:00"
-  },
-  {
-   "fp": "been billion deployed dollar nvidia pledged street wall",
-   "title": "Wall Street Pledged $500 Billion for Nvidia. Not a Dollar Has Been Deployed.",
-   "source": "WSJ",
-   "at": "2026-11-22T10:45:55.973245+00:00"
-  },
-  {
-   "fp": "gets loop mercury mission orbit pair spacecraft visitor years",
-   "title": "Mercury gets its first visitor in years as a pair of spacecraft loop into orbit in $2B mission",
-   "source": "New York Post",
-   "at": "2026-11-22T10:45:57.673356+00:00"
-  },
   {
    "fp": "attack cargo finland fire russian ship still",
    "title": "Russian cargo ship still on fire off Finland after attack",
@@ -3201,15 +3165,45 @@
    "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
    "source": "Guardian World",
    "at": "2026-12-09T02:14:45.685214+00:00"
+  },
+  {
+   "fp": "cybersecurity stocks vulnerabilities",
+   "title": "Cybersecurity Stocks Have Their Own Vulnerabilities",
+   "source": "WSJ",
+   "at": "2026-12-09T03:17:54.901312+00:00"
+  },
+  {
+   "fp": "edition journal print street wall",
+   "title": "Print Edition | Wall Street Journal",
+   "source": "WSJ",
+   "at": "2026-12-09T03:17:56.554091+00:00"
+  },
+  {
+   "fp": "2028 announces campaign cortez ocasio passing presidential replace schumer senate",
+   "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
+   "source": "AP",
+   "at": "2026-12-09T03:17:58.190613+00:00"
+  },
+  {
+   "fp": "gavin good news newsom plans presidential senate",
+   "title": "AOC\u2019s Senate run is good news for Gavin Newsom\u2019s presidential plans",
+   "source": "New York Post",
+   "at": "2026-12-09T03:17:59.854795+00:00"
+  },
+  {
+   "fp": "adieu bids congress final floor house pelosi speech",
+   "title": "Pelosi bids adieu to Congress in final House floor speech",
+   "source": "Washington Examiner",
+   "at": "2026-12-09T03:18:01.600501+00:00"
+  },
+  {
+   "fp": "address caps congress farewell nearly pelosi years",
+   "title": "Pelosi\u2019s farewell address caps nearly 40 years in Congress",
+   "source": "AP",
+   "at": "2026-12-09T03:18:03.248362+00:00"
   }
  ],
  "titles": [
-  "climate close cop31 deal final president summit talks",
-  "card credit interest rate trump",
-  "congress latest news updates",
-  "baby brawl cops erupts girl help including killed mass ohio rush shooting shower teen then",
-  "been billion deployed dollar nvidia pledged street wall",
-  "gets loop mercury mission orbit pair spacecraft visitor years",
   "attack cargo finland fire russian ship still",
   "america attack christmas george gift greatest icons post surprise washington",
   "attack bound finland fire gulf russia ship still",
@@ -3603,6 +3597,12 @@
   "deal narrowly nuclear rejects saudi senate stop trump",
   "anthropic breaking code developing improved methods stop users",
   "attack chef chinese fatal following guard increase national nypd presence subway",
-  "attack canada chatgpt deadly exchanged messages nearly school shooter"
+  "attack canada chatgpt deadly exchanged messages nearly school shooter",
+  "cybersecurity stocks vulnerabilities",
+  "edition journal print street wall",
+  "2028 announces campaign cortez ocasio passing presidential replace schumer senate",
+  "gavin good news newsom plans presidential senate",
+  "adieu bids congress final floor house pelosi speech",
+  "address caps congress farewell nearly pelosi years"
  ]
 }
