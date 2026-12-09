@@ -1,14 +1,5 @@
 {
  "ids": [
-  "https://thehill.com/?p=6204697",
-  "CBMihAFBVV95cUxNUDhuREROVnFDbm1TeWMwbG8wT3V2SVNCcU5MZEFNZ3BKWTFZcUt4ei1kcXFSa0tUc3psNExPTzRISEFzXy00NlRWeUo1ZzNyYXF0V0JPSGk1cGhXY2wxMGhEaE5RQy1YZkQ5T29YSWhSZjVXUjZmZlF2bF9JaVFkamlibmQ",
-  "https://nypost.com/?post_type=article&p=41738883",
-  "https://www.bbc.co.uk/news/articles/c5x2vw4e1gx1o#0",
-  "https://www.theguardian.com/australia-news/2026/nov/09/beau-lamarre-condon-trial-reenacts-shooting-jesse-baird-ntwnfb",
-  "CBMixwFBVV95cUxPRFo2NjBsd2ZzTWNuTGtJOWZvbGVUanhLN0p2V1owR092a3o2emVkZllMWjc3YkF5aTJubFhzU3d2Z0FDT09FVWRyanJjdHVydVBkTkxDVmNjaERnYmljaDRZcUJGRTZUdDkxNFhhT3dXaW9RUS1McGc1eXZGT29yVm8wVWpNU25CenRqb3RJQmJIS3RickZfRnhBeEJFclppT3B2SVl4eXJMLXR3V0pTdjFpWHNLQWZpSFViMTVSM01WaE1QNXg0",
-  "CBMilwFBVV95cUxPWDhHNnR4YXhzTnY3WVRNVlBoRkJOTEdDYjhPOV9HeUtEVDl4WTBZS1BhcDBnd2tWWkRQVFR4NDhwZXhxaFJmVjF3V3p4bnpxLThlcHBDaS05dWRHVHlEeWpnSnRjU3laTkJ5eWRwVkZRSkF0MDZLU2owY1hHcGZqVTNhRjFCMVRicTVlcDdPdkRGT0t6MXc0",
-  "https://www.bbc.co.uk/news/articles/c6y434dw8319o#0",
-  "CBMiiAFBVV95cUxPdnlQdHBIY2F5b2k4MnlSNFpmSkd4WS1JMkNDVC1waUlXSzBmdWFDUEsxR05GaGVMN20yMHJVeTJUSkUxZ2ZnSERuUnRGLXpITkpOWDl0ekc5dGRGbDRxaDVER29yQ185TzdtWjNYMW8yTGJSeGltUjlJRS01U1lRQ3FjQl9jNEVh",
   "https://nypost.com/?post_type=article&p=41742114",
   "https://www.theguardian.com/world/2026/nov/09/krakow-shooting-suspected-gunman-dead",
   "CBMiQ0FVX3lxTE8zbFZLTmlvQV92TXBRZ1JoakZqWFA1NGJTWGxTTGVvVmJWNVhnNmItd0VuOGpmb0Z4eUZ5REhnWURuelU",
@@ -799,63 +790,18 @@
   "https://www.washingtonexaminer.com/?p=4826451",
   "https://www.washingtonexaminer.com/?p=4826171",
   "https://thehill.com/?p=6266205",
-  "CBMipAFBVV95cUxQVDBpSU9BdVhHOHF0amFKRUlDT1NCTnNHWWR4MFc5YXpUY1FVTzhsOG51TVpnOUM0RUJxUUdMVGpWT0VybjRXZk85d21yZE9PWXhpcHVyLXNDQ3NERjdvLTV6VW1OelpPemRqbjZsZmxGdXhBMko2RTJPZ3dPbG81MUdSenJKZ0RJRGMxV3V6d1E0SllmOEZBS0VlUWt5SERsdWtFSA"
+  "CBMipAFBVV95cUxQVDBpSU9BdVhHOHF0amFKRUlDT1NCTnNHWWR4MFc5YXpUY1FVTzhsOG51TVpnOUM0RUJxUUdMVGpWT0VybjRXZk85d21yZE9PWXhpcHVyLXNDQ3NERjdvLTV6VW1OelpPemRqbjZsZmxGdXhBMko2RTJPZ3dPbG81MUdSenJKZ0RJRGMxV3V6d1E0SllmOEZBS0VlUWt5SERsdWtFSA",
+  "https://news.sky.com/story/uk-urged-to-invest-in-second-nuclear-deterrent-as-threats-rise-13621764",
+  "CBMinAFBVV95cUxQNm96YnZqbVR2dTA2STZGYUJhZGxXMk4zU0FOeTExcHBsZ1hWUk9NUlZFNXFnbWlYOGsyQnhJdjVGSmFqaU5MRnJWcjRyNThTSlhFTTFOdjJGUVMtZjV6ajNNYjh5RDJvYnlZT1NhdWJXQlAxZ1JnNUtFb3J0RXVUZlRqVVNNdDJRVWlENWZVOG40SEI1NmZXd0tTQkc",
+  "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
+  "https://thehill.com/?p=6267594",
+  "CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ",
+  "CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg",
+  "CBMiwgFBVV95cUxNUVRid2VBRzhHSnVMcWh0NmhmVGdVa2UxNFJGbHpHYUdQVlJDRllsdmVtNmhBMEFQVG1IMnRma0dSX1NiUGQxR2V0OVIyR3hyWE5VMXJqLU15MHJkQUg0OWNBMmx1NTRvU2RCdlJSMjFuZ0E2RG82V19SdmxvM2pIMjlMV1hHQmg2ZHZFUE5GWWNCVDZ2WWIzVlU4M3B4ei01WS1UZmxuczd3eElUZV8yREVqaEJlQlpXUTBMdHNlOVlBQQ",
+  "CBMiqAFBVV95cUxPMHg1N3ZNcE5XSzNBVTgzclNwVFVZVHVvWHl1V1NZdDd4SFdKeDBydDNIRHJyTFYwWmN4aTJSMjFlc1AtcjJoaTdBNG15SWxobXAzV2ZyazZLbWpHaFlzVlZPbzZqVWlJT0JCMGozYjcycnZGQ041cXpRQkdJeWIxYzVOWVliMFdybTRhQVc4cGdrQUNBbmVDcU5mOENmNHhQbGF2MEhvMy0",
+  "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting"
  ],
  "posts": [
-  {
-   "fp": "congress court covid federal overturns pregnant remote voting workers",
-   "title": "Court overturns federal pregnant workers\u2019 law due to Congress\u2019s COVID-era remote voting",
-   "source": "Washington Examiner",
-   "at": "2026-11-21T18:45:02.569281+00:00"
-  },
-  {
-   "fp": "accesses agency confidential congress contractor information limits trump",
-   "title": "Trump limits Congress's accesses to confidential agency, contractor information",
-   "source": "The Hill",
-   "at": "2026-11-21T18:45:04.499280+00:00"
-  },
-  {
-   "fp": "admits allah grinning jogger killed nypd post told",
-   "title": "Grinning ex-NYPD cop admits to The Post that he killed NYC jogger \u2014 and says \u2018Allah told me to\u2019",
-   "source": "New York Post",
-   "at": "2026-11-21T23:39:41.677088+00:00"
-  },
-  {
-   "fp": "authorities dead flinders found island linked officer police shooting tasmanian",
-   "title": "Man found dead on Flinders Island linked to shooting of police officer, Tasmanian authorities say",
-   "source": "Guardian World",
-   "at": "2026-11-21T23:39:43.469912+00:00"
-  },
-  {
-   "fp": "chapo dead dramatic drug isidro kingpin leaves mexican perp raid shows video walked",
-   "title": "Dramatic video shows Mexican drug kingpin \u2018Chapo Isidro\u2019 perp-walked after raid leaves 11 dead",
-   "source": "New York Post",
-   "at": "2026-11-21T23:39:45.306206+00:00"
-  },
-  {
-   "fp": "bloody captured cartel dead firefight leader left mexico northern",
-   "title": "Cartel leader captured in northern Mexico in a bloody firefight that left 11 dead",
-   "source": "AP",
-   "at": "2026-11-21T23:39:47.032199+00:00"
-  },
-  {
-   "fp": "aukus australia budget comments congressional criticises office",
-   "title": "Australia criticises US Congressional Budget Office over AUKUS comments",
-   "source": "Reuters",
-   "at": "2026-11-22T00:58:15.740604+00:00"
-  },
-  {
-   "fp": "likely neither nvidia raise summit trump",
-   "title": "Why Neither Trump Nor Xi Is Likely to Raise Nvidia at Their Summit",
-   "source": "WSJ",
-   "at": "2026-11-22T00:58:17.518663+00:00"
-  },
-  {
-   "fp": "aren election nigerian past power shaping shown youth",
-   "title": "Nigerian youth have shown their power in the past - why aren't they shaping this election?",
-   "source": "BBC World",
-   "at": "2026-11-22T00:58:19.528506+00:00"
-  },
   {
    "fp": "climate close cop31 deal final president summit talks",
    "title": "COP31 climate talks close to final deal, says summit president",
@@ -3201,18 +3147,63 @@
    "title": "Nasa releases first images from newest space telescope",
    "source": "Telegraph",
    "at": "2026-12-08T22:16:11.672197+00:00"
+  },
+  {
+   "fp": "deterrent invest nuclear rise second threats urged",
+   "title": "UK urged to invest in second nuclear deterrent as threats rise",
+   "source": "Sky News",
+   "at": "2026-12-09T02:14:31.736934+00:00"
+  },
+  {
+   "fp": "arabia away deal effort nuclear reject saudi senate trump turns",
+   "title": "Senate turns away effort to reject Trump\u2019s nuclear deal with Saudi Arabia",
+   "source": "AP",
+   "at": "2026-12-09T02:14:33.601569+00:00"
+  },
+  {
+   "fp": "attack avoid canadian chatgpt detection helped plan school shooter",
+   "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+   "source": "NPR News",
+   "at": "2026-12-09T02:14:35.551471+00:00"
+  },
+  {
+   "fp": "declaring fort hood shooting terrorism trump",
+   "title": "Trump says he's declaring Fort Hood shooting 'Act of Terrorism'",
+   "source": "The Hill",
+   "at": "2026-12-09T02:14:37.287977+00:00"
+  },
+  {
+   "fp": "attack central hits houthis missile reuters riyadh threaten tower witness",
+   "title": "Missile hits central Riyadh after Houthis threaten to attack tower, Reuters witness says",
+   "source": "Reuters",
+   "at": "2026-12-09T02:14:38.991791+00:00"
+  },
+  {
+   "fp": "deal narrowly nuclear rejects saudi senate stop trump",
+   "title": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal",
+   "source": "Reuters",
+   "at": "2026-12-09T02:14:40.680628+00:00"
+  },
+  {
+   "fp": "anthropic breaking code developing improved methods stop users",
+   "title": "Anthropic to stop users from developing new or improved code-breaking methods",
+   "source": "Reuters",
+   "at": "2026-12-09T02:14:42.341454+00:00"
+  },
+  {
+   "fp": "attack chef chinese fatal following guard increase national nypd presence subway",
+   "title": "NYPD and National Guard increase subway presence following fatal attack on Chinese chef",
+   "source": "AP",
+   "at": "2026-12-09T02:14:43.993911+00:00"
+  },
+  {
+   "fp": "attack canada chatgpt deadly exchanged messages nearly school shooter",
+   "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+   "source": "Guardian World",
+   "at": "2026-12-09T02:14:45.685214+00:00"
   }
  ],
  "titles": [
-  "congress court covid federal overturns pregnant remote voting workers",
-  "accesses agency confidential congress contractor information limits trump",
-  "admits allah grinning jogger killed nypd post told",
-  "authorities dead flinders found island linked officer police shooting tasmanian",
-  "chapo dead dramatic drug isidro kingpin leaves mexican perp raid shows video walked",
-  "bloody captured cartel dead firefight leader left mexico northern",
-  "aukus australia budget comments congressional criticises office",
-  "likely neither nvidia raise summit trump",
-  "aren election nigerian past power shaping shown youth",
   "climate close cop31 deal final president summit talks",
   "card credit interest rate trump",
   "congress latest news updates",
@@ -3603,6 +3594,15 @@
   "bessent iranian live proved push sanctions without world",
   "healthcare legislation losers winners year",
   "audits campaign midterm republicans senate spending",
-  "images nasa newest releases space telescope"
+  "images nasa newest releases space telescope",
+  "deterrent invest nuclear rise second threats urged",
+  "arabia away deal effort nuclear reject saudi senate trump turns",
+  "attack avoid canadian chatgpt detection helped plan school shooter",
+  "declaring fort hood shooting terrorism trump",
+  "attack central hits houthis missile reuters riyadh threaten tower witness",
+  "deal narrowly nuclear rejects saudi senate stop trump",
+  "anthropic breaking code developing improved methods stop users",
+  "attack chef chinese fatal following guard increase national nypd presence subway",
+  "attack canada chatgpt deadly exchanged messages nearly school shooter"
  ]
 }
