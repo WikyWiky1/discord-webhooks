@@ -1,6 +1,5 @@
 {
  "ids": [
-  "CBMirwFBVV95cUxObnAzVTNhOC15X1poVDJLYlpWdnNSOU9oemg4ajhpeHJjbDhrdkFoYUZTWVYzbFQ4N3J5YmxESUxDeTF6TkNiUVZqSVNCUWd1Y1F4Vl9rV0NwQnNNWEZDT3NxODBuRG1CNUdGdU1RcDNIcjhDSDA5U1dzbHp3YnUtRHRyT2N6ZHhjRVVOdWc3OWNvbWs1YkJkcVVhNzV0WlJBV01LdGR4S28zYzU2SHhz",
   "https://nypost.com/?post_type=article&p=41759957",
   "https://www.theguardian.com/us-news/live/2026/nov/09/donald-trump-stephen-miller-immigration-midterms-iran-qatar-economy-latest-news-updates",
   "https://nypost.com/?post_type=article&p=41755442",
@@ -799,15 +798,10 @@
   "https://thehill.com/?p=6269598",
   "https://thehill.com/?p=6269325",
   "https://www.washingtonexaminer.com/?p=4828503",
-  "https://www.theguardian.com/us-news/2026/dec/09/congress-naza-screening-israel-funding"
+  "https://www.theguardian.com/us-news/2026/dec/09/congress-naza-screening-israel-funding",
+  "CBMisAFBVV95cUxOMU9USTFwZU85dGVibHVhdGFKc1I3cW1ZRlRrM25XOHhjcGE1c0ZPOXdneHZ6aEh1OGZJYllLNng5NVlFQnhFdnZjc3lUVFVxenE3NGxTVHc5XzBPOElLUnpOQ2IxTHZHdnZoRHN2cmVVMXZ5ODc0QUpQdWw1ZHpOdGFaNzF2YW80LXhRLVVzQUFsUVQ5czJWZUlZaXdRcXZ3emZyMno2U09QVE9zdlB0ZA"
  ],
  "posts": [
-  {
-   "fp": "democrats leader need schumer senate",
-   "title": "Schumer led Democrats to big Senate win. Now, some say they need a new leader",
-   "source": "Reuters",
-   "at": "2026-11-22T19:06:13.793547+00:00"
-  },
   {
    "fp": "ahead difficulties leads schumer sees senate trump",
    "title": "Trump sees difficulties ahead if Schumer leads Senate",
@@ -3201,10 +3195,15 @@
    "title": "Lawmakers urge Congress to \u2018cut off all funding\u2019 to Israel at NAZA screening",
    "source": "Guardian World",
    "at": "2026-12-09T20:01:57.128418+00:00"
+  },
+  {
+   "fp": "computer deployment google install premises quantum",
+   "title": "Google to install quantum computer at MIT in first on-premises deployment",
+   "source": "Reuters",
+   "at": "2026-12-10T01:22:03.873502+00:00"
   }
  ],
  "titles": [
-  "democrats leader need schumer senate",
   "ahead difficulties leads schumer sees senate trump",
   "bolsonaro brazil claims election flavio judge just loss minutes ordered passports seized",
   "hard leader majority schumer senate trump very work",
@@ -3603,6 +3602,7 @@
   "congress creators credit digital expand film online production studios",
   "employer enrollment exemption house multi passes",
   "bill cassidy julia letlow loss primary voted",
-  "congress funding israel lawmakers naza screening urge"
+  "congress funding israel lawmakers naza screening urge",
+  "computer deployment google install premises quantum"
  ]
 }
