@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://thehill.com/?p=6209643/",
-  "https://www.theguardian.com/us-news/live/2026/nov/10/donald-trump-pete-hegseth-thomas-massie-republicans-iran-war-impeachment-midterms-latest-news-updates",
   "CBMiiAFBVV95cUxQYlFFZTl0aVRsZGZUcGswcDE0ZVdyZGsxV0pqeXg2Z2xUUDl3dDNBS2tNX3RuVUs5ZkFKaGFMbW5sV3A0SEpYMWFoQ0sxYV9Qb21uM0pmZ25xYmNKdHh2aDgyRnhDZEdNSmx0UEFDVDJSYXp6WFk1TldsMEI5Y1J6SG1BUEdKNFBD",
   "CBMirgFBVV95cUxObVFtR2hnZ2luVDdXU010VVB4UVpubVBIbUtJc0ZkQVkzLUkzaWxMRDJKaVVoTVNUbzRyRGQ4ZFh1dUZIUFhRVDRTVVNyZ3FWQkRIMm5UTVJOY2J0MDJ4bEFZNkh2MjdUZzRnRkVYbXBKSktfNElhWU42SEVRMktOd0JHYTQyU2N4ZUF2eWZicDRpVHBCTHRYUWFYOVRMT3lrVWNuQldMQkV0MVVGYXc",
   "https://thehill.com/?p=6209586",
@@ -799,21 +797,11 @@
   "CBMixAFBVV95cUxQS3kxY0QtalBOMnpORzBMRm9xcG5teUNKZEhWQXFmTEx4ZFYzbFJtcVZoWE9mNGdJQXVvTl9FQXhUck9YSmVKTUtKcU5QT3FVNDVTeXJlMi1RSjhSakhlYWlBVnF0TExDWUhDX3h0a2s2akZyT0ZzSFNuQi1XM0FsVXJrcTJoNjU3c0FpTUVHUDBUdHppQnpKMFZOTk9LSVhhSnhCRnZ0UnlUWlJHdmJYbnNrX3Nqb3U3MTFjR01KenBVSlBj",
   "CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ",
   "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom",
-  "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates"
+  "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+  "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+  "CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc"
  ],
  "posts": [
-  {
-   "fp": "chip european nvidia results rise stocks strong",
-   "title": "European Chip Stocks Rise After Strong Nvidia Results",
-   "source": "WSJ",
-   "at": "2026-11-23T11:52:35.260496+00:00"
-  },
-  {
-   "fp": "battered futures gain ground rebound stocks street wall",
-   "title": "Wall Street futures rebound as battered AI stocks gain ground",
-   "source": "Reuters",
-   "at": "2026-11-23T11:52:36.967311+00:00"
-  },
   {
    "fp": "diagnosis family fury head heard kill reveals schizophrenia told tyson voices",
    "title": "Tyson Fury heard voices in head that told him to kill his family as he reveals schizophrenia diagnosis",
@@ -3201,11 +3189,21 @@
    "title": "World leaders welcome Eisenkot\u2019s election \u2013 as it happened",
    "source": "Guardian World",
    "at": "2026-12-11T05:23:16.417970+00:00"
+  },
+  {
+   "fp": "bill funding government looming potential senate shutdown vote",
+   "title": "With a potential shutdown looming, Senate will vote on government funding bill",
+   "source": "NPR News",
+   "at": "2026-12-11T10:55:49.525191+00:00"
+  },
+  {
+   "fp": "active attack critical emergency flaw issues microsoft under",
+   "title": "Microsoft issues emergency fix for critical flaw under active attack",
+   "source": "Reuters",
+   "at": "2026-12-11T10:55:51.575864+00:00"
   }
  ],
  "titles": [
-  "chip european nvidia results rise stocks strong",
-  "battered futures gain ground rebound stocks street wall",
   "diagnosis family fury head heard kill reveals schizophrenia told tyson voices",
   "dead europeans fails involve missile nato next russia test",
   "candy deadly factory find fire indonesian missing race rescuers workers",
@@ -3603,6 +3601,8 @@
   "chinese code delivery discovery exclusive force platform restricts software sources",
   "bonds dive dollar financing lifting stocks worries",
   "attacks crown houthi kingdom miami prince pulls rock saudi summit terror trump",
-  "eisenkot election happened leaders welcome world"
+  "eisenkot election happened leaders welcome world",
+  "bill funding government looming potential senate shutdown vote",
+  "active attack critical emergency flaw issues microsoft under"
  ]
 }
