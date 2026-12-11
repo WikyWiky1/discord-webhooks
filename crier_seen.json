@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.theguardian.com/uk-news/2026/nov/10/us-reportedly-evacuated-aircraft-from-raf-mildenhall-over-iran-threat",
   "https://nypost.com/?post_type=article&p=41767890",
   "https://nypost.com/?post_type=article&p=41765799",
   "https://thehill.com/?p=6210806",
@@ -799,15 +798,10 @@
   "https://www.bbc.co.uk/news/articles/cvlyjxkx377go#1",
   "https://thehill.com/?p=6270216",
   "https://thehill.com/?p=6272565",
-  "https://www.bbc.co.uk/news/articles/cme87k3j64w9o#0"
+  "https://www.bbc.co.uk/news/articles/cme87k3j64w9o#0",
+  "CBMi0wFBVV95cUxPSEJYaWotcWpRWktocWhJTzRlZmRWOUEwbnZHN0dWdkFJYjZWSnJOZ0VQazJzUjlyd3cyZDFzZ2VmeXFlNnIzdmVkcHBGSG1NY2ZBeTdSYWp1di16Unc4UlZPMmc4d3RkMkZ3OHVJWXktcEk2eXYzY1NEZjVXaWtxUEs1eUc4WnU5X1V5UXNRQkxQNkNkbTAzV0pXSkRCa1pEeDhBRXJzVHU3VTZmUmFHNnh1Yk1QMGtFT2ZlY3FyVEFOUzJpbmtaY1ZyS25kZTJxWlFB"
  ],
  "posts": [
-  {
-   "fp": "concert evacuated manchester police released substance toliver unknown",
-   "title": "Don Toliver concert in Manchester evacuated after unknown substance released, police say",
-   "source": "Reuters World",
-   "at": "2026-11-23T06:31:18.689379+00:00"
-  },
   {
    "fp": "confectionery dozens factory fire indonesia killed least missing",
    "title": "At least 24 killed and dozens missing in confectionery factory fire in Indonesia",
@@ -3201,10 +3195,15 @@
    "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
    "source": "BBC World",
    "at": "2026-12-10T21:16:45.387235+00:00"
+  },
+  {
+   "fp": "behind blast documents exclusive experimental killed military nuclear plant project russian scientists show",
+   "title": "EXCLUSIVE: Russian nuclear plant blast killed scientists behind experimental military project, documents show",
+   "source": "Reuters",
+   "at": "2026-12-11T04:16:04.587285+00:00"
   }
  ],
  "titles": [
-  "concert evacuated manchester police released substance toliver unknown",
   "confectionery dozens factory fire indonesia killed least missing",
   "amtrak chaos derails holiday ramming stuck tracks train travel wheeler",
   "about bubble market stock supposedly think threatens",
@@ -3603,6 +3602,7 @@
   "abduct gunmen kill nigeria raid school students teacher",
   "bill blow college dealing house kills ncaa sports trump",
   "blames bodies both durbin majorities potential shutdown",
-  "authorities city kills russian strike taganrog ukrainian"
+  "authorities city kills russian strike taganrog ukrainian",
+  "behind blast documents exclusive experimental killed military nuclear plant project russian scientists show"
  ]
 }
