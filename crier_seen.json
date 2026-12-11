@@ -1,11 +1,5 @@
 {
  "ids": [
-  "https://nypost.com/?post_type=article&p=41767890",
-  "https://nypost.com/?post_type=article&p=41765799",
-  "https://thehill.com/?p=6210806",
-  "CBMinAFBVV95cUxONlhyUkV4UC10TFlmbnNYNHRYSUtkR2pqSldua1lUaWtMOWc0aFR4NE1TNFRTQ2YtQVFxNGhscHE2b3ZkT3hyTEZRQWlFRjBLdnBHcVJHMWEwVDB1MlFhOHo5TjRfbXd0RWptX3lTU0p4S3ByMlpRRUF2Qk80Z2pWN3U3RmlYY3o0ZTRsN1M2a0RsRzVHWTRaWDFMbE4",
-  "CBMiowFBVV95cUxPQUNXMkxGenZWcWlHclR5OG1zTlBOY1FCaktDemppTUVxd1R6aVdEU0t1Yld1U1h2empESzVJWXJxa0VYREVJenNGbVg4cmdKY3RkYkdwbmdsZGJiWmF2Y280dDYzbjJkcnRWbEp5MjJ3YzlUUEcySW5PcEYydzI4OHJoNWhKSHZvTlhMd3NRMll3VEwxTkpJOWhyUnFQV3dneTVV",
-  "CBMiyAFBVV95cUxOVmFBcnZVUVFiX1k2Rmd6aFUyR3Nab1lXNjA2emx4M1U4UHF6MGtkU1U0X2JiV09wb1h0U0F6RXJmNl9qbzFIWFhXTWNtZEJrV0Z1SmZNV2hjNTd6SE1Jek85ZHF2TkhpZjQ2LW5vVGV2ZnFDdmFQQUxscjNsTE9DUjdqMzlCakJsMFhQNzVNWFg4d0ZPUE5TWlFicGthNHZQTHV4dTN5TnVuNzducU8zQTVTcmdqdEpVUU5Eck5fSlBNV2lMbVpDWA",
   "https://thehill.com/?p=6209643/",
   "https://www.theguardian.com/us-news/live/2026/nov/10/donald-trump-pete-hegseth-thomas-massie-republicans-iran-war-impeachment-midterms-latest-news-updates",
   "CBMiiAFBVV95cUxQYlFFZTl0aVRsZGZUcGswcDE0ZVdyZGsxV0pqeXg2Z2xUUDl3dDNBS2tNX3RuVUs5ZkFKaGFMbW5sV3A0SEpYMWFoQ0sxYV9Qb21uM0pmZ25xYmNKdHh2aDgyRnhDZEdNSmx0UEFDVDJSYXp6WFk1TldsMEI5Y1J6SG1BUEdKNFBD",
@@ -799,45 +793,15 @@
   "https://thehill.com/?p=6270216",
   "https://thehill.com/?p=6272565",
   "https://www.bbc.co.uk/news/articles/cme87k3j64w9o#0",
-  "CBMi0wFBVV95cUxPSEJYaWotcWpRWktocWhJTzRlZmRWOUEwbnZHN0dWdkFJYjZWSnJOZ0VQazJzUjlyd3cyZDFzZ2VmeXFlNnIzdmVkcHBGSG1NY2ZBeTdSYWp1di16Unc4UlZPMmc4d3RkMkZ3OHVJWXktcEk2eXYzY1NEZjVXaWtxUEs1eUc4WnU5X1V5UXNRQkxQNkNkbTAzV0pXSkRCa1pEeDhBRXJzVHU3VTZmUmFHNnh1Yk1QMGtFT2ZlY3FyVEFOUzJpbmtaY1ZyS25kZTJxWlFB"
+  "CBMi0wFBVV95cUxPSEJYaWotcWpRWktocWhJTzRlZmRWOUEwbnZHN0dWdkFJYjZWSnJOZ0VQazJzUjlyd3cyZDFzZ2VmeXFlNnIzdmVkcHBGSG1NY2ZBeTdSYWp1di16Unc4UlZPMmc4d3RkMkZ3OHVJWXktcEk2eXYzY1NEZjVXaWtxUEs1eUc4WnU5X1V5UXNRQkxQNkNkbTAzV0pXSkRCa1pEeDhBRXJzVHU3VTZmUmFHNnh1Yk1QMGtFT2ZlY3FyVEFOUzJpbmtaY1ZyS25kZTJxWlFB",
+  "CBMimwFBVV95cUxPMUVFZHdEanpidWdoT1BCSTVqQW8xa2F1bTVaaTQ1WjY2YWJ4SlFhMUZMcDlKNGZwaEhMOWNWdjZVWG9rNXZWUmlxWHBSZzd6NlcweGdPYWlNSnNpQUwzM3BLVHZBaUFrMGU4WmZfT3NrSDdXdjRFS2FsSXFYcGl1WXJ1SWxLbW9CamYzaGNoOE13WldHMzhLMXpBUQ",
+  "https://nypost.com/?post_type=article&p=42509727",
+  "CBMixAFBVV95cUxQS3kxY0QtalBOMnpORzBMRm9xcG5teUNKZEhWQXFmTEx4ZFYzbFJtcVZoWE9mNGdJQXVvTl9FQXhUck9YSmVKTUtKcU5QT3FVNDVTeXJlMi1RSjhSakhlYWlBVnF0TExDWUhDX3h0a2s2akZyT0ZzSFNuQi1XM0FsVXJrcTJoNjU3c0FpTUVHUDBUdHppQnpKMFZOTk9LSVhhSnhCRnZ0UnlUWlJHdmJYbnNrX3Nqb3U3MTFjR01KenBVSlBj",
+  "CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ",
+  "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom",
+  "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates"
  ],
  "posts": [
-  {
-   "fp": "confectionery dozens factory fire indonesia killed least missing",
-   "title": "At least 24 killed and dozens missing in confectionery factory fire in Indonesia",
-   "source": "Guardian World",
-   "at": "2026-11-23T06:31:20.703341+00:00"
-  },
-  {
-   "fp": "amtrak chaos derails holiday ramming stuck tracks train travel wheeler",
-   "title": "Amtrak train derails after ramming 18-wheeler stuck on tracks amid holiday travel chaos",
-   "source": "New York Post",
-   "at": "2026-11-23T06:31:22.428824+00:00"
-  },
-  {
-   "fp": "about bubble market stock supposedly think threatens",
-   "title": "How to think about the \u2018AI bubble\u2019 that supposedly threatens the stock market",
-   "source": "New York Post",
-   "at": "2026-11-23T11:52:28.524574+00:00"
-  },
-  {
-   "fp": "agenda clash democrats filibuster progressives senate",
-   "title": "Senate Democrats clash over filibuster as progressives eye big agenda",
-   "source": "The Hill",
-   "at": "2026-11-23T11:52:30.169732+00:00"
-  },
-  {
-   "fp": "blow caterer compass london market plans stock switch",
-   "title": "NHS caterer Compass \u2018plans stock market switch\u2019 in blow to London",
-   "source": "Guardian World",
-   "at": "2026-11-23T11:52:31.877256+00:00"
-  },
-  {
-   "fp": "asia climb fall futures mixed shares stocks tech world",
-   "title": "US futures climb and world shares are mixed as big tech stocks fall in Asia",
-   "source": "AP",
-   "at": "2026-11-23T11:52:33.620489+00:00"
-  },
   {
    "fp": "chip european nvidia results rise stocks strong",
    "title": "European Chip Stocks Rise After Strong Nvidia Results",
@@ -3201,15 +3165,45 @@
    "title": "EXCLUSIVE: Russian nuclear plant blast killed scientists behind experimental military project, documents show",
    "source": "Reuters",
    "at": "2026-12-11T04:16:04.587285+00:00"
+  },
+  {
+   "fp": "creates opportunity selloff stocks uranium",
+   "title": "AI Selloff Creates Opportunity in Uranium Stocks",
+   "source": "WSJ",
+   "at": "2026-12-11T05:23:07.778844+00:00"
+  },
+  {
+   "fp": "access california county election fight gets power rocks struggle ugly",
+   "title": "Fight over election access rocks California county as power struggle gets ugly",
+   "source": "New York Post",
+   "at": "2026-12-11T05:23:09.468059+00:00"
+  },
+  {
+   "fp": "chinese code delivery discovery exclusive force platform restricts software sources",
+   "title": "EXCLUSIVE: US Air Force restricts software delivery platform after Chinese code discovery, sources say",
+   "source": "Reuters",
+   "at": "2026-12-11T05:23:11.110402+00:00"
+  },
+  {
+   "fp": "bonds dive dollar financing lifting stocks worries",
+   "title": "Stocks dive on AI financing worries, lifting bonds and dollar",
+   "source": "Reuters",
+   "at": "2026-12-11T05:23:12.836700+00:00"
+  },
+  {
+   "fp": "attacks crown houthi kingdom miami prince pulls rock saudi summit terror trump",
+   "title": "Saudi crown prince pulls out of Trump's Miami G20 summit as Houthi terror attacks rock kingdom",
+   "source": "Fox News World",
+   "at": "2026-12-11T05:23:14.662106+00:00"
+  },
+  {
+   "fp": "eisenkot election happened leaders welcome world",
+   "title": "World leaders welcome Eisenkot\u2019s election \u2013 as it happened",
+   "source": "Guardian World",
+   "at": "2026-12-11T05:23:16.417970+00:00"
   }
  ],
  "titles": [
-  "confectionery dozens factory fire indonesia killed least missing",
-  "amtrak chaos derails holiday ramming stuck tracks train travel wheeler",
-  "about bubble market stock supposedly think threatens",
-  "agenda clash democrats filibuster progressives senate",
-  "blow caterer compass london market plans stock switch",
-  "asia climb fall futures mixed shares stocks tech world",
   "chip european nvidia results rise stocks strong",
   "battered futures gain ground rebound stocks street wall",
   "diagnosis family fury head heard kill reveals schizophrenia told tyson voices",
@@ -3603,6 +3597,12 @@
   "bill blow college dealing house kills ncaa sports trump",
   "blames bodies both durbin majorities potential shutdown",
   "authorities city kills russian strike taganrog ukrainian",
-  "behind blast documents exclusive experimental killed military nuclear plant project russian scientists show"
+  "behind blast documents exclusive experimental killed military nuclear plant project russian scientists show",
+  "creates opportunity selloff stocks uranium",
+  "access california county election fight gets power rocks struggle ugly",
+  "chinese code delivery discovery exclusive force platform restricts software sources",
+  "bonds dive dollar financing lifting stocks worries",
+  "attacks crown houthi kingdom miami prince pulls rock saudi summit terror trump",
+  "eisenkot election happened leaders welcome world"
  ]
 }
