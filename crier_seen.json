@@ -1,6 +1,5 @@
 {
  "ids": [
-  "CBMimgFBVV95cUxQblc2aWZmZ2prXzNZNGhUdXlXMVR2d1FqVUR6enZ3N0s2UWJ6M29QM2hUZ3Q3OHFnTHJ5YlF4bktCOTNuOS1xcE9MTURYcFl0cjFWY3NrZEFyQ3pCUkx5cGFMYkw0S3VpN1RfVzR0cC10c1RJblc1SnlqeDN2cUdtcnEzbkRJUURvWjNYOHJtSVFNbVNsM3ozVFlR",
   "CBMilgFBVV95cUxORXZHb0p5N004NFVNNVA1OU9JSDVseExtMURtc3plQk9pU3o3ZGd1enh3UEtLSHhQMndCQTR5aE4wREd3WUV2am81c1FuMDh1bnl6S0pCYmVPRlVMYWxWRk8zM2x5T2ZWWWktT1ZuV1FzUTZLeHJKaU9adlBVakliRUt4TWRwajJIc2cyV0hfR0F5TG9ucmc",
   "https://nypost.com/?post_type=article&p=41777054",
   "https://www.washingtonexaminer.com/?p=4799317",
@@ -799,15 +798,10 @@
   "CBMikgFBVV95cUxNdEplRG9FeWFPUWZacEY4VTVwdDA4Wlc2RUNwWmxkVC01X0l0TXVCWDJJQzRJejlEUWtJRWsxMkRiWnRKWVhpbkxfMWNMTUVta19CMmpiajRSR1hHaTdtWjgyTWVFZHU0dm55NkQzSE82d0wxbkoyVmc4OG1BaDlxNGNSclltNl9FcFFaTk1nN1VFZw",
   "CBMimAFBVV95cUxNNHFOeGJieHJ0VTIyTGlFQWNlWTJqMUxkRThSUDBsRzlhUzdSa25vMUlzT1hlMWFLcWpxR29LMjhSSXdhQjhkVEI1VHdhUVhZc3BOTi1sWW9nS04yYlV0d3FMLXhsYk9PcnhVdk9jWGswWkFaVDdLTmI2bF96dlBZSURqNUo2cjMydGNMa3phZ3ZDV2FQQWhwdw",
   "https://thehill.com/?p=6273717",
-  "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown"
+  "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
+  "https://www.bbc.co.uk/news/articles/cm752x02zy57o#0"
  ],
  "posts": [
-  {
-   "fp": "attack inside park random sources stabbed woman",
-   "title": "Woman, 26, stabbed in random attack inside NYC park: sources",
-   "source": "New York Post",
-   "at": "2026-11-24T04:09:02.411813+00:00"
-  },
   {
    "fp": "cops coworker crossbow days dead female hiker later louisiana randomly shot strangled then",
    "title": "Louisiana man randomly strangled female hiker, then shot coworker dead with crossbow days later: cops",
@@ -3201,10 +3195,15 @@
    "title": "US Senate passes short-term measure to avoid government shutdown",
    "source": "Guardian World",
    "at": "2026-12-12T03:55:19.652442+00:00"
+  },
+  {
+   "fp": "london mystery scientists skeletons solve tower unearthed",
+   "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+   "source": "BBC Science",
+   "at": "2026-12-12T04:01:19.679227+00:00"
   }
  ],
  "titles": [
-  "attack inside park random sources stabbed woman",
   "cops coworker crossbow days dead female hiker later louisiana randomly shot strangled then",
   "chief defence nato nuclear reports russian satellite space threat vows",
   "astronaut board china crew mission pakistani space station unveils",
@@ -3603,6 +3602,7 @@
   "concerns daughter fighting girls lawyer police school shooting suspect took",
   "another attack injures kills milwaukee mosque police targeted year",
   "avoid bill government live passes senate shutdown updates",
-  "avoid government measure passes senate short shutdown term"
+  "avoid government measure passes senate short shutdown term",
+  "london mystery scientists skeletons solve tower unearthed"
  ]
 }
