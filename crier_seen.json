@@ -1,8 +1,5 @@
 {
  "ids": [
-  "CBMilgFBVV95cUxORXZHb0p5N004NFVNNVA1OU9JSDVseExtMURtc3plQk9pU3o3ZGd1enh3UEtLSHhQMndCQTR5aE4wREd3WUV2am81c1FuMDh1bnl6S0pCYmVPRlVMYWxWRk8zM2x5T2ZWWWktT1ZuV1FzUTZLeHJKaU9adlBVakliRUt4TWRwajJIc2cyV0hfR0F5TG9ucmc",
-  "https://nypost.com/?post_type=article&p=41777054",
-  "https://www.washingtonexaminer.com/?p=4799317",
   "https://thehill.com/?p=6212032",
   "https://www.theguardian.com/us-news/2026/nov/10/bernie-sanders-chuck-schumer-senate-democrats",
   "https://www.bbc.co.uk/news/articles/cxly4y5jzl0qo#0",
@@ -799,27 +796,12 @@
   "CBMimAFBVV95cUxNNHFOeGJieHJ0VTIyTGlFQWNlWTJqMUxkRThSUDBsRzlhUzdSa25vMUlzT1hlMWFLcWpxR29LMjhSSXdhQjhkVEI1VHdhUVhZc3BOTi1sWW9nS04yYlV0d3FMLXhsYk9PcnhVdk9jWGswWkFaVDdLTmI2bF96dlBZSURqNUo2cjMydGNMa3phZ3ZDV2FQQWhwdw",
   "https://thehill.com/?p=6273717",
   "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
-  "https://www.bbc.co.uk/news/articles/cm752x02zy57o#0"
+  "https://www.bbc.co.uk/news/articles/cm752x02zy57o#0",
+  "CBMivAFBVV95cUxPWmwzdWhGZjZpWkY2WElNZ2NsQ1JFemduVGxzbWM0anFROGJvMUdpU0s3UFFuNjZfdEZsLUFzRWlVaGRIYmtybm5jZGNKS2JoMkprdEFuU0pSTjRXQnkzcnZ5T2c3V1h1NVo5NlVSVG91VTNSQlhFTnFuOUhiZUx2bUNkUjV4VXJGbUpHcGJiZzh2QkNOZ1V6aUxxZXE0cm4tRk9WQXM4bl9ISXZoS1BNUG9ETGlxSWstSkluVg",
+  "https://www.washingtonexaminer.com/?p=4831121",
+  "CBMiiwFBVV95cUxPR0ZSWVJhdzk1bk5tZ1hzcTJyMmoyRTNRQndxdk9zdWI5UHNlVWlUYm5TWG4yNFI0cDhkaHVxMS1vcnBnX21FaWR5TUJvTWNqcU04XzhQYjRQSW55a0cxM3B1VEU4NFAtOW5Yd3V4Q3EyV1A4UzNxTW1SVGFQLUcwcXFHZW9BLUZnNjFn"
  ],
  "posts": [
-  {
-   "fp": "cops coworker crossbow days dead female hiker later louisiana randomly shot strangled then",
-   "title": "Louisiana man randomly strangled female hiker, then shot coworker dead with crossbow days later: cops",
-   "source": "New York Post",
-   "at": "2026-11-24T04:09:04.152212+00:00"
-  },
-  {
-   "fp": "chief defence nato nuclear reports russian satellite space threat vows",
-   "title": "Nato chief vows defence against space threat after Russian nuclear satellite reports",
-   "source": "BBC World",
-   "at": "2026-11-24T04:09:05.881352+00:00"
-  },
-  {
-   "fp": "astronaut board china crew mission pakistani space station unveils",
-   "title": "China unveils new space mission crew, with a Pakistani astronaut set to board its space station",
-   "source": "AP",
-   "at": "2026-11-24T08:39:44.262485+00:00"
-  },
   {
    "fp": "appoint directors five guide merger reports spacex talks tesla",
    "title": "SpaceX, Tesla appoint five directors to guide merger talks, FT reports",
@@ -3201,12 +3183,27 @@
    "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
    "source": "BBC Science",
    "at": "2026-12-12T04:01:19.679227+00:00"
+  },
+  {
+   "fp": "battle democratic governors mingle prepare presidential primary",
+   "title": "Democratic Governors Mingle\u2014and Prepare to Battle in Presidential Primary",
+   "source": "WSJ",
+   "at": "2026-12-12T13:51:07.636113+00:00"
+  },
+  {
+   "fp": "defend drone guard laser summit system threats weapons",
+   "title": "Laser weapons system to guard over G20 summit to defend drone threats",
+   "source": "Washington Examiner",
+   "at": "2026-12-12T13:51:09.358910+00:00"
+  },
+  {
+   "fp": "betrayed biggest fail fans feeling merger musk spacex talks tesla",
+   "title": "After SpaceX-Tesla Merger Talks Fail, Musk\u2019s Biggest Fans Are Feeling Betrayed",
+   "source": "WSJ",
+   "at": "2026-12-12T13:51:11.057593+00:00"
   }
  ],
  "titles": [
-  "cops coworker crossbow days dead female hiker later louisiana randomly shot strangled then",
-  "chief defence nato nuclear reports russian satellite space threat vows",
-  "astronaut board china crew mission pakistani space station unveils",
   "appoint directors five guide merger reports spacex talks tesla",
   "attack defence insists libya russian self ships ukraine",
   "blue florida hurricane just weathered",
@@ -3603,6 +3600,9 @@
   "another attack injures kills milwaukee mosque police targeted year",
   "avoid bill government live passes senate shutdown updates",
   "avoid government measure passes senate short shutdown term",
-  "london mystery scientists skeletons solve tower unearthed"
+  "london mystery scientists skeletons solve tower unearthed",
+  "battle democratic governors mingle prepare presidential primary",
+  "defend drone guard laser summit system threats weapons",
+  "betrayed biggest fail fans feeling merger musk spacex talks tesla"
  ]
 }
