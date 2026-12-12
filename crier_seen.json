@@ -1,21 +1,5 @@
 {
  "ids": [
-  "https://thehill.com/?p=6212032",
-  "https://www.theguardian.com/us-news/2026/nov/10/bernie-sanders-chuck-schumer-senate-democrats",
-  "https://www.bbc.co.uk/news/articles/cxly4y5jzl0qo#0",
-  "https://thehill.com/?p=6212332",
-  "https://www.bbc.co.uk/news/articles/c687z7g4xr97o#3",
-  "https://www.bbc.co.uk/news/articles/c8wy9y37z30vo#0",
-  "https://www.npr.org/2026/11/10/nx-s1-6036813/house-votes-to-effectively-end-the-impeachment-effort-against-pete-hegseth",
-  "https://nypost.com/?post_type=article&p=41782941",
-  "CBMiYkFVX3lxTE0tZ1haZE4tWUt2aXIwODk2czN1ZmhaLXFKOFFTVDQxMlNpTjhtcnNCdDRyUE5zS29jaF95Q2ZtdFJ1UThsOWhOYk1HSGhkdzVEU2ZuQmYzV24yWFVVY1hQOEVB",
-  "CBMitgFBVV95cUxQWGIzT1Bsa3NLR1VMamE3ZXpZblhwbFVuV0I1Q1UxZDhGQW9RR3E5NmpQVVBiMW1ibUhkYXRoN1ZESUlRZVIteU9OX2FfcUlyZEJiU1lFcllZQm5jaWx1Wkh2WGhqMjRWYUc5NjJBY252UERLVU5HTEFmb1pwNHlXYXVUN3Z5dE4xVkVRbXJnMkZTTGpDNldBMS1PTlBRVFpPVjhOUEE5eEFsQkE0bHVjU2FJN0NSdw",
-  "CBMitwFBVV95cUxPWjF0cmpoaVllMVJheTNxYklTOUhpVjRaS3M1NUxoTDVVWklMMzdNZV9YVnh0dlEzVTI0Zk4tTVRkSzFtbXlWMThLcXI2X0F4M2lRRkZXZ0tEV2FOS1ZLeVZ5Q0x5czRRSExneER0REFDYVI5ZFdVWjd3V3hyNHpuV2NkdUpTN1dMUUlBbktiNzYzOGtFT1NQZzFvTTFLa2V5SWkwUDVpSEZQNlZjNVNxeE50cEFveFE",
-  "https://thehill.com/?p=6212389",
-  "CBMirwFBVV95cUxNeDdIZ0RwVjNYVGVNbFY5SnFjcFlkdHUtNk1hVjRyVzNKbS1mOUtEZDdjQzgtV2phQy1oSXBVY3hlcHE2WUVxaDlreGo4d3kyU2NYZDc2anN6Zm5GWjBoRmpKMGs1YktyOU5XSDBEMjhNS2hEUXR2OWZuWm1XZVBvRWpnSTUwcW0zdFpYOTgySG5JYTVna29OdVlPYU82TnI0eENTQjJrQk85NFNiMVBN",
-  "https://nypost.com/?post_type=article&p=41784407",
-  "https://thehill.com/?p=6212685",
-  "https://www.theguardian.com/us-news/2026/nov/11/measles-status-rfk-jr-anti-vaccine-agenda",
   "CBMiswFBVV95cUxNUVZoWU1fQUd2Y1M2Qnl1T2JaMTkwaXBkaDIwWjVHejZoQmdDUnVzUVlSWDVsWW1pVDRVcXQ2ZTdrRTRiMDdMNWJDS3Atem91bUpDMnFLUkZ6NjhjaTliYWV1ODRLMnk0Slh3Wk5wNGtHTDhvaEZpTFIyUlVpQ2tNdTUyb2ZLbEZGOHlTZWRJNzVScUpIS3V5a1FacGwzby00RURBa2htZFFqZmw3Z2pRS2NDWQ",
   "CBMipgFBVV95cUxPRjdZa19qRGQ1X21zTnlSZjRTbGFxNU5reHRuOWtJM3AxQUdVTVk2Z09ZNHlEOHluMjhOTlJKNkNpMVdCNVFXTS13bFdVbURxWmdpOEJrTUZlWEs1MlU5dGJJeHVWMlVuTGhTb1phZFpkOS1QbGRvM1U4NlQ1ejIyaHpmNHc0bFdpQzF5Rjk4aWl6T3NmZ1c5dGlmQVNjMmg4OE41N3Jn",
   "CBMiqgFBVV95cUxPa0ktWVYwcDVsLXZSQnFFUm80Z2t4TVhLZWtwR0JIR1RkSXloUll3ek1HTmtWVXo5Y3p0dkZZT3IyWmtZSUJDdVVGMVJNSERKVmtUZVdyQXZTRWFUal9pdFg4X01GQzFOM2FibXAzdDh2UkJiWEw3VElfbTBWQzBtMEszeVo0UzRUR0NfRFNRSThiYUR4ZGxTVkptWjJlOEhXdVJycUV1cGtOdw",
@@ -799,105 +783,25 @@
   "https://www.bbc.co.uk/news/articles/cm752x02zy57o#0",
   "CBMivAFBVV95cUxPWmwzdWhGZjZpWkY2WElNZ2NsQ1JFemduVGxzbWM0anFROGJvMUdpU0s3UFFuNjZfdEZsLUFzRWlVaGRIYmtybm5jZGNKS2JoMkprdEFuU0pSTjRXQnkzcnZ5T2c3V1h1NVo5NlVSVG91VTNSQlhFTnFuOUhiZUx2bUNkUjV4VXJGbUpHcGJiZzh2QkNOZ1V6aUxxZXE0cm4tRk9WQXM4bl9ISXZoS1BNUG9ETGlxSWstSkluVg",
   "https://www.washingtonexaminer.com/?p=4831121",
-  "CBMiiwFBVV95cUxPR0ZSWVJhdzk1bk5tZ1hzcTJyMmoyRTNRQndxdk9zdWI5UHNlVWlUYm5TWG4yNFI0cDhkaHVxMS1vcnBnX21FaWR5TUJvTWNqcU04XzhQYjRQSW55a0cxM3B1VEU4NFAtOW5Yd3V4Q3EyV1A4UzNxTW1SVGFQLUcwcXFHZW9BLUZnNjFn"
+  "CBMiiwFBVV95cUxPR0ZSWVJhdzk1bk5tZ1hzcTJyMmoyRTNRQndxdk9zdWI5UHNlVWlUYm5TWG4yNFI0cDhkaHVxMS1vcnBnX21FaWR5TUJvTWNqcU04XzhQYjRQSW55a0cxM3B1VEU4NFAtOW5Yd3V4Q3EyV1A4UzNxTW1SVGFQLUcwcXFHZW9BLUZnNjFn",
+  "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o#0",
+  "https://www.washingtonexaminer.com/?p=4832564",
+  "https://www.washingtonexaminer.com/?p=4826728",
+  "https://nypost.com/?post_type=article&p=42543026",
+  "CBMipAFBVV95cUxOOU0zTVBhRFMyajNFSl9SbDRSNjNWMjlaR0JVVF9ES3F2b0h5b2ozbk9RaWFqbFU4eG9XU1lfRzVMeHFhUzFxWEdSSVpKRm1xR0sweVpyVy1odlpqbjVJcUdlWXZKNk9admpzcUdhSXNrbmZ2YUZ6dHhJeFliVkY1eFduek1Lby0zbmstT0xwSlRnUlhKNjFyVUVvaDkxRVZGdmQ2eQ",
+  "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+  "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+  "CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks",
+  "CBMirAFBVV95cUxQYzBMTEh4MXFfMDVWODdHWDZkcnRQZGlZclU2VG9BV0RzNnFCMkUyNGV6TDVYeGtkWHZ3aE1GYmxMZlRfMERHbW9abFFpZ1RYZHUtWXlDNjJVNjlxUV9rZlZWLTJtVHNuX0VoaUltREFDZVkxNDhJUnlUdzZJSkZ3bmdPM2Q5eXRqSkVIZ2lxdkI4bF9PTUQzQ20xNExaZDFIRnFUYlFPLUQ2TFky",
+  "https://thehill.com/?p=6276512",
+  "https://www.bbc.co.uk/news/articles/crjeqjz25z27o#0",
+  "https://nypost.com/?post_type=article&p=42543607",
+  "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+  "CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn",
+  "CBMingFBVV95cUxQSGs3R0g4X195Nll0VFJTelZZQldVeF9DbzBVU1RMQmF5Q1AwR05ONkpvYjRLWGwzOW5qX0dvNnJuXzlvNTZYUmZtME5wd0NydjR1clJfREkxWktRdmFCUDZtX2gxSVV6UFJKVEJBbzJfT0VjUjRkWDNvMlZFLTBhMkllckJQVTh5bzN6ZC1kQzJpdFdLYlA4a0pCM2VNUQ",
+  "https://thehill.com/?p=6276768"
  ],
  "posts": [
-  {
-   "fp": "appoint directors five guide merger reports spacex talks tesla",
-   "title": "SpaceX, Tesla appoint five directors to guide merger talks, FT reports",
-   "source": "Reuters",
-   "at": "2026-11-24T08:39:46.036745+00:00"
-  },
-  {
-   "fp": "attack defence insists libya russian self ships ukraine",
-   "title": "Ukraine insists attack on Russian ships in Libya was self-defence",
-   "source": "Reuters",
-   "at": "2026-11-24T14:55:18.073770+00:00"
-  },
-  {
-   "fp": "blue florida hurricane just weathered",
-   "title": "How red Florida just weathered a blue hurricane",
-   "source": "The Hill",
-   "at": "2026-11-24T14:55:20.112487+00:00"
-  },
-  {
-   "fp": "alaska called concedes nearly peltola race senate sullivan week",
-   "title": "Sullivan concedes to Peltola nearly a week after Alaska Senate race called",
-   "source": "The Hill",
-   "at": "2026-11-24T19:58:00.791498+00:00"
-  },
-  {
-   "fp": "dark debates demands holding money pledge primary",
-   "title": "DNC holding 12 primary debates, demands pledge against dark money",
-   "source": "The Hill",
-   "at": "2026-11-24T19:58:05.535497+00:00"
-  },
-  {
-   "fp": "anthropic back drag lower market nvidia other stocks tumbling",
-   "title": "Nvidia, Anthropic and other AI stocks get back to tumbling and drag the US market lower",
-   "source": "AP",
-   "at": "2026-11-24T19:58:07.390542+00:00"
-  },
-  {
-   "fp": "aims bundibugyo congo doses ebola global group million shot vaccine",
-   "title": "Global vaccine group aims to buy 1.5 million doses of new Ebola Bundibugyo shot for Congo",
-   "source": "Reuters",
-   "at": "2026-11-24T19:58:11.093618+00:00"
-  },
-  {
-   "fp": "entry merger morgan possible spacex tesla",
-   "title": "Possible Tesla merger could aid SpaceX's S&P 500 entry, \u2060J.P. Morgan says",
-   "source": "Reuters",
-   "at": "2026-11-24T19:58:12.828445+00:00"
-  },
-  {
-   "fp": "amazon catch rival spacex starlink struggling",
-   "title": "Why Amazon\u2019s Rival to Starlink Is Struggling to Catch Up With SpaceX",
-   "source": "WSJ",
-   "at": "2026-11-24T21:03:01.438001+00:00"
-  },
-  {
-   "fp": "another dead fall gabriel hiker horrific injured mountains young",
-   "title": "Young hiker dead and another injured after horrific fall in icy San Gabriel Mountains",
-   "source": "New York Post",
-   "at": "2026-11-24T23:41:57.298607+00:00"
-  },
-  {
-   "fp": "bomb burnham inquiry launches nuclear records test veterans",
-   "title": "Burnham launches inquiry into nuclear bomb test veterans\u2019 records",
-   "source": "Guardian World",
-   "at": "2026-11-24T23:41:58.955701+00:00"
-  },
-  {
-   "fp": "buffalo court firms liable mass media meta other rules shooting social",
-   "title": "Meta and other social media firms are not liable for Buffalo mass shooting, court rules",
-   "source": "Guardian World",
-   "at": "2026-11-24T23:42:00.693219+00:00"
-  },
-  {
-   "fp": "appeal execution final fort hasan hood lose nidal shooting survivors three witness",
-   "title": "Three Fort Hood shooting survivors lose final appeal to witness Nidal Hasan\u2019s execution",
-   "source": "AP",
-   "at": "2026-11-24T23:42:02.382950+00:00"
-  },
-  {
-   "fp": "activates ahead azide controlled detonation emergency iowa lead response",
-   "title": "CDC activates emergency response ahead of controlled lead azide detonation in Iowa",
-   "source": "Washington Examiner",
-   "at": "2026-11-24T23:42:04.104583+00:00"
-  },
-  {
-   "fp": "ahead committee happened huang jensen open pardoning planned reportedly senate testimony trump",
-   "title": "Trump reportedly says he is open to pardoning Jensen Huang ahead of CEO\u2019s planned Senate committee testimony \u2013 as it happened",
-   "source": "Guardian World",
-   "at": "2026-11-25T03:57:33.674112+00:00"
-  },
-  {
-   "fp": "loom rebound retreat stocks stumbles tariff threats",
-   "title": "Stocks retreat as AI rebound stumbles, tariff threats loom",
-   "source": "Reuters",
-   "at": "2026-11-25T03:57:35.362836+00:00"
-  },
   {
    "fp": "africa back court given morocco rules senegal sports title",
    "title": "Africa Cup title given back to Senegal after sports court rules against Morocco",
@@ -3201,25 +3105,105 @@
    "title": "After SpaceX-Tesla Merger Talks Fail, Musk\u2019s Biggest Fans Are Feeling Betrayed",
    "source": "WSJ",
    "at": "2026-12-12T13:51:11.057593+00:00"
+  },
+  {
+   "fp": "belgium budget failed minister negotiations prime resigns",
+   "title": "Belgium's prime minister resigns after failed budget negotiations",
+   "source": "BBC World",
+   "at": "2026-12-12T19:10:12.740567+00:00"
+  },
+  {
+   "fp": "bill funding government preventing shutdown signs trump",
+   "title": "Trump signs funding bill preventing government shutdown",
+   "source": "Washington Examiner",
+   "at": "2026-12-12T19:10:14.713290+00:00"
+  },
+  {
+   "fp": "assassination been conspiracy looking report revelations theorists where",
+   "title": "JFK assassination report revelations may not be where conspiracy theorists have been looking",
+   "source": "Washington Examiner",
+   "at": "2026-12-12T19:10:16.488432+00:00"
+  },
+  {
+   "fp": "california deadly doctors killed nearly reveal sickness sweeping terrifying trend",
+   "title": "Deadly sickness sweeping California has killed nearly 400 \u2014 as doctors reveal terrifying trend",
+   "source": "New York Post",
+   "at": "2026-12-12T19:10:18.229401+00:00"
+  },
+  {
+   "fp": "belgium budget collapses crisis government long months spat",
+   "title": "Belgium in crisis as government collapses amid months-long budget spat",
+   "source": "Reuters",
+   "at": "2026-12-12T19:10:20.880746+00:00"
+  },
+  {
+   "fp": "chef chinese honor jacky killed liang nationwide rallies subway york",
+   "title": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway",
+   "source": "NPR News",
+   "at": "2026-12-12T19:10:22.656874+00:00"
+  },
+  {
+   "fp": "agree belgian budget cost cutting failure government resigns",
+   "title": "Belgian government resigns after failure to agree cost-cutting budget",
+   "source": "Guardian World",
+   "at": "2026-12-12T19:10:24.414675+00:00"
+  },
+  {
+   "fp": "blasts explosives injure kill plant serbian",
+   "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700",
+   "source": "Reuters",
+   "at": "2026-12-12T19:10:26.132692+00:00"
+  },
+  {
+   "fp": "averts bill deadline government keeps march next open shutdown signs trump",
+   "title": "Trump signs bill that keeps the government open and averts shutdown. The next deadline is in March",
+   "source": "AP",
+   "at": "2026-12-12T19:10:27.887259+00:00"
+  },
+  {
+   "fp": "army attends avoid bill funding game live navy shutdown signs trump updates",
+   "title": "Live updates: Trump attends Army-Navy game, signs funding bill to avoid shutdown",
+   "source": "The Hill",
+   "at": "2026-12-12T19:10:29.595121+00:00"
+  },
+  {
+   "fp": "blasts describe explosion homes rocking screams serbia survivors waking",
+   "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+   "source": "BBC World",
+   "at": "2026-12-12T19:10:31.336566+00:00"
+  },
+  {
+   "fp": "ahead dead golf joining oklahoma prospect ryan sister state",
+   "title": "Top golf prospect Ryan Lee dead at 17 ahead of joining sister at Oklahoma State",
+   "source": "New York Post",
+   "at": "2026-12-12T19:10:33.186158+00:00"
+  },
+  {
+   "fp": "blasts dead eleven explosives factory happened huge injured serbian",
+   "title": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory \u2013 as it happened",
+   "source": "Guardian World",
+   "at": "2026-12-12T19:10:34.886255+00:00"
+  },
+  {
+   "fp": "agency houthi killed news reports saudi strikes yemen",
+   "title": "Houthi-run news agency reports 55 killed in Saudi strikes on Yemen",
+   "source": "Reuters",
+   "at": "2026-12-12T19:10:36.712869+00:00"
+  },
+  {
+   "fp": "attack brutal chinese honor immigrant killed nationwide rallies subway youths",
+   "title": "Nationwide rallies honor Chinese immigrant killed by youths in brutal NYC subway attack",
+   "source": "AP",
+   "at": "2026-12-12T19:10:38.445600+00:00"
+  },
+  {
+   "fp": "claiming deal down holding israel nuclear report saudi shuts source trump",
+   "title": "Saudi source shuts down report claiming Trump is holding nuclear deal over Israel",
+   "source": "The Hill",
+   "at": "2026-12-12T19:10:40.266449+00:00"
   }
  ],
  "titles": [
-  "appoint directors five guide merger reports spacex talks tesla",
-  "attack defence insists libya russian self ships ukraine",
-  "blue florida hurricane just weathered",
-  "alaska called concedes nearly peltola race senate sullivan week",
-  "dark debates demands holding money pledge primary",
-  "anthropic back drag lower market nvidia other stocks tumbling",
-  "aims bundibugyo congo doses ebola global group million shot vaccine",
-  "entry merger morgan possible spacex tesla",
-  "amazon catch rival spacex starlink struggling",
-  "another dead fall gabriel hiker horrific injured mountains young",
-  "bomb burnham inquiry launches nuclear records test veterans",
-  "buffalo court firms liable mass media meta other rules shooting social",
-  "appeal execution final fort hasan hood lose nidal shooting survivors three witness",
-  "activates ahead azide controlled detonation emergency iowa lead response",
-  "ahead committee happened huang jensen open pardoning planned reportedly senate testimony trump",
-  "loom rebound retreat stocks stumbles tariff threats",
   "africa back court given morocco rules senegal sports title",
   "approval awaiting datacentre election mean nine projects result victoria",
   "know nuclear russia space weapon world",
@@ -3603,6 +3587,22 @@
   "london mystery scientists skeletons solve tower unearthed",
   "battle democratic governors mingle prepare presidential primary",
   "defend drone guard laser summit system threats weapons",
-  "betrayed biggest fail fans feeling merger musk spacex talks tesla"
+  "betrayed biggest fail fans feeling merger musk spacex talks tesla",
+  "belgium budget failed minister negotiations prime resigns",
+  "bill funding government preventing shutdown signs trump",
+  "assassination been conspiracy looking report revelations theorists where",
+  "california deadly doctors killed nearly reveal sickness sweeping terrifying trend",
+  "belgium budget collapses crisis government long months spat",
+  "chef chinese honor jacky killed liang nationwide rallies subway york",
+  "agree belgian budget cost cutting failure government resigns",
+  "blasts explosives injure kill plant serbian",
+  "averts bill deadline government keeps march next open shutdown signs trump",
+  "army attends avoid bill funding game live navy shutdown signs trump updates",
+  "blasts describe explosion homes rocking screams serbia survivors waking",
+  "ahead dead golf joining oklahoma prospect ryan sister state",
+  "blasts dead eleven explosives factory happened huge injured serbian",
+  "agency houthi killed news reports saudi strikes yemen",
+  "attack brutal chinese honor immigrant killed nationwide rallies subway youths",
+  "claiming deal down holding israel nuclear report saudi shuts source trump"
  ]
 }
