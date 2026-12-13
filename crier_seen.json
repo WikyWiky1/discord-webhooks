@@ -1,8 +1,5 @@
 {
  "ids": [
-  "CBMiyAFBVV95cUxPcXlneHB3NXU4Z25aT3Q0NThuU05WN2ZyS001akVGdlMzV3JfeWYzLWd0dko0MVZSZHlFUExJWE42UnUzOUd0aEZJZ05LZFJPTkRzcE9kWmVsS0Y0X1R6blJ0OTJNeEVxZHhNcERtLWU0c2RzS1hxcTZwTkdwNGtHdTNmYXk0eVQzcmVXMlQzZ3FkdVJKTzdyZVZVeWdNYm5idC0yTTk0TW42cVp5bkx6NlVidFF0Mnk0T05BQVd0bzNnSmRURTdWRA",
-  "https://thehill.com/?p=6212080",
-  "CBMirgFBVV95cUxNQ0tDaWxJVnFUVzlrbFZ4UlNRWTRpdWdidXRnenUzSVlISnNTT1RNaDRNWC1iWU9PZXdPTHRQUUJOTlJaOFRLdWxodDBhV3hINllRODNtSnVtdVU5ZHZMcWN1Q0h5ejJUVHB2WGpyVWxJU2ZFTGtROC11SUJTdU1DNWt5MUNiRTFfSmNkMjhrcU1aODh6bEQ2SThibDcxMUIzUmx4TDRsR1cxcUNta0E",
   "https://www.theguardian.com/us-news/2026/nov/11/virginia-murder-dismembering",
   "https://www.washingtonexaminer.com/?p=4799937",
   "https://www.washingtonexaminer.com/?p=4800421",
@@ -799,27 +796,12 @@
   "https://www.washingtonexaminer.com/?p=4832007",
   "CBMivgFBVV95cUxOVUc2X3VSOFloZExYTFU3OXBrZHpCY0RzUEVvbUo3UU9XUEFUM3JKYTZvcjFiZDlxWFE1MFVta2R5Vlc2bVY4aHpROFd2b25Mc19jc3lMMjg4M3B1S2hVWnRNZ3BDMVBheklfdGxrekJnNE9FSEh2amFoZFpLTTZNRnZKUk05MGhVdlg5MWhVcGlvem9uQkdOUUZETl9iaERKa0dPdXNtY3FJUzR0Q2IyTGV6c1VKbHJpdDRGZU13",
   "https://nypost.com/?post_type=article&p=42553286",
-  "https://www.washingtonexaminer.com/?p=4832045"
+  "https://www.washingtonexaminer.com/?p=4832045",
+  "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
+  "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo#3",
+  "CBMikwFBVV95cUxQcFYzMWVXc00yM2ZsNGx1RW11TXY4cUFQWkg1LTBWRXUweGk1Qk5BZEFIb194WkQtMjYtT0F1ZmdTUHhnWHVCdldQT0ZlQ0lBQ2swY21ONm1zV285WUt1Rm10TFc4SHlTR2Q5Mk9nNVJvbHNaSC1hNHVXaW8xR0xkbkZNM0Z6UzR6TzVFbEw1OVdwX0E"
  ],
  "posts": [
-  {
-   "fp": "capacity defeat excess factory fight midterms tariffs trump undeterred unveils",
-   "title": "Trump unveils new tariffs to fight excess factory capacity, undeterred by midterms defeat",
-   "source": "Reuters",
-   "at": "2026-11-25T16:52:14.249842+00:00"
-  },
-  {
-   "fp": "discovery scientific steroid welcome",
-   "title": "Welcome to the steroid era of scientific discovery",
-   "source": "The Hill",
-   "at": "2026-11-25T16:52:16.071088+00:00"
-  },
-  {
-   "fp": "centuries christian discovery filmmaker jewish mission roots secret sparks uncover",
-   "title": "Christian filmmaker's discovery of Jewish roots sparks mission to uncover centuries-old secret",
-   "source": "Fox News World",
-   "at": "2026-11-25T16:52:17.966786+00:00"
-  },
   {
    "fp": "deranged heartbroken herself indiana kill kult loving maniac nefarious pushed reveals teen",
    "title": "Deranged \u2018Nefarious Maniac Kult\u2019 pushed \u2018fun-loving\u2019 Indiana teen to kill herself, heartbroken mom reveals",
@@ -3201,12 +3183,27 @@
    "title": "Republican Gabe Firment wins Louisiana House runoff to succeed Letlow",
    "source": "Washington Examiner",
    "at": "2026-12-13T05:50:01.284045+00:00"
+  },
+  {
+   "fp": "available dance dead epik festival hospital music pill sydney testing three where",
+   "title": "Two dead and three in hospital after Sydney dance music festival Epik, where pill-testing was available",
+   "source": "Guardian World",
+   "at": "2026-12-13T07:58:50.821347+00:00"
+  },
+  {
+   "fp": "about blast deadly factory know serbia",
+   "title": "What we know about the deadly Serbia factory blast",
+   "source": "BBC World",
+   "at": "2026-12-13T07:58:52.792120+00:00"
+  },
+  {
+   "fp": "attack cooper rebukes vance",
+   "title": "Cooper rebukes Vance after attack on NHS",
+   "source": "Telegraph",
+   "at": "2026-12-13T07:58:54.487966+00:00"
   }
  ],
  "titles": [
-  "capacity defeat excess factory fight midterms tariffs trump undeterred unveils",
-  "discovery scientific steroid welcome",
-  "centuries christian discovery filmmaker jewish mission roots secret sparks uncover",
   "deranged heartbroken herself indiana kill kult loving maniac nefarious pushed reveals teen",
   "collapsing dodgers infield injury keep latest plagued trade",
   "accusations always boss breaking export huang laws live nvidia option pardon politics trump",
@@ -3603,6 +3600,9 @@
   "blake flips house louisiana miguez redistricted runoff seat",
   "congressional district firment gabe louisiana media projects republican runoff wins",
   "elections following house louisiana midterms pair republicans runoff seats shellacking",
-  "firment gabe house letlow louisiana republican runoff succeed wins"
+  "firment gabe house letlow louisiana republican runoff succeed wins",
+  "available dance dead epik festival hospital music pill sydney testing three where",
+  "about blast deadly factory know serbia",
+  "attack cooper rebukes vance"
  ]
 }
