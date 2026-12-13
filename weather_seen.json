@@ -1446,8 +1446,17 @@
    "message_id": "1581481810607607950",
    "event": "Freeze Warning",
    "area": "Morongo Basin; Northeast Clark County; Las Vegas Valley",
-   "expired": false,
+   "expired": true,
    "posted_at": "2026-12-13T01:24:06+00:00",
+   "expired_at": "2026-12-13T14:53:50+00:00"
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.9cde68b3838b64531cb36f22dd5262dcc5073e4c.001.1",
+   "message_id": "1581685579853336637",
+   "event": "Freeze Warning",
+   "area": "Morongo Basin; Northeast Clark County; Las Vegas Valley",
+   "expired": false,
+   "posted_at": "2026-12-13T14:53:48+00:00",
    "expired_at": null
   }
  ]
