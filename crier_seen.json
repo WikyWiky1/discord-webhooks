@@ -1,11 +1,5 @@
 {
  "ids": [
-  "https://nypost.com/?post_type=article&p=41800514",
-  "https://pagesix.com/?post_type=article&p=9334167",
-  "CBMijwFBVV95cUxQMlZId0RsMUdSc3RNcWhhS3NHaFNVUXJBMGtVWVJhZHZ5WWIxOHk2MnJKUHRLNlV5aGEyYmZ6TEhKQmYxaE9JWGh5dVdfOGg2LWxUUEVuV3JoYjNGb0c4M0lmZDdGRS1yTG9ydmNfdHlsNDllQWJySlVZcDh2b3A4Y0t3NWZ6S0I0aFQtazUwRQ",
-  "CBMilwFBVV95cUxQSm5NRExULU5tcTd4RzJheFRpVjBmbnVGY09uZFowamtTOTg4bG9KTUZnN0tIS2FCdGpMOUFCQm9xLUUzb01nSGx2UUZkdUFfV3BvcHc2QXcxNzJCeDRXUzFzS0VLd2ZLZ0tVc2RWWGMySHctZWQ4M0hQZ1pQYlAzU3FJMTYtVFRTdlh0ZUZGMUs3QWE5M2VV",
-  "https://nypost.com/?post_type=article&p=41807019",
-  "https://pagesix.com/?post_type=article&p=9335997",
   "CBMizwFBVV95cUxQNWF4NFNZWmEyenpmSjNGM3A3aTZPcEtCT2dTZWstLW8xNFB6VEgzcGNBekJFN2NzUWxCZEhzWTRHM1JzVk51SDZ3ZWNDcThSaTZia0d6X3Zfc3Q1enFWc0kxNThTUTcxblZQUEE5cVN5VXk5VDdrNW1jeGNmeUNGZjM4UW1SMFdqWmtsUGtnYlhxdUMyd3EtMlRIdjV1MEt4b2ZZWDRsQzgzLTVQOWJnX0Z4NDVFMS1RWUR0cHQzMWdudEQ1RmZtX0JPOERVLWM",
   "https://thehill.com/?p=6215009",
   "https://www.theguardian.com/us-news/2026/nov/11/deadly-brooklyn-building-collapse",
@@ -799,45 +793,15 @@
   "https://nypost.com/?post_type=article&p=42564789",
   "https://nypost.com/?post_type=article&p=42559680",
   "CBMikgFBVV95cUxQSk5IM0ZJcGlodml1bWdDTVBaLTlCeHZxeEVMYmtQd1NsRVFfN2ZPUTNSZkx6WklwZzZ0MUpDc0gxY2VkMmVsbU9KZDI0dzNUX0U3Q1J1SW5HcUFxVzFuVmdGZlppSzJmdU9wbWM0WTkyNFlqOXRQYkdDVG45VGIyMmxyNVdGWFhOTnY2YlFsMUtnZw",
-  "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o#1"
+  "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o#1",
+  "https://www.npr.org/2026/12/14/nx-s1-6071913/newsbrief-trump-g20-at-doral-congress-unfinished-business-trumps-lisa-cook-hearing",
+  "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
+  "CBMitwFBVV95cUxQdlpSdHgtekZRTmhYS2Z3eWhpZnFCQXByTDZKcFlDckZzYzRTbnZNaG1CY1NKc3lKaHFkOXVOV3VTQ2FyRjdQbFphV1QyZzFWQXZFczMxcjJEbkpoRHl1RlRvME9QNGRkdGVQZmJDMWRWeDBpNVFlTFdzSEFkaWdzcGhKd2pldmhUUERscmZZOWxybXU0c1oxZ3pWQVhxRGlJRTJQNGYzOUsxSXVTdWFZR3lvYTNINVE",
+  "CBMivgFBVV95cUxQdV9aMzRoVFdzSjJRQWtaQm5mUjd4Wm00SVJXYU1aZm1tU21JTkI3UzdVR2pHN2ZyYXgzbXI2dFhidEdoVGo4ekozd2d5Z3k1cERmN3RrQXJVNVlKX0d3QTRUejRpQk5SQ3h5X0pScHBxS1lSX000c1EzWDFBbGVsNDdXei1kNWs2U0YtclNNcmp5SG9sRDUwOGhTYXphQWdRenhXOHZRaER1X1FzQzE0VmdrcVRMNFd0SmtvUWxB",
+  "CBMikAFBVV95cUxPeGJfUGgwN2dWV0xCU1Fma2FPdWx4dGo3S1FKb3JtRThUZVBfUzhEbVVhR2U2dUQyYzdXM2lUZzk3RnJ0VjJnUG5hTXFCZ3R6ZGFEdWtnc0ItMXhfWFQ4c0FOS3JESTlCYWp2OWdWSnRhVVN5OWhKZ0g1bmdPNnlhX2VZUFFDR0daRmZ5bncxaTU",
+  "CBMijwFBVV95cUxPOUNrYXUzNkV2STBnS3BOMTdPb1BXbUNSeXJ1RjUtZktlSU5wU011dU9QTDNPTF9TMkdFT2tVZW8wa1dwSDEtZmwtbHZlN2tQOTBBdDI0dXVxb3BPbF9Ka0FYRGlacDNybUJKM1U5VUJnWERLWTk5ajZLSVFqRHowRDM4TEJvVGxTUDlneXFCRQ"
  ],
  "posts": [
-  {
-   "fp": "cairo crash fire fuel highway ignites killed large least tanker",
-   "title": "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
-   "source": "Guardian World",
-   "at": "2026-11-26T01:07:31.833931+00:00"
-  },
-  {
-   "fp": "another article attack boyfriend gillis gotcha just miss shane",
-   "title": "The Shane Gillis attack article is just another \u2018bad boyfriend gotcha\u2019 miss",
-   "source": "New York Post",
-   "at": "2026-11-26T01:07:33.746524+00:00"
-  },
-  {
-   "fp": "crew cruises members norovirus outbreak passengers princess sickens",
-   "title": "Princess Cruises norovirus outbreak sickens more than 230 passengers, 35 crew members",
-   "source": "New York Post",
-   "at": "2026-11-26T01:07:35.494279+00:00"
-  },
-  {
-   "fp": "coast crash extended family fishing kills mississippi plane trip",
-   "title": "Plane crash off the coast of Mississippi kills extended family of 6 on fishing trip",
-   "source": "AP",
-   "at": "2026-11-26T01:07:37.307043+00:00"
-  },
-  {
-   "fp": "ended homes hong inferno killed kong renovation upgrade",
-   "title": "A renovation to upgrade these Hong Kong homes ended in an inferno that killed 168",
-   "source": "BBC World",
-   "at": "2026-11-26T01:07:39.052990+00:00"
-  },
-  {
-   "fp": "biden dump eric file initiatives investigation schmitt unveils urges usaid",
-   "title": "Sen. Eric Schmitt urges DOJ investigation after USAID file dump unveils Biden initiatives",
-   "source": "Washington Examiner",
-   "at": "2026-11-26T01:37:36.061057+00:00"
-  },
   {
    "fp": "early eases losses pullback recovers stocks street wall",
    "title": "Wall Street recovers most early losses as pullback in AI stocks eases",
@@ -3201,15 +3165,45 @@
    "title": "Rare species of spider found in Wales for the first time",
    "source": "BBC Science",
    "at": "2026-12-14T02:22:50.210889+00:00"
+  },
+  {
+   "fp": "business congress cook doral hearing lisa newsbrief trump unfinished",
+   "title": "NEWSBRIEF: TRUMP G20 AT DORAL, CONGRESS' UNFINISHED BUSINESS, TRUMP'S LISA COOK 'HEARING'",
+   "source": "NPR News",
+   "at": "2026-12-14T09:26:25.738467+00:00"
+  },
+  {
+   "fp": "discuss europe kallas live meets russian sanctions should zelenskyy",
+   "title": "EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 \u2013 Europe live",
+   "source": "Guardian World",
+   "at": "2026-12-14T09:26:27.537530+00:00"
+  },
+  {
+   "fp": "22nd agree countries diplomats package politically russia sanctions",
+   "title": "EU countries politically agree on 22nd package of Russia sanctions, diplomats say",
+   "source": "Reuters",
+   "at": "2026-12-14T09:26:29.445960+00:00"
+  },
+  {
+   "fp": "action bill defense iran military restricts spending trump veto",
+   "title": "Trump says he may veto defense spending bill if it restricts military action in Iran",
+   "source": "Reuters",
+   "at": "2026-12-14T09:26:31.569829+00:00"
+  },
+  {
+   "fp": "asian gain global halts mostly sell shares street wall",
+   "title": "Asian shares mostly gain after Wall Street halts a global sell-off",
+   "source": "AP",
+   "at": "2026-12-14T09:26:33.345396+00:00"
+  },
+  {
+   "fp": "asian equities rebound rise stocks tech",
+   "title": "Asian Equities Rise as Tech Stocks Rebound",
+   "source": "WSJ",
+   "at": "2026-12-14T09:26:35.119781+00:00"
   }
  ],
  "titles": [
-  "cairo crash fire fuel highway ignites killed large least tanker",
-  "another article attack boyfriend gillis gotcha just miss shane",
-  "crew cruises members norovirus outbreak passengers princess sickens",
-  "coast crash extended family fishing kills mississippi plane trip",
-  "ended homes hong inferno killed kong renovation upgrade",
-  "biden dump eric file initiatives investigation schmitt unveils urges usaid",
   "early eases losses pullback recovers stocks street wall",
   "continues mixed nvidia rout stocks",
   "boom bust extend plunge stocks turns",
@@ -3603,6 +3597,12 @@
   "broadcaster dead life mouth padres saves",
   "capable claims combat delays duty missiles nuclear powerful putin world years",
   "cuba downplays invasion reports trump",
-  "found rare species spider time wales"
+  "found rare species spider time wales",
+  "business congress cook doral hearing lisa newsbrief trump unfinished",
+  "discuss europe kallas live meets russian sanctions should zelenskyy",
+  "22nd agree countries diplomats package politically russia sanctions",
+  "action bill defense iran military restricts spending trump veto",
+  "asian gain global halts mostly sell shares street wall",
+  "asian equities rebound rise stocks tech"
  ]
 }
