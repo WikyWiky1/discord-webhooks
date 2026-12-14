@@ -1455,8 +1455,17 @@
    "message_id": "1581685579853336637",
    "event": "Freeze Warning",
    "area": "Morongo Basin; Northeast Clark County; Las Vegas Valley",
-   "expired": false,
+   "expired": true,
    "posted_at": "2026-12-13T14:53:48+00:00",
+   "expired_at": "2026-12-14T05:29:08+00:00"
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.cc3eb99b74abde170d7f3ea68557d95e5e3e34a1.001.2",
+   "message_id": "1581905857438810263",
+   "event": "Winter Storm Warning",
+   "area": "Texas; Greene; Webster; Wright; Newton; Lawrence; Christian; McDonald; Barry; Stone",
+   "expired": false,
+   "posted_at": "2026-12-14T05:29:06+00:00",
    "expired_at": null
   }
  ]
