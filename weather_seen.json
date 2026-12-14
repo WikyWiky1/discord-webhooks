@@ -1464,9 +1464,9 @@
    "message_id": "1581905857438810263",
    "event": "Winter Storm Warning",
    "area": "Texas; Greene; Webster; Wright; Newton; Lawrence; Christian; McDonald; Barry; Stone",
-   "expired": false,
+   "expired": true,
    "posted_at": "2026-12-14T05:29:06+00:00",
-   "expired_at": null
+   "expired_at": "2026-12-14T23:16:29+00:00"
   }
  ]
 }
