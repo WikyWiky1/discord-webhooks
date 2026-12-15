@@ -1,11 +1,5 @@
 {
  "ids": [
-  "https://nypost.com/?post_type=article&p=41811788",
-  "https://www.theguardian.com/world/2026/nov/12/israeli-airstrike-nasser-hospital-gaza-kills-surgeon",
-  "https://www.washingtonexaminer.com/?p=4798891",
-  "https://thehill.com/?p=6213068",
-  "https://www.theguardian.com/us-news/live/2026/nov/12/mississippi-scott-colom-ukraine-donald-trump",
-  "https://thehill.com/?p=6215464",
   "https://www.washingtonexaminer.com/?p=4801158",
   "CBMiuwFBVV95cUxOTDc4NU9Ycko1b01GTVdRT1lMVzJWaEhrLS1OSU92el9GTTRMSEhyTW5VbThOZEhoVGNCbHNBU19EZS1UUlNiTW0wVU41RUdBVkJpQlNRazBvaHJFQ2VnT2FJU183NE9ub1RKQU5wMFp6N1luX3lrMFZubFVIaHJ0TWhZRVkyUzhJVjBsaDRlMEpKNUFLeWtITVhLRVhqOERFMzh0azNJeVlqVzI0ZUowcnV4Z3VYMUdXcFY0",
   "CBMiqAFBVV95cUxNdXBKWGJabnpPdWxiMlVyeVJmOVB6OGpsX0RNeXVmeEhwRzhnLW1SeXRMZ0h5ZG1TWE9nYXNfZDVfcmxyRl9KZlpsSklrRzhSYnEtaWI1SURoRjFvZzBSeUNqeFpsaGgybjc3amdXUm9YeVVQTGl4T1dVdF9sMV85TlpfLUJ6MUc5cjFhSnBtRi1kVE1qaElUbC1rVVZHaWN4eEhKVldBZUs",
@@ -799,45 +793,15 @@
   "CBMirwFBVV95cUxOVmQ5SkNKVnJ6X3o4UkJXamlrR2Z3akJPc0VKZUlQTFBpRWF1NDNZOVoyNW5XSi1nUWhEcm5oaUg5UkRycTh2blZqZ0duaENmcE5SZzFLUlltZk5oWGNKa2hldFhLOFNQaWJta2dWQV9IcWRnLVdSblFPb1Jfa3EyNl9WYTF4SWtqZHVSV0wzamRySWx6bHoyUG4tWENUekV5d2RJRG12TDV6U3JjYlow",
   "CBMixAFBVV95cUxNRWhyYjQ0MkllNHlqa24tODlTX242NUFFNDZEeEE5enVlNW5weGt3U3NoMk5HZGV6OGw0VDMzM0lvYmcwRWVVVS13b1dMM0NQLVRmX0dCdTZuOE5KcVVuczU2SWJRMG5kcVhSY1ZZRGFKSTNqdnQ1OEw1R21DbXRnbkpOSVp1NkRTeFhyc0UtTUp1ZVdDYXU4QXFnZXExTkduYTFTeWdmbkM2UHl5ZTdHbXA1cGV1a1h4S3hBQV9GZktxc1k1",
   "CBMiNkFVX3lxTE1JRTBkY0d6emFJTklfMk1FZkEtdnc2dmtQVGhJQUcxb3cxdVZNajFoUnMxbGx1UQ",
-  "CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ"
+  "CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ",
+  "CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ",
+  "CBMiSEFVX3lxTE9lblpSbGROSTlJQ0ZwYzM4SXFBMXBpbmN4RTd2QWZCWTJXQW00SGp5c0ptaXByY0lxaGJjanNPd0prUURGSlFnMA",
+  "CBMi0AFBVV95cUxNMTNPdlZ5cF9GWVo0RmpsRloyM090dG94eWJRZ0RBR1MwenExOUxBRzFvWUZLenJaRWJLVVdjUjFwRWJwN3FTVU0xMnRtV1U0TlB3WnFldFBVWXlVSGpNNURpeWlrdTBSejNLT2NfRW82Um41a3oxdUtiRWtCeVZhcDlIV2ZtelZ4UVo2M0J4RUs4RWx4bEhQX0dfUmhJMHlNRnpSaEpRaVNpckxOT1JxdWRhdF8zelVKUG1aX3BqczlDMjI2WXB6NWNTT1RSRWtE",
+  "CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE",
+  "CBMiWEFVX3lxTE1oRDhvN3FBX1M5Q0lqTVFNSmUyX3RfcmIwOUVzVU5FS0ZJa0FabFRBNS15M1g5alJjRlgxMHNlQzNWYTVJOXZtQ1RVemktY0lhc0thTDVnN1I",
+  "CBMipwFBVV95cUxORDM0Nmx1MUliOUIzVlRMR0tXVDROZWpDZVdUeTZJMEthVWRJWVM0VkZCRUFTRmdldS12bnhvdVRMQkVQcnVCZ2dyNjFvaFJXc2xEZVlEMTIwcElxeVVRdVdhaElfcDJxWmZDbHV2WE5idXdUUkJUMVFyaHc2TG1rR1dxZlpXeWhlRXRKdnN3VzNCOE9GdlEwck9IeGhaUHl3S2lQMm8zaw"
  ],
  "posts": [
-  {
-   "fp": "clause termination treaty year",
-   "title": "New UK-EU treaty has 10-year termination clause",
-   "source": "BBC World",
-   "at": "2026-11-26T11:56:55.734629+00:00"
-  },
-  {
-   "fp": "concludes confessions extract israel officially palestinian prisoners report sanctions torture",
-   "title": "Israel \u2018officially sanctions\u2019 torture of Palestinian prisoners to extract confessions, report concludes",
-   "source": "Guardian World",
-   "at": "2026-11-26T11:56:57.533535+00:00"
-  },
-  {
-   "fp": "birthday cops dead door girls gone hurt party promised shooting shots wild year",
-   "title": "1 dead, 6 hurt in shooting at 15-year-old\u2019s \u2018Girls Gone Wild\u2019 birthday party \u2014 that promised \u2018shots at the door\u2019: cops",
-   "source": "New York Post",
-   "at": "2026-11-26T19:15:45.326787+00:00"
-  },
-  {
-   "fp": "attack drone iranian italians kills kuwait",
-   "title": "Iranian Drone Attack Kills Two Italians in Kuwait",
-   "source": "WSJ",
-   "at": "2026-11-26T19:15:46.951414+00:00"
-  },
-  {
-   "fp": "cairo causing crash detains driver egypt killed suspected tanker",
-   "title": "Egypt detains a driver suspected of causing Cairo tanker crash that killed 31",
-   "source": "AP",
-   "at": "2026-11-26T19:15:48.603883+00:00"
-  },
-  {
-   "fp": "bangkok company explosion injures least monitoring quality refinery thailand",
-   "title": "Bangkok oil refinery explosion injures at least 9, Thailand company monitoring air quality",
-   "source": "Fox News World",
-   "at": "2026-11-26T19:15:51.384680+00:00"
-  },
   {
    "fp": "band dead drummer founder legendary original rock",
    "title": "Original drummer and co-founder of legendary \u201960s rock band dead at 84",
@@ -3201,15 +3165,45 @@
    "title": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows",
    "source": "Reuters World",
    "at": "2026-12-15T08:25:10.913517+00:00"
+  },
+  {
+   "fp": "asia nvidia oracle stocks three week worries",
+   "title": "Asia stocks hit three-week low as Nvidia, Oracle add to AI worries",
+   "source": "Reuters",
+   "at": "2026-12-15T09:33:34.502010+00:00"
+  },
+  {
+   "fp": "summit",
+   "title": "G20 Summit",
+   "source": "AP",
+   "at": "2026-12-15T09:33:36.199465+00:00"
+  },
+  {
+   "fp": "aegis bite budget delay destroyers exclusive japan pressures replacing sources",
+   "title": "EXCLUSIVE: Japan to delay replacing Aegis destroyers as budget pressures bite, sources say",
+   "source": "Reuters",
+   "at": "2026-12-15T09:33:38.125915+00:00"
+  },
+  {
+   "fp": "governance leaders opens split summit trade ukraine",
+   "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine",
+   "source": "AP",
+   "at": "2026-12-15T09:33:39.832500+00:00"
+  },
+  {
+   "fp": "edition journal print street wall",
+   "title": "Print Edition | Wall Street Journal",
+   "source": "WSJ",
+   "at": "2026-12-15T09:33:41.583328+00:00"
+  },
+  {
+   "fp": "asian concerns fall hike jitters rate stocks weigh",
+   "title": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh",
+   "source": "WSJ",
+   "at": "2026-12-15T09:33:43.258591+00:00"
   }
  ],
  "titles": [
-  "clause termination treaty year",
-  "concludes confessions extract israel officially palestinian prisoners report sanctions torture",
-  "birthday cops dead door girls gone hurt party promised shooting shots wild year",
-  "attack drone iranian italians kills kuwait",
-  "cairo causing crash detains driver egypt killed suspected tanker",
-  "bangkok company explosion injures least monitoring quality refinery thailand",
   "band dead drummer founder legendary original rock",
   "airline budget cash collapse crushed leaves stranded strapped thanksgiving travelers",
   "attack business confirms cyber exposed fifa information personal",
@@ -3603,6 +3597,12 @@
   "attack base claims drone iran kuwait mideast military news other used",
   "attack coast indian missing oman seafarers ship",
   "associated breaking latest news press today",
-  "agencies data energy exclusive hacking patent shows space wave"
+  "agencies data energy exclusive hacking patent shows space wave",
+  "asia nvidia oracle stocks three week worries",
+  "summit",
+  "aegis bite budget delay destroyers exclusive japan pressures replacing sources",
+  "governance leaders opens split summit trade ukraine",
+  "edition journal print street wall",
+  "asian concerns fall hike jitters rate stocks weigh"
  ]
 }
