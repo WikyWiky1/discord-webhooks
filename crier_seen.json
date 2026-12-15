@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://nypost.com/?post_type=article&p=41811686",
-  "https://www.bbc.co.uk/news/articles/c8zx964glvwxo#0",
   "CBMiogFBVV95cUxNaE80VHB2dlMwYkZpM2p1UUdyV0toU0V6TDdvS044OWRteHdVSWltUzJtLUZtd3oyUlpFZHZpd0gzUDdqOWMzTHZQMjM2VDYyR0Y0YkFaSm15dnFHRHM0b3o5ZDU1ME9OcVZ4aGNqWGVSZ1hLdHBIajVMMENZSGEwZVFDeWlwVUFEUGJqQ0s0QlUzVnZPNHpNcWllT1ZveXZZNlE",
   "https://nypost.com/?post_type=article&p=41811788",
   "https://www.theguardian.com/world/2026/nov/12/israeli-airstrike-nasser-hospital-gaza-kills-surgeon",
@@ -799,21 +797,11 @@
   "CBMivAFBVV95cUxOb2ZCQWd6TzFrWDUtZlhpbE1ndTFoZkh3VTBwcVJzS0JXMnU4RVJscDJETENiUHN3b0NuT0FpMXV5bFJVaDh3S05FNVp4aHNkZnZqMmh1TkdNdUNFN1k4MndMVUlXWVlkRk9Sd2ZFNmJRXzh4WFhkdnlFank3NnBxa3hseVk3dmYwNnZINXpjZ2hVVE10LTAxREd0TUFFVVlUV3JRY2pTcE0zeElra2JXSHZJY0xjc2RZVEZTRQ",
   "https://www.bbc.co.uk/news/articles/c6p9d30727jro#0",
   "CBMiqgFBVV95cUxNSjdxVW9OSzFiU2Z3VVI3TWcyb1JQTVZQVm1QTDYxNUEyRmNTNXhmek5NYmZYSjRzM0l0eE12d0ZuNFhSdy1QVzAzQ3h3V09vOUtMUXZsX1dKR0o0ajZmNWRrZElHUkV6TFhqM0dROVFsUXJuT3BIQmxCdzEzT1ZBRTBwbGh3NDZWVkl6NmdGR25HVDlGV2VReXV1RVItTG12Vk1RWVNPQzBBdw",
-  "CBMirwFBVV95cUxOVmQ5SkNKVnJ6X3o4UkJXamlrR2Z3akJPc0VKZUlQTFBpRWF1NDNZOVoyNW5XSi1nUWhEcm5oaUg5UkRycTh2blZqZ0duaENmcE5SZzFLUlltZk5oWGNKa2hldFhLOFNQaWJta2dWQV9IcWRnLVdSblFPb1Jfa3EyNl9WYTF4SWtqZHVSV0wzamRySWx6bHoyUG4tWENUekV5d2RJRG12TDV6U3JjYlow"
+  "CBMirwFBVV95cUxOVmQ5SkNKVnJ6X3o4UkJXamlrR2Z3akJPc0VKZUlQTFBpRWF1NDNZOVoyNW5XSi1nUWhEcm5oaUg5UkRycTh2blZqZ0duaENmcE5SZzFLUlltZk5oWGNKa2hldFhLOFNQaWJta2dWQV9IcWRnLVdSblFPb1Jfa3EyNl9WYTF4SWtqZHVSV0wzamRySWx6bHoyUG4tWENUekV5d2RJRG12TDV6U3JjYlow",
+  "CBMixAFBVV95cUxNRWhyYjQ0MkllNHlqa24tODlTX242NUFFNDZEeEE5enVlNW5weGt3U3NoMk5HZGV6OGw0VDMzM0lvYmcwRWVVVS13b1dMM0NQLVRmX0dCdTZuOE5KcVVuczU2SWJRMG5kcVhSY1ZZRGFKSTNqdnQ1OEw1R21DbXRnbkpOSVp1NkRTeFhyc0UtTUp1ZVdDYXU4QXFnZXExTkduYTFTeWdmbkM2UHl5ZTdHbXA1cGV1a1h4S3hBQV9GZktxc1k1",
+  "CBMiNkFVX3lxTE1JRTBkY0d6emFJTklfMk1FZkEtdnc2dmtQVGhJQUcxb3cxdVZNajFoUnMxbGx1UQ"
  ],
  "posts": [
-  {
-   "fp": "2028 democrats likely nomination presidential",
-   "title": "5 Democrats most likely to win the presidential nomination in 2028",
-   "source": "The Hill",
-   "at": "2026-11-26T11:56:50.423498+00:00"
-  },
-  {
-   "fp": "bank ease european fears rally rebound stocks tariff tech",
-   "title": "European stocks rally as tech, bank stocks rebound, tariff fears ease",
-   "source": "Reuters",
-   "at": "2026-11-26T11:56:52.167185+00:00"
-  },
   {
    "fp": "back china other partners plans tariff trading trump",
    "title": "China and other U.S. trading partners hit back at Trump\u2019s new tariff plans",
@@ -3201,11 +3189,21 @@
    "title": "Iran claims drone attack on air base in Kuwait used by the US military, and other Mideast news",
    "source": "AP",
    "at": "2026-12-14T10:58:23.561816+00:00"
+  },
+  {
+   "fp": "attack coast indian missing oman seafarers ship",
+   "title": "Two Indian seafarers missing after attack on ship off Oman coast",
+   "source": "Reuters World",
+   "at": "2026-12-15T08:19:54.835429+00:00"
+  },
+  {
+   "fp": "associated breaking latest news press today",
+   "title": "Associated Press News: Breaking News | Latest News Today",
+   "source": "AP",
+   "at": "2026-12-15T08:19:56.555984+00:00"
   }
  ],
  "titles": [
-  "2028 democrats likely nomination presidential",
-  "bank ease european fears rally rebound stocks tariff tech",
   "back china other partners plans tariff trading trump",
   "clause termination treaty year",
   "concludes confessions extract israel officially palestinian prisoners report sanctions torture",
@@ -3603,6 +3601,8 @@
   "coal eastern explosion feared india mine miners race reach rescue teams trapped",
   "china earthquake freezing kills rescuers search survivors weather",
   "africa brydon carse chance england handed last recall south",
-  "attack base claims drone iran kuwait mideast military news other used"
+  "attack base claims drone iran kuwait mideast military news other used",
+  "attack coast indian missing oman seafarers ship",
+  "associated breaking latest news press today"
  ]
 }
