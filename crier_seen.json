@@ -1,11 +1,5 @@
 {
  "ids": [
-  "https://thehill.com/?p=6217960",
-  "https://nypost.com/?post_type=article&p=41835804",
-  "https://www.washingtonexaminer.com/?p=4802494",
-  "https://thehill.com/?p=6216492",
-  "https://nypost.com/?post_type=article&p=41838610",
-  "https://thehill.com/?p=6216545",
   "CBMinwFBVV95cUxPa0xIRkJ1T2xEOU9abUNDYi1vTlpmRWJzd0MyQkFqa2NSb1BkMEdUNDROMmVmaXo3bDVRdThuRDFRaWZySXAyRjN5d1NDNjhCclFJUDVxdG9CQ1dyWWpDbUEwVHVRaHpNWUg5SjdreUtMeHNHXy1feGNBVkFLN3Z4cGNTcGtyYXg2bXFHdlpZQWtneFJDSWVreFROZ09oamc",
   "CBMijAFBVV95cUxPYzlsZHFSZjhGdjdadGI2VjQ0bVdUX2VXT2lsTk1BQUlLejdKNS0zSEpvUTRhR0I1bjNGQXMtVUZJR1VvUm9jT2xaTXFkTGM1Q1laOHh0YkpONllQTVdTMHgtcUlqUGhFNGotUXRvV2VZT190c3NFWUpRanhyVDNWZ3lfRUgyS3dGZUZHNw",
   "https://nypost.com/?post_type=article&p=41840308",
@@ -799,45 +793,15 @@
   "https://nypost.com/?post_type=article&p=42641180",
   "CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw",
   "https://www.bbc.co.uk/news/articles/c6j9mkke711no#0",
-  "https://thehill.com/?p=6285711"
+  "https://thehill.com/?p=6285711",
+  "https://nypost.com/?post_type=article&p=42639600",
+  "https://thehill.com/?p=6286431",
+  "https://thehill.com/?p=6286412",
+  "https://nypost.com/?post_type=article&p=42643820",
+  "https://www.theguardian.com/australia-news/2026/dec/17/victorian-election-results-final-upper-house-coalition-one-nation-greens-labor-ntwnfb",
+  "CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw"
  ],
  "posts": [
-  {
-   "fp": "americans ever exposed market stock",
-   "title": "Americans Are More Exposed to the Stock Market Than Ever Before",
-   "source": "WSJ",
-   "at": "2026-11-28T03:06:22.432392+00:00"
-  },
-  {
-   "fp": "2026 election midterm missouri results",
-   "title": "2026 Missouri Midterm Election Results",
-   "source": "AP",
-   "at": "2026-11-28T03:06:24.527754+00:00"
-  },
-  {
-   "fp": "clinic gaza israeli killed medical staff strike",
-   "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-   "source": "BBC World",
-   "at": "2026-11-28T10:49:05.516849+00:00"
-  },
-  {
-   "fp": "afghanistan explosion injured killed nearly official seven students",
-   "title": "Seven students killed and nearly 100 injured in explosion in Afghanistan, official says",
-   "source": "BBC World",
-   "at": "2026-11-28T10:49:07.247813+00:00"
-  },
-  {
-   "fp": "attack coordinated libya partners russian ship ukraine zelenskiy",
-   "title": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says",
-   "source": "Reuters",
-   "at": "2026-11-28T10:49:08.885979+00:00"
-  },
-  {
-   "fp": "afghanistan eastern explosion kills school wounds",
-   "title": "An explosion at a school in eastern Afghanistan kills 7, wounds more than 90",
-   "source": "AP",
-   "at": "2026-11-28T10:49:10.527061+00:00"
-  },
   {
    "fp": "election live results spain",
    "title": "Live Spain election results",
@@ -3201,15 +3165,45 @@
    "title": "Man cleared in Brown University shooting alleges defamation",
    "source": "The Hill",
    "at": "2026-12-16T22:32:14.241076+00:00"
+  },
+  {
+   "fp": "ahead china chip enriched hearing howard knives loopholes lutnick senate sharpens",
+   "title": "GOP sharpens knives ahead of Howard Lutnick Senate hearing over AI chip \u2018loopholes\u2019 that enriched China",
+   "source": "New York Post",
+   "at": "2026-12-16T23:46:59.021908+00:00"
+  },
+  {
+   "fp": "defense hearing lutnick plays preparation senate",
+   "title": "Lutnick plays defense in preparation for Senate hearing",
+   "source": "The Hill",
+   "at": "2026-12-16T23:47:00.694574+00:00"
+  },
+  {
+   "fp": "claims democrat oversight profiting summit trump",
+   "title": "Top Oversight Democrat claims Trump 'is profiting' from G20 summit",
+   "source": "The Hill",
+   "at": "2026-12-16T23:47:02.372188+00:00"
+  },
+  {
+   "fp": "beijing china chips claims computer congress crackdown export give trump weighs",
+   "title": "China claims Trump will give Beijing more computer chips as Congress weighs export crackdown",
+   "source": "New York Post",
+   "at": "2026-12-16T23:47:03.981306+00:00"
+  },
+  {
+   "fp": "coalition election final greens labor legislation nation pass rely results show victorian",
+   "title": "Final Victorian election results show Coalition to rely on One Nation, Greens or Labor to pass legislation",
+   "source": "Guardian World",
+   "at": "2026-12-16T23:47:05.879645+00:00"
+  },
+  {
+   "fp": "broadcom chip developing exclusive house sources spacex",
+   "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
+   "source": "Reuters",
+   "at": "2026-12-16T23:47:07.521127+00:00"
   }
  ],
  "titles": [
-  "americans ever exposed market stock",
-  "2026 election midterm missouri results",
-  "clinic gaza israeli killed medical staff strike",
-  "afghanistan explosion injured killed nearly official seven students",
-  "attack coordinated libya partners russian ship ukraine zelenskiy",
-  "afghanistan eastern explosion kills school wounds",
   "election live results spain",
   "america black election girls show showed women",
   "congress democrats historic kicks live macy parade postponement prepare takeover updates",
@@ -3603,6 +3597,12 @@
   "cause collapsed college death football minutes player revealed scoring touchdown",
   "facility four israeli kills least nepalese peacekeepers strike syria",
   "agency artillery four israeli killed peacekeepers southern syria",
-  "alleges brown cleared defamation shooting university"
+  "alleges brown cleared defamation shooting university",
+  "ahead china chip enriched hearing howard knives loopholes lutnick senate sharpens",
+  "defense hearing lutnick plays preparation senate",
+  "claims democrat oversight profiting summit trump",
+  "beijing china chips claims computer congress crackdown export give trump weighs",
+  "coalition election final greens labor legislation nation pass rely results show victorian",
+  "broadcom chip developing exclusive house sources spacex"
  ]
 }
