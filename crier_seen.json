@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://nypost.com/?post_type=article&p=41823445",
   "CBMisAFBVV95cUxOMEFwN0FWdjB6blNtR0RZaTBWZXZDaWVwYkhXREttY2FaYVNNVC1qNEFHYm9Yd1pDODBDN2tvNzhnMTY4cmxWYTg1WVFidzFlNVFEdlZNb3IyZG1nS2FKcHAzUERhQW9EdG9oOER6YmwydXZOd0t1VHRub1BCdFdoR1V4dktlUVUydjZWeU53aVdKMGwtOGFtZmd2T3VhODF3eXhPazVtbV81b0hpUi1vcw",
   "CBMijAFBVV95cUxQMW5zRmhTTGNjXzZqa1hiWG1oWmVLeGZzZmZiVkhjOEpqTlJiMVZudG1meElSb2d5djFtM0FSUzM0UVdtYXdRcVZReTBxUG5rMW9ZYVQ3MlFXTGhZRG5rZmZnay1ONXlEVzJWdFRKZ3VLZGRDNFVzU21oVkZHTkhCZGlDNTA2NlgzY3lhdw",
   "https://www.bbc.co.uk/news/articles/cr894w453e90o#0",
@@ -799,15 +798,10 @@
   "https://www.washingtonexaminer.com/?p=4835668",
   "https://www.foxnews.com/world/colombia-eyes-extraditing-four-suspects-us-alleged-plot-assassinate-president",
   "CBMimwFBVV95cUxQQi05SkFuN1l4NkJKSDZKY3RYWm1DWHFaRVJZOFhPRk9NMDhaZmF4VVdVWjQ0WXNzdEh6cTZUX3o5NFdpX3dfOFV6ZDhCVXNpcGxVcmJPX0pIOEwwdFhyWHNpMkNsQVBOeUthZDhobVgycnEwY3d0VERVTWNsOEFMTkNFOU9neVd0Qkd3T05zWVl1MXdHbEhHbE5vZw",
-  "CBMisAFBVV95cUxQVzBOckhRdDVBYXdSWkRCUWVCVjNBLTNHcHFtQUtXekZESjRyLTFLMjJHbFp6X0Z0XzI5M0MzM3NKOXFpLXljemlPbmxIcjVxQ2U1X0hERGdCNjliamlzdFU1b0V0UjlyZEMySDFmNzdQNVNIQXJzMG9pN3BwellpZy16SGVfcUFYai1zdmhDdFJkS1NRSkdwVldRN2NqNUNLZHdJUFdsR05feWFzSURjVA"
+  "CBMisAFBVV95cUxQVzBOckhRdDVBYXdSWkRCUWVCVjNBLTNHcHFtQUtXekZESjRyLTFLMjJHbFp6X0Z0XzI5M0MzM3NKOXFpLXljemlPbmxIcjVxQ2U1X0hERGdCNjliamlzdFU1b0V0UjlyZEMySDFmNzdQNVNIQXJzMG9pN3BwellpZy16SGVfcUFYai1zdmhDdFJkS1NRSkdwVldRN2NqNUNLZHdJUFdsR05feWFzSURjVA",
+  "CBMipAFBVV95cUxNd09HU0N2S0pfeWg0RTRWY3VSb3FmdnpydWl1R25BRFdSSXBBWmJIUGdBaG05a3VHNFNjeC1ZYnJSNU1fR1lSckZjTndRMDBVUjFJOWVNY2VBUTBKV2pydlZ4TGktSmhtVkJ1T0VaN3VhTFFBbmJ5eXRlWWFfRjVKb1Vwa3ByRG9RWG01SHRkOTI5US01MUhnVXMtUDl2OTZNVXFpTQ"
  ],
  "posts": [
-  {
-   "fp": "detonated happen nuclear russia space weapon",
-   "title": "What would happen if Russia detonated a nuclear weapon in space?",
-   "source": "Guardian World",
-   "at": "2026-11-26T19:16:03.356529+00:00"
-  },
   {
    "fp": "gaza israeli kill ministry month schoolchildren strikes",
    "title": "Israeli strikes kill 16 schoolchildren so far this month, Gaza ministry says",
@@ -3201,10 +3195,15 @@
    "title": "Driver said he feared for his life before fatally shooting woman in San Francisco road rage incident",
    "source": "AP",
    "at": "2026-12-16T03:48:10.676324+00:00"
+  },
+  {
+   "fp": "broken fatal find heart scientists want",
+   "title": "A broken heart can be fatal. Now, scientists want to find out why",
+   "source": "Telegraph",
+   "at": "2026-12-16T04:58:31.382615+00:00"
   }
  ],
  "titles": [
-  "detonated happen nuclear russia space weapon",
   "gaza israeli kill ministry month schoolchildren strikes",
   "asteroid crater defences earth images reveal sized stadium targeted test",
   "american child musk pledges shares spacex",
@@ -3603,6 +3602,7 @@
   "controllers crash deadly early fired laguardia leaving traffic",
   "alleged assassinate colombia extraditing eyes four plot president suspects",
   "alex charged immigration minneapolis murder officer pretti shooting",
-  "driver fatally feared francisco incident life rage road shooting woman"
+  "driver fatally feared francisco incident life rage road shooting woman",
+  "broken fatal find heart scientists want"
  ]
 }
