@@ -1,12 +1,5 @@
 {
  "ids": [
-  "https://www.washingtonexaminer.com/?p=4801158",
-  "CBMiuwFBVV95cUxOTDc4NU9Ycko1b01GTVdRT1lMVzJWaEhrLS1OSU92el9GTTRMSEhyTW5VbThOZEhoVGNCbHNBU19EZS1UUlNiTW0wVU41RUdBVkJpQlNRazBvaHJFQ2VnT2FJU183NE9ub1RKQU5wMFp6N1luX3lrMFZubFVIaHJ0TWhZRVkyUzhJVjBsaDRlMEpKNUFLeWtITVhLRVhqOERFMzh0azNJeVlqVzI0ZUowcnV4Z3VYMUdXcFY0",
-  "CBMiqAFBVV95cUxNdXBKWGJabnpPdWxiMlVyeVJmOVB6OGpsX0RNeXVmeEhwRzhnLW1SeXRMZ0h5ZG1TWE9nYXNfZDVfcmxyRl9KZlpsSklrRzhSYnEtaWI1SURoRjFvZzBSeUNqeFpsaGgybjc3amdXUm9YeVVQTGl4T1dVdF9sMV85TlpfLUJ6MUc5cjFhSnBtRi1kVE1qaElUbC1rVVZHaWN4eEhKVldBZUs",
-  "CBMinAFBVV95cUxObkxTZjczYXBnS0NQMkdwWXNzY196cl96cmZ5bmZmaU1RMUJXODIwSVVxQng5Z1h0V2NPU2RwelhUeDlOZVVxVHpWLTAyZXBZLVhtcUpFNy1iRWJ3cGpMQ2FadUs0cTU4a3FmQVpvSnkxbENLRmdpMEo1OTRlUGVUUFd6ZDJFdEJwRWpWNTE5YTNTY3h4enV5SVJ3TnY",
-  "CBMiqgFBVV95cUxQOTF0bXlzSWlmLWlkQWl1aE1xZzFRNjVtTXJtOFV4bUtGd2JQeGx0bjJ1bjRCQ2pUVFN2ejd2ZU5NZE5MVTdSNGpZbjU4RVV4MDVsQnRtLUZHV09LS0NYeWY1OGVaVkdWYk10Vy00UzdJY1lpSUYza2dWVGY3aC1vS3dCbDE2OVlHNHB5VVJYSDBSZi05eVNLcXRsMDZDWkJFZmYtMGxsN2hjQQ",
-  "https://thehill.com/?p=6217017",
-  "https://nypost.com/?post_type=article&p=41822290",
   "https://nypost.com/?post_type=article&p=41823445",
   "CBMisAFBVV95cUxOMEFwN0FWdjB6blNtR0RZaTBWZXZDaWVwYkhXREttY2FaYVNNVC1qNEFHYm9Yd1pDODBDN2tvNzhnMTY4cmxWYTg1WVFidzFlNVFEdlZNb3IyZG1nS2FKcHAzUERhQW9EdG9oOER6YmwydXZOd0t1VHRub1BCdFdoR1V4dktlUVUydjZWeU53aVdKMGwtOGFtZmd2T3VhODF3eXhPazVtbV81b0hpUi1vcw",
   "CBMijAFBVV95cUxQMW5zRmhTTGNjXzZqa1hiWG1oWmVLeGZzZmZiVkhjOEpqTlJiMVZudG1meElSb2d5djFtM0FSUzM0UVdtYXdRcVZReTBxUG5rMW9ZYVQ3MlFXTGhZRG5rZmZnay1ONXlEVzJWdFRKZ3VLZGRDNFVzU21oVkZHTkhCZGlDNTA2NlgzY3lhdw",
@@ -799,45 +792,16 @@
   "CBMi0AFBVV95cUxNMTNPdlZ5cF9GWVo0RmpsRloyM090dG94eWJRZ0RBR1MwenExOUxBRzFvWUZLenJaRWJLVVdjUjFwRWJwN3FTVU0xMnRtV1U0TlB3WnFldFBVWXlVSGpNNURpeWlrdTBSejNLT2NfRW82Um41a3oxdUtiRWtCeVZhcDlIV2ZtelZ4UVo2M0J4RUs4RWx4bEhQX0dfUmhJMHlNRnpSaEpRaVNpckxOT1JxdWRhdF8zelVKUG1aX3BqczlDMjI2WXB6NWNTT1RSRWtE",
   "CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE",
   "CBMiWEFVX3lxTE1oRDhvN3FBX1M5Q0lqTVFNSmUyX3RfcmIwOUVzVU5FS0ZJa0FabFRBNS15M1g5alJjRlgxMHNlQzNWYTVJOXZtQ1RVemktY0lhc0thTDVnN1I",
-  "CBMipwFBVV95cUxORDM0Nmx1MUliOUIzVlRMR0tXVDROZWpDZVdUeTZJMEthVWRJWVM0VkZCRUFTRmdldS12bnhvdVRMQkVQcnVCZ2dyNjFvaFJXc2xEZVlEMTIwcElxeVVRdVdhaElfcDJxWmZDbHV2WE5idXdUUkJUMVFyaHc2TG1rR1dxZlpXeWhlRXRKdnN3VzNCOE9GdlEwck9IeGhaUHl3S2lQMm8zaw"
+  "CBMipwFBVV95cUxORDM0Nmx1MUliOUIzVlRMR0tXVDROZWpDZVdUeTZJMEthVWRJWVM0VkZCRUFTRmdldS12bnhvdVRMQkVQcnVCZ2dyNjFvaFJXc2xEZVlEMTIwcElxeVVRdVdhaElfcDJxWmZDbHV2WE5idXdUUkJUMVFyaHc2TG1rR1dxZlpXeWhlRXRKdnN3VzNCOE9GdlEwck9IeGhaUHl3S2lQMm8zaw",
+  "CBMioAFBVV95cUxQUC04QWRCSG5DakhqMTctV1BLbWRSQzBtdE1OamNYQzJmWnpqWmp4MlVLRHR4Z1VqNVc4VEp4VFlfbWhSdnhuc2RjcEV6a2RodXU0aTV3c21sQmg2Smw1OExGWFRaUHhoN3h2MGRqVGg5WlRzUjhQeTU1dUcyLVZlTlhXdDFZUjJLWm9pYUhaNTJCeTJNOF9uTk9ieEJlU0d3",
+  "https://nypost.com/?post_type=article&p=42624532",
+  "https://nypost.com/?post_type=article&p=42623149",
+  "https://www.washingtonexaminer.com/?p=4835668",
+  "https://www.foxnews.com/world/colombia-eyes-extraditing-four-suspects-us-alleged-plot-assassinate-president",
+  "CBMimwFBVV95cUxQQi05SkFuN1l4NkJKSDZKY3RYWm1DWHFaRVJZOFhPRk9NMDhaZmF4VVdVWjQ0WXNzdEh6cTZUX3o5NFdpX3dfOFV6ZDhCVXNpcGxVcmJPX0pIOEwwdFhyWHNpMkNsQVBOeUthZDhobVgycnEwY3d0VERVTWNsOEFMTkNFOU9neVd0Qkd3T05zWVl1MXdHbEhHbE5vZw",
+  "CBMisAFBVV95cUxQVzBOckhRdDVBYXdSWkRCUWVCVjNBLTNHcHFtQUtXekZESjRyLTFLMjJHbFp6X0Z0XzI5M0MzM3NKOXFpLXljemlPbmxIcjVxQ2U1X0hERGdCNjliamlzdFU1b0V0UjlyZEMySDFmNzdQNVNIQXJzMG9pN3BwellpZy16SGVfcUFYai1zdmhDdFJkS1NRSkdwVldRN2NqNUNLZHdJUFdsR05feWFzSURjVA"
  ],
  "posts": [
-  {
-   "fp": "band dead drummer founder legendary original rock",
-   "title": "Original drummer and co-founder of legendary \u201960s rock band dead at 84",
-   "source": "New York Post",
-   "at": "2026-11-26T19:15:53.056114+00:00"
-  },
-  {
-   "fp": "airline budget cash collapse crushed leaves stranded strapped thanksgiving travelers",
-   "title": "Budget airline collapse leaves crushed, cash-strapped travelers stranded on Thanksgiving",
-   "source": "New York Post",
-   "at": "2026-11-26T19:15:54.703697+00:00"
-  },
-  {
-   "fp": "attack business confirms cyber exposed fifa information personal",
-   "title": "Fifa confirms cyber-attack exposed \u2018personal and business information\u2019",
-   "source": "Guardian World",
-   "at": "2026-11-26T19:15:56.520868+00:00"
-  },
-  {
-   "fp": "attack denies involvement iran italians killed kuwait site",
-   "title": "Two Italians killed in attack on Kuwait site, Iran denies involvement",
-   "source": "Reuters",
-   "at": "2026-11-26T19:15:58.216110+00:00"
-  },
-  {
-   "fp": "baja california earthquake magnitude peninsula preliminary strikes",
-   "title": "Preliminary 5.7-magnitude earthquake strikes off Baja California Peninsula",
-   "source": "New York Post",
-   "at": "2026-11-26T19:15:59.905743+00:00"
-  },
-  {
-   "fp": "denies iran italians killed kuwait responsibility strike",
-   "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
-   "source": "BBC World",
-   "at": "2026-11-26T19:16:01.653793+00:00"
-  },
   {
    "fp": "detonated happen nuclear russia space weapon",
    "title": "What would happen if Russia detonated a nuclear weapon in space?",
@@ -3191,25 +3155,55 @@
    "at": "2026-12-15T09:33:39.832500+00:00"
   },
   {
-   "fp": "edition journal print street wall",
-   "title": "Print Edition | Wall Street Journal",
-   "source": "WSJ",
-   "at": "2026-12-15T09:33:41.583328+00:00"
-  },
-  {
    "fp": "asian concerns fall hike jitters rate stocks weigh",
    "title": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh",
    "source": "WSJ",
    "at": "2026-12-15T09:33:43.258591+00:00"
+  },
+  {
+   "fp": "controllers crash deadly fires fraud including timecard traffic york",
+   "title": "US fires six air traffic controllers for timecard fraud, including two in New York after deadly crash",
+   "source": "Reuters",
+   "at": "2026-12-16T03:47:58.225360+00:00"
+  },
+  {
+   "fp": "california demands enforcement husband killed makes rage rips road shooting teacher",
+   "title": "Husband of California teacher killed in road rage shooting makes demands as he rips law enforcement",
+   "source": "New York Post",
+   "at": "2026-12-16T03:47:59.952240+00:00"
+  },
+  {
+   "fp": "acorns friend front killed reports school struck student tripping",
+   "title": "Student, 14, struck and killed by school bus after tripping on acorns in front of friend: reports",
+   "source": "New York Post",
+   "at": "2026-12-16T03:48:02.239905+00:00"
+  },
+  {
+   "fp": "controllers crash deadly early fired laguardia leaving traffic",
+   "title": "Two LaGuardia air traffic controllers fired for leaving early before deadly crash",
+   "source": "Washington Examiner",
+   "at": "2026-12-16T03:48:04.029991+00:00"
+  },
+  {
+   "fp": "alleged assassinate colombia extraditing eyes four plot president suspects",
+   "title": "Colombia eyes extraditing four suspects to US over alleged plot to assassinate president",
+   "source": "Fox News World",
+   "at": "2026-12-16T03:48:05.739688+00:00"
+  },
+  {
+   "fp": "alex charged immigration minneapolis murder officer pretti shooting",
+   "title": "An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis",
+   "source": "AP",
+   "at": "2026-12-16T03:48:07.425551+00:00"
+  },
+  {
+   "fp": "driver fatally feared francisco incident life rage road shooting woman",
+   "title": "Driver said he feared for his life before fatally shooting woman in San Francisco road rage incident",
+   "source": "AP",
+   "at": "2026-12-16T03:48:10.676324+00:00"
   }
  ],
  "titles": [
-  "band dead drummer founder legendary original rock",
-  "airline budget cash collapse crushed leaves stranded strapped thanksgiving travelers",
-  "attack business confirms cyber exposed fifa information personal",
-  "attack denies involvement iran italians killed kuwait site",
-  "baja california earthquake magnitude peninsula preliminary strikes",
-  "denies iran italians killed kuwait responsibility strike",
   "detonated happen nuclear russia space weapon",
   "gaza israeli kill ministry month schoolchildren strikes",
   "asteroid crater defences earth images reveal sized stadium targeted test",
@@ -3602,7 +3596,13 @@
   "summit",
   "aegis bite budget delay destroyers exclusive japan pressures replacing sources",
   "governance leaders opens split summit trade ukraine",
-  "edition journal print street wall",
-  "asian concerns fall hike jitters rate stocks weigh"
+  "asian concerns fall hike jitters rate stocks weigh",
+  "controllers crash deadly fires fraud including timecard traffic york",
+  "california demands enforcement husband killed makes rage rips road shooting teacher",
+  "acorns friend front killed reports school struck student tripping",
+  "controllers crash deadly early fired laguardia leaving traffic",
+  "alleged assassinate colombia extraditing eyes four plot president suspects",
+  "alex charged immigration minneapolis murder officer pretti shooting",
+  "driver fatally feared francisco incident life rage road shooting woman"
  ]
 }
