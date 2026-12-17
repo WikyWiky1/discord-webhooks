@@ -1,8 +1,5 @@
 {
  "ids": [
-  "CBMi0gFBVV95cUxOVXZEZWRocXp0dXdaSC1HaHpfRDdJdlU2WG9IbndjZnN0M0JBd05qbDlrdmtkOFpnalRoejZsWktJSlRkZERUZ29WbVBCWkw1WjlzbVpqODV3anFPLXNJNlJJNWlraGdLWmIyMWpsM2NrVTdqNWFmaFFDNkQ5M1BRWkJNN2xYSTRwMmVkZ1J6NjE5dVcwd0N2QjFGVEFrTWZzLUJQVWQ4TWFQcVI1d01FZk5ndW9qVjVsbGNrMHE2UlVIUUh2RklVeV9jMEw5WkFsSGc",
-  "https://nypost.com/?post_type=article&p=41866118",
-  "https://www.theguardian.com/uk-news/2026/nov/14/family-of-watford-woman-set-alight-desperate-for-answers-after-attack",
   "https://nypost.com/?post_type=article&p=41869216",
   "https://thehill.com/?p=6221010",
   "https://www.washingtonexaminer.com/?p=4804048",
@@ -799,27 +796,12 @@
   "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
   "https://thehill.com/?p=6288031",
   "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-  "https://nypost.com/?post_type=article&p=42665948"
+  "https://nypost.com/?post_type=article&p=42665948",
+  "https://nypost.com/?post_type=article&p=42668073",
+  "https://news.sky.com/story/parents-who-kill-partner-will-automatically-lose-rights-over-children-under-jades-law-13624904",
+  "CBMinAFBVV95cUxOOExKRmNyV1ZEZkQ0ZXgyT0k1Yml2a2tkQ0tCSEpYeDdxUldtbWJ4cGloWUtRZlV1ZzROOWZ2NWtfckZqRkhqT3ZMTldSV2VoaFNYQnplV2NCb0FpazRqU0VicUJsdHY4dTB0N1cwbkJpWnJmbkVFZDNjZTRSWXBSSmZreTRGakoyTDhpMzZXRWtBcmFSSzlFWldwSU8"
  ],
  "posts": [
-  {
-   "fp": "broad critically daylight shooting wounded",
-   "title": "2 wounded, 1 critically, in broad daylight NYC shooting",
-   "source": "New York Post",
-   "at": "2026-11-29T15:42:14.176955+00:00"
-  },
-  {
-   "fp": "attacks downed drones kill least moscow russia ukraine",
-   "title": "Attacks kill at least 4 in Ukraine and Russia as Moscow says it downed over 1,000 drones",
-   "source": "Washington Examiner",
-   "at": "2026-11-29T15:42:15.851451+00:00"
-  },
-  {
-   "fp": "attack cassation church court deadly death jordan perpetrators sentences upholds",
-   "title": "Jordan's Court of Cassation upholds death sentences for perpetrators of deadly church attack",
-   "source": "Reuters",
-   "at": "2026-11-29T15:42:17.493544+00:00"
-  },
   {
    "fp": "callisto china jupiter mission moon shooting",
    "title": "China is shooting for Jupiter\u2019s moon with a mission to Callisto",
@@ -3201,12 +3183,27 @@
    "title": "Famous German dominatrix\u2019s \u2018singing sex slave\u2019 killed in car wreck: \u2018I miss him\u2019",
    "source": "New York Post",
    "at": "2026-12-17T20:12:31.299240+00:00"
+  },
+  {
+   "fp": "casts denies invasion putin trump villain week whoppers zelensky",
+   "title": "The week in whoppers: Putin denies his own invasion, Trump casts Zelensky as the villain and more",
+   "source": "New York Post",
+   "at": "2026-12-17T23:39:30.981197+00:00"
+  },
+  {
+   "fp": "automatically children kill lose parents partner rights",
+   "title": "Parents who kill partner will automatically lose rights over children",
+   "source": "Sky News",
+   "at": "2026-12-17T23:39:32.762118+00:00"
+  },
+  {
+   "fp": "arrested beating girl jiecai judge killed liang releases subway year",
+   "title": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai",
+   "source": "AP",
+   "at": "2026-12-17T23:39:34.482168+00:00"
   }
  ],
  "titles": [
-  "broad critically daylight shooting wounded",
-  "attacks downed drones kill least moscow russia ukraine",
-  "attack cassation church court deadly death jordan perpetrators sentences upholds",
   "callisto china jupiter mission moon shooting",
   "breaking deadlock eisenkot government hold hopes netanyahu talks unity",
   "attack attempted found guilty high murders schizophrenic speed stabbing train",
@@ -3603,6 +3600,9 @@
   "bill congress epstein overrides overwhelmingly passes second trump veto",
   "becomes bill epstein overrides rebuke senate stunning trump veto",
   "back becomes bill both chambers congress epstein files live override trump veto votes",
-  "dominatrix famous german killed miss singing slave wreck"
+  "dominatrix famous german killed miss singing slave wreck",
+  "casts denies invasion putin trump villain week whoppers zelensky",
+  "automatically children kill lose parents partner rights",
+  "arrested beating girl jiecai judge killed liang releases subway year"
  ]
 }
