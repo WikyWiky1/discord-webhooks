@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://thehill.com/?p=6219619",
-  "https://www.theguardian.com/us-news/live/2026/nov/13/us-politics-latest-news-updates-democrats-republicans-donald-trump-van-hollen-chuck-schumer",
-  "CBMirwFBVV95cUxPeDE0b0ZmNTF1ZVVBMS03RlA4TDhPZVNVbUEyTG5Gb1ZFRHdnc0QtdmM1X2ZjZFQwSVBBVVRWamRTVzh0NUp1N2lKOTJDbDE3U2xob3JtLTZkb211NHR2QkZ5RnczcERVQV8zcmtVbWttdS1sMGViMmYwZnBmWDlCMkkyRVdmQVlSVmZQWTVuWGlPSTNZNFU5SExWUW1LRkNIUFhYSi1iZzRTa1BjbFQw",
   "https://thehill.com/?p=6219585",
   "https://www.theguardian.com/us-news/2026/nov/13/democrats-midterms-senate-leader",
   "https://nypost.com/?post_type=article&p=41852790",
@@ -799,21 +796,12 @@
   "CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg",
   "https://www.washingtonexaminer.com/?p=4837181",
   "https://www.theguardian.com/australia-news/2026/dec/17/victorian-labor-election-defeat-new-leadership-vote-uncontested",
-  "CBMiYkFVX3lxTE9GM0wycUdKMHBraHZBTmJZVkJKMWhDTUxUaHdIX0xDeVMwSUNRY2dqZWdCakZpV19wQWxNSnNLWWU1M04wc3I2Zy1qRVROSFRVQnp4WWRuSmdXLTFZV2dodzl3"
+  "CBMiYkFVX3lxTE9GM0wycUdKMHBraHZBTmJZVkJKMWhDTUxUaHdIX0xDeVMwSUNRY2dqZWdCakZpV19wQWxNSnNLWWU1M04wc3I2Zy1qRVROSFRVQnp4WWRuSmdXLTFZV2dodzl3",
+  "CBMivwFBVV95cUxPNk9WbGdNNWIxMVZLNlA1bjVBTG1wdENCdVlDZ01JZE9aQ1dBSm1BaElsZnl3NGxJcEVsSHdrblFubkVLSkNOd2FfbnlRMGhPNTRCQnlVbjBuOFAwTWh0ZGRHYnFKRUotcWNtLVE1dUo5aVRrRkRhNVVLVkdlazZCOElndExzMzhQSmRlUnhjblEtMHpLZU9Ld1NBeEtzeUJNOF9ucFBORVM1d2o5ZE5MYUpacEo5dE95QlJBdWZoMA",
+  "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo#0",
+  "https://nypost.com/?post_type=article&p=42655684"
  ],
  "posts": [
-  {
-   "fp": "clinic direct gaza health killed workers",
-   "title": "Health workers killed in \u2018direct hit\u2019 on MSF clinic in Gaza",
-   "source": "Telegraph",
-   "at": "2026-11-28T18:37:06.905462+00:00"
-  },
-  {
-   "fp": "albania call capital clashes erupt minister prime protesters rama resign",
-   "title": "Clashes erupt in Albania\u2019s capital as protesters call for Prime Minister Edi Rama to resign",
-   "source": "AP",
-   "at": "2026-11-28T18:37:08.586003+00:00"
-  },
   {
    "fp": "angeles earthquake large rocks",
    "title": "Large earthquake rocks Los Angeles",
@@ -3197,15 +3185,25 @@
    "at": "2026-12-17T04:49:25.344214+00:00"
   },
   {
-   "fp": "edition journal print street wall",
-   "title": "Print Edition | Wall Street Journal",
-   "source": "WSJ",
-   "at": "2026-12-17T04:49:27.504629+00:00"
+   "fp": "break duterte impeachment make philippine senate trial votes",
+   "title": "Philippine Senate votes in VP Duterte's make-or-break impeachment trial",
+   "source": "Reuters",
+   "at": "2026-12-17T09:07:02.545938+00:00"
+  },
+  {
+   "fp": "blackout collapse grid nationwide nigeria power",
+   "title": "Nigeria hit by nationwide blackout after power grid collapse",
+   "source": "BBC World",
+   "at": "2026-12-17T09:07:04.293795+00:00"
+  },
+  {
+   "fp": "aerial americans attack away doors glass nation stay threats warns",
+   "title": "US warns Americans in one nation of aerial attack threats: \u2018Stay away from glass doors\u2019",
+   "source": "New York Post",
+   "at": "2026-12-17T09:07:06.075127+00:00"
   }
  ],
  "titles": [
-  "clinic direct gaza health killed workers",
-  "albania call capital clashes erupt minister prime protesters rama resign",
   "angeles earthquake large rocks",
   "crete dead greece migrants near rescues retrieves",
   "attack criticises libyan meloni port zelensky",
@@ -3603,6 +3601,8 @@
   "2042 chinese least passes senate through",
   "bipartisan deal extension government house last minute passes program shorter",
   "accused denied drubbing election labor leader learning members nothing picking victorian",
-  "edition journal print street wall"
+  "break duterte impeachment make philippine senate trial votes",
+  "blackout collapse grid nationwide nigeria power",
+  "aerial americans attack away doors glass nation stay threats warns"
  ]
 }
