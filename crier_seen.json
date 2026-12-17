@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://nypost.com/?post_type=article&p=41854211",
   "https://www.washingtonexaminer.com/?p=4803880",
   "https://www.theguardian.com/us-news/2026/nov/14/kansas-driver-soccer-field-deaths-no-charges",
   "CBMiowFBVV95cUxNLVJHTEpnR0lwRmdFbHVCNEQ5YWRiTXcyRy1HcTczUHVMaDdyUjBIWlVpOW9xTnBFUGZnVXhMSk53WXFuLWtoeEp0RTkwVVZjbDBvd2E3bVplY2tPZnJaY2xhNzFta1kxUEZtMFhTYzZvYWlCeGs1X0ZVT2xvMHJDbEphYjJoQVlvZkJQdlN6VXBwZG9kQnpPMHNWYlA5aDF4Z3BF",
@@ -799,15 +798,10 @@
   "CBMivgFBVV95cUxNTEh2S3BHcUsyemtiWGVVWklUd1ZrNzVZel9pNzBFRkpMeDFyV3hIMUFWaTVWNEJndU0wS1BYaGRsMkM3LUVMNmNZUmJCLXlnRHhQTTI4X2dCcXlYS0lRZDhIb2FCZDhXM3NaNFBVVzFXWFlHUXo2ckFGSkR0VS1fVWxXTkFNVEN0aldUN2VZWmhzdm4wTHBnRndPNlRScGZSMXVRN3BLT2xKRC1DM1ByTF93b3VKbTF1a1ZwcmhB",
   "https://news.sky.com/story/alice-huang-to-be-indicted-in-us-soon-says-trump-official-13624933",
   "https://thehill.com/?p=6287269",
-  "https://www.theguardian.com/uk-news/2026/dec/17/george-gordon-murder-sentence-delia-mcinerney-merseyside"
+  "https://www.theguardian.com/uk-news/2026/dec/17/george-gordon-murder-sentence-delia-mcinerney-merseyside",
+  "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko#2"
  ],
  "posts": [
-  {
-   "fp": "break critical deadlock election hold israeli leadership rivals talks",
-   "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-   "source": "BBC World",
-   "at": "2026-11-29T05:52:36.419501+00:00"
-  },
   {
    "fp": "consumed election hubris insiders labor party result shows victorian",
    "title": "Labor insiders say Victorian election result shows party \u2018consumed by its own hubris\u2019",
@@ -3201,10 +3195,15 @@
    "title": "Conman who killed and dismembered friend jailed for at least 35 years",
    "source": "Guardian World",
    "at": "2026-12-17T15:50:44.467493+00:00"
+  },
+  {
+   "fp": "casts discovery form galaxy light stars",
+   "title": "Galaxy discovery casts light on how stars form",
+   "source": "BBC Science",
+   "at": "2026-12-17T17:08:47.197708+00:00"
   }
  ],
  "titles": [
-  "break critical deadlock election hold israeli leadership rivals talks",
   "consumed election hubris insiders labor party result shows victorian",
   "coffee commissioner election jess office photos police straight victorian wilson work",
   "affair brief china congress evidence huang jensen officials orchestrated",
@@ -3603,6 +3602,7 @@
   "2028 duterte impeachment philippines race sara takeaways trial",
   "alice huang indicted official soon trump",
   "alex fatal former hiding immigration likely marshal officer pretti shooting",
-  "conman dismembered friend jailed killed least years"
+  "conman dismembered friend jailed killed least years",
+  "casts discovery form galaxy light stars"
  ]
 }
