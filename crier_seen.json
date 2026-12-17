@@ -1,6 +1,5 @@
 {
  "ids": [
-  "CBMinwFBVV95cUxPa0xIRkJ1T2xEOU9abUNDYi1vTlpmRWJzd0MyQkFqa2NSb1BkMEdUNDROMmVmaXo3bDVRdThuRDFRaWZySXAyRjN5d1NDNjhCclFJUDVxdG9CQ1dyWWpDbUEwVHVRaHpNWUg5SjdreUtMeHNHXy1feGNBVkFLN3Z4cGNTcGtyYXg2bXFHdlpZQWtneFJDSWVreFROZ09oamc",
   "CBMijAFBVV95cUxPYzlsZHFSZjhGdjdadGI2VjQ0bVdUX2VXT2lsTk1BQUlLejdKNS0zSEpvUTRhR0I1bjNGQXMtVUZJR1VvUm9jT2xaTXFkTGM1Q1laOHh0YkpONllQTVdTMHgtcUlqUGhFNGotUXRvV2VZT190c3NFWUpRanhyVDNWZ3lfRUgyS3dGZUZHNw",
   "https://nypost.com/?post_type=article&p=41840308",
   "https://www.theguardian.com/us-news/2026/nov/13/washington-dc-gym-shooter-confession",
@@ -799,15 +798,10 @@
   "https://thehill.com/?p=6286412",
   "https://nypost.com/?post_type=article&p=42643820",
   "https://www.theguardian.com/australia-news/2026/dec/17/victorian-election-results-final-upper-house-coalition-one-nation-greens-labor-ntwnfb",
-  "CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw"
+  "CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw",
+  "CBMiyAFBVV95cUxOVURsN1hvNm45elByREdkUVo1ODVOc1drUXA5ejJBR3U0ZXpPU2lOZGp3a0ZzeXpKUUkwekVuMENmN3FER21jdzZtMm9Meldma0d2TWZnLS1RRXlpZFZnYzJpdTlxbGNEZjdfclZudW1XNkFGYzNXLXdaMEJDMG5tTm9vbW5UY1lHTjcyYXB2MU9sQXg2Y01fMHFPdmtJX0twZmRObFROU0swUWNCcTVGT2M5b0ZMa1ZpY0ROT21CRmJHcWZlVV9SUQ"
  ],
  "posts": [
-  {
-   "fp": "election live results spain",
-   "title": "Live Spain election results",
-   "source": "Reuters World",
-   "at": "2026-11-28T15:07:35.713113+00:00"
-  },
   {
    "fp": "america black election girls show showed women",
    "title": "Black girls and women showed for the election. When will America show up for us?",
@@ -3201,10 +3195,15 @@
    "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
    "source": "Reuters",
    "at": "2026-12-16T23:47:07.521127+00:00"
+  },
+  {
+   "fp": "abandoning council deserve federal impeachment judge judicial post texas",
+   "title": "Texas federal judge may deserve impeachment for abandoning post, judicial council says",
+   "source": "Reuters",
+   "at": "2026-12-17T02:45:08.059438+00:00"
   }
  ],
  "titles": [
-  "election live results spain",
   "america black election girls show showed women",
   "congress democrats historic kicks live macy parade postponement prepare takeover updates",
   "2026 coalition defeat election government historic labor majority suffers victorian wins",
@@ -3603,6 +3602,7 @@
   "claims democrat oversight profiting summit trump",
   "beijing china chips claims computer congress crackdown export give trump weighs",
   "coalition election final greens labor legislation nation pass rely results show victorian",
-  "broadcom chip developing exclusive house sources spacex"
+  "broadcom chip developing exclusive house sources spacex",
+  "abandoning council deserve federal impeachment judge judicial post texas"
  ]
 }
