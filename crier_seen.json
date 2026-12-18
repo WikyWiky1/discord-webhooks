@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://www.washingtonexaminer.com/?p=4804917",
-  "https://nypost.com/?post_type=article&p=41901021",
   "https://nypost.com/?post_type=article&p=41898587",
   "CBMiwAFBVV95cUxQWGFfZXpLdHF2T0MyTDBFVXJ3U0YtOVJTS2UtdTFjWkZZZDl3X0g1TEZKcEMzU0RXS2x6ZGgxZm5ZQzJMb19aMnNKZmNlSnRzYVNVTXcwSW1YSWhVTWdUVGZ0YnJuZVhYVzZVOWxjZ280YUJkMjB1b3Z6VGlwMjYzLXRmWklpcXJoLS1YaDJsVU5TNXdXdnRvaktoeUpaWTlUeHJfM2tMWTNOY1VvOThGaHF3M3NjakRMY0RvSU1qc0g",
   "CBMiYkFVX3lxTE1aSXZnUzFMT3pob0l1VDRHNEpLNFVIV1F6UXdUVnVoTWtBZzRwMTdTWDZkbHFUY3p3bHR3WjhYQjRwSVg3VzBGbEVQYUJBVDJpMFZSLVpmWDZBczNVX2lIanV3",
@@ -799,21 +797,11 @@
   "CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ",
   "https://www.washingtonexaminer.com/?p=4839884",
   "CBMilgFBVV95cUxQeXRJWUxsOFVVMktkUF9NdWQ4cGJBVjg4aVhLc2JELUpZRUlEVXFJSEplY3pjY0pTcTNycTZWdVRaVTd3YkJTTnNFb0tNaVZmbzB5dy1kRTgtXzJHZ3VscWJxdVpYYmxDclMxXzZxb05tSk43d1hMX0xmVmxlT19UWnVXcjE4d1hsS2k2SWZEQ3lyRkw2dlE",
-  "https://www.washingtonexaminer.com/?p=4839326"
+  "https://www.washingtonexaminer.com/?p=4839326",
+  "CBMinwFBVV95cUxOQndJaHpuRGhIRFZrYlVQWkRPVXNHQkhqcjBfSHh0ODhrUFB2NEFfQnhTRXRlaFFwaW4yRlBPQUhDSXpMRnNPaUlZSS14Q1FuWHNvbDBlaWVqbGhYMmU0Y0RtcGtLZUZudTV6Y3VoQkFXR3QyRTYyUTA1VHZBU0ZyWVRLLWRYTVJUM2o1MnJOdUxRVmJneHU3aUZMMkJYM0k",
+  "https://nypost.com/?post_type=article&p=42705441"
  ],
  "posts": [
-  {
-   "fp": "futures investors nasdaq nvidia parse testimony weaken",
-   "title": "Nasdaq Futures Weaken as Investors Parse Nvidia CEO\u2019s Testimony",
-   "source": "WSJ",
-   "at": "2026-12-02T12:53:07.013267+00:00"
-  },
-  {
-   "fp": "mixed rebound stocks street tech wall world",
-   "title": "World stocks are mixed after a tech-led rebound on Wall Street",
-   "source": "AP",
-   "at": "2026-12-02T12:53:08.678014+00:00"
-  },
   {
    "fp": "across attacks damaged embassy german killed kyiv officials russian ukraine",
    "title": "German embassy in Kyiv damaged as 24 killed in Russian attacks across Ukraine, officials say",
@@ -3201,11 +3189,21 @@
    "title": "Poll suggests Marine Le Pen victory in French presidential election is not a fait accompli",
    "source": "Washington Examiner",
    "at": "2026-12-18T21:38:43.546166+00:00"
+  },
+  {
+   "fp": "andes death landslide peru rises toll",
+   "title": "Death toll rises to 21 in Peru's Andes landslide",
+   "source": "Reuters",
+   "at": "2026-12-18T23:44:29.132930+00:00"
+  },
+  {
+   "fp": "accused amputee another charges cornhole faces fatally friend loving quadruple shooting",
+   "title": "Gun-loving quadruple amputee cornhole pro accused of fatally shooting friend faces new charges against another pal",
+   "source": "New York Post",
+   "at": "2026-12-18T23:44:30.865640+00:00"
   }
  ],
  "titles": [
-  "futures investors nasdaq nvidia parse testimony weaken",
-  "mixed rebound stocks street tech wall world",
   "across attacks damaged embassy german killed kyiv officials russian ukraine",
   "attack brain chef dead family furious gloves left likely subway suspect treated",
   "americans congress declaration emergency oligarchs ordinary represents sanders tech",
@@ -3603,6 +3601,8 @@
   "chip micron rally rise stalls stocks third",
   "1987 biggest clinical make overhaul since trial",
   "agenda congress democratic hours jeffries leader unveils",
-  "accompli election fait french marine poll presidential suggests victory"
+  "accompli election fait french marine poll presidential suggests victory",
+  "andes death landslide peru rises toll",
+  "accused amputee another charges cornhole faces fatally friend loving quadruple shooting"
  ]
 }
