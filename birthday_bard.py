@@ -63,17 +63,16 @@ BIRTHDAYS = [
     {"name": "Bish",         "date": "09/05", "note": "You got any games on ya phone?\n\nBirthday games??"},
     {"name": "Arctic Fox",   "date": "10/14", "note": "The life of the party - full of laughter, warmth, kind hearted and the kind of peace that only you can bring! 🎂"},
     {"name": "shouldaducked","date": "05/27", "note": "Go spank the candy out of a piñata. You earned it!"},
+    {"name": "whitneyjoy",   "date": "10/24", "note": "Go empty the largest bottle of wine you can find. You earned it!"},
     {"name": "capnbrittany", "date": "09/26", "note": "Enjoy your special day!"},
     {"name": "SliceofPiza",  "date": "06/10", "note": "A special day for a special man!"},
 
     # Birthday unknown — January 1st adopted as their official day 💫
-    {"name": "MisfitMoxie",  "date": "01/01", "note": "Nobody actually knows when Moxie's birthday is, so we've adopted January 1st as the official one. Every legend needs a good origin story. ✨"},
-    {"name": "Hommiefunny",  "date": "01/01", "note": "Another beautiful mystery! January 1st it is. Sharing an adopted birthday with Mox feels exactly right. 🌟"},
 
     {"name": "Spartan",      "date": "10/31", "note": "A Halloween birthday is objectively elite. Caked up WITH candy. 🎃"},
     {"name": "zafguy",       "date": "01/09", "note": "Hope you get a day that's chill, fun, and exactly what you need. Wishing you a great year ahead."},
     {"name": "Wizurd",       "date": "12/25", "note": "A Christmas birthday! Double the celebration, and you deserve every bit of it. 🎄"},
-    {"name": "Kahl",         "date": "12/05", "note": "Sir, a second birthday has hit the tower."},
+    {"name": "Kahl",         "date": "12/05", "note": "One year closer to death."},
 ]
 
 
