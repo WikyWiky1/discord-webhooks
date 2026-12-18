@@ -1,9 +1,5 @@
 {
  "ids": [
-  "https://www.npr.org/2026/11/14/g-s1-153786/spacex-successfully-catches-starship-and-makes-history",
-  "https://nypost.com/?post_type=article&p=41874616",
-  "https://nypost.com/?post_type=article&p=41874234",
-  "CBMigAFBVV95cUxQejFSVUVRZkFMMk51MFIwaXBTX29nR0pDWTBZbVNGekNVLVBobFRwYXlSV2pHTER4bHNzRzhHeTV1WElDMkZlblUwVGNxQV96ckhEMWhQUTVMOVVzYjltXzdaN21CMVBXbGQtSFpyaHVDZ1ptTTNHZVZNbXRRZUlFZg",
   "https://nypost.com/?post_type=article&p=41873920",
   "https://nypost.com/?post_type=article&p=41873679",
   "CBMimAFBVV95cUxQa1Q4eldib3RjVUVRelZqMXVZY3Nma2JnWEw4aEV0VVFjbzBqMG50RVA2WTQ2clZWYldaczhBeTNqSm9URG1GMkxRc3NSdEVpdzNaajVhaE4tVlZsNktBc09HbG1GWjdRbkpzZmFoekt6SlpVUVpDUy1rZ1JQWjZGUjNJWTVyNlhRQV9JMW5ZYkZnV1J1amczNg",
@@ -799,33 +795,13 @@
   "CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ",
   "CBMirwFBVV95cUxOMWZGTFVXMjliT1ZYVjkwcWNxZk9jbkJJN0llVzNVWURUTFBRcEI4d1lPcW9Ba1UzZmJXWVhfUnhLeWVqUl82YUF6RUFRUHVha0FGazZsSGUxUlNfb0Y1X3B5VE1QajNDdy1aN2hSTWxabVNZY2JRZWFTWDBDVlZIdEVITV9GMjJoVFJ1Z3J3VlJGU1o4YnVPVG5WcThqSVNES1hPTUhUWlp2bkQzMFln",
   "CBMiwgFBVV95cUxNbUNQN05ab0RtTV9QaWNjSjU5V2haT1o4RmtyRmVNLU5JT0FJZjh1cEp3VmZLWnJ1M1dGemIxQXdpd2tuMF8zVzJWYzNMMGEyenNGNnBMLVMyOG5YUjdiZmhtcFlpSVRmaDhmZjJtcnQ2UVdjSjI2blFpcThYV0ZaaUE3Yi1TY0J5LXZqMnh5UnB6V214T1BEU3c1OWNLcERCWEtyTlI3ZW5fUmNlUjA0cnFSbm94Zm5hcGVob3Z3SmM3QQ",
-  "https://thehill.com/?p=6289532"
+  "https://thehill.com/?p=6289532",
+  "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb",
+  "https://www.theguardian.com/music/2026/dec/17/rihanna-asap-rocky-home-shooting-chatgpt",
+  "https://nypost.com/?post_type=article&p=42677524",
+  "CBMitAFBVV95cUxPOGhlRlFnb0VzRWNxTlRNZVN6T1BldFM5d3habzQ3UDdXaDJQUjNvQ05VTF9ybGJiZ3B6cEhDckpYM3pQRzlEYTlNWVl1eFlYdGNEazNEbzlHVkhfdzFKeVJHS0N2cXVKV2JXeW9aTFVXUHN4WHVaS3Z3NElBbnVjOW16Unh0dXRoQlFoZlYteC1OVkl5c1VZbWpDV2Q4bUFBWXJsSmZ0Q082VjdOdVpwZHFTSXc"
  ],
  "posts": [
-  {
-   "fp": "cold dayton memphis shooting upends",
-   "title": "Dayton upends cold-shooting No. 24 Memphis",
-   "source": "Reuters",
-   "at": "2026-11-29T22:24:19.975737+00:00"
-  },
-  {
-   "fp": "attack false iran labels patently report spacex starlink using",
-   "title": "SpaceX labels report of Iran using Starlink to attack US 'patently false'",
-   "source": "The Hill",
-   "at": "2026-11-29T22:24:21.814182+00:00"
-  },
-  {
-   "fp": "conservatives declare election parliament spain victory",
-   "title": "Conservatives in Spain Declare Victory in Parliament Election",
-   "source": "WSJ",
-   "at": "2026-11-29T23:44:11.673428+00:00"
-  },
-  {
-   "fp": "election general happens spain",
-   "title": "What happens now after Spain's general election?",
-   "source": "Reuters World",
-   "at": "2026-11-29T23:44:13.722625+00:00"
-  },
   {
    "fp": "campaign elects gagauzia moldova president proponent region russian",
    "title": "Moldova's pro-Russian Gagauzia region elects proponent of president's EU campaign",
@@ -3201,13 +3177,33 @@
    "title": "Congress passes bipartisan parks bill",
    "source": "The Hill",
    "at": "2026-12-18T00:13:37.885608+00:00"
+  },
+  {
+   "fp": "attack basis beach bondi commission failings finds intelligence reasonable royal suggest terror",
+   "title": "\u2018No reasonable basis\u2019 to suggest intelligence failings led to Bondi beach terror attack, royal commission finds",
+   "source": "Guardian World",
+   "at": "2026-12-18T02:43:23.377981+00:00"
+  },
+  {
+   "fp": "accused advice chatgpt court home records rihanna shooting show sought woman",
+   "title": "Woman accused of shooting at Rihanna\u2019s home sought advice from ChatGPT, court records show",
+   "source": "Guardian World",
+   "at": "2026-12-18T02:43:25.675924+00:00"
+  },
+  {
+   "fp": "accreditation college degree facing himself kills maine online president program review",
+   "title": "President of Maine college facing accreditation review over online degree program kills himself",
+   "source": "New York Post",
+   "at": "2026-12-18T02:43:27.536836+00:00"
+  },
+  {
+   "fp": "conduct council federal impeachment judge judicial reprimands texas warrant",
+   "title": "Judicial council reprimands Texas federal judge and says her conduct may warrant impeachment",
+   "source": "AP",
+   "at": "2026-12-18T02:43:29.736517+00:00"
   }
  ],
  "titles": [
-  "cold dayton memphis shooting upends",
-  "attack false iran labels patently report spacex starlink using",
-  "conservatives declare election parliament spain victory",
-  "election general happens spain",
   "campaign elects gagauzia moldova president proponent region russian",
   "conservatives election lead parliament spain take",
   "concedes conservatives defeat election majority parliamentary pedro sanchez secure spanish",
@@ -3603,6 +3599,10 @@
   "congress held members much nvidia stock",
   "congress defying epstein overrides quickly republican trump veto",
   "congress epstein fine grilled lutnick overrides podcast tiktok trump updated veto",
-  "bill bipartisan congress parks passes"
+  "bill bipartisan congress parks passes",
+  "attack basis beach bondi commission failings finds intelligence reasonable royal suggest terror",
+  "accused advice chatgpt court home records rihanna shooting show sought woman",
+  "accreditation college degree facing himself kills maine online president program review",
+  "conduct council federal impeachment judge judicial reprimands texas warrant"
  ]
 }
