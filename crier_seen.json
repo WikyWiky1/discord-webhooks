@@ -1,11 +1,5 @@
 {
  "ids": [
-  "https://nypost.com/?post_type=article&p=41883214",
-  "https://nypost.com/?post_type=article&p=41881345",
-  "https://www.washingtonexaminer.com/?p=4804290",
-  "CBMimAFBVV95cUxNR0kzd29fdzk5QVJNbFY5ckduWmU5NGdHMDNFTVpJVTZ5VU9VVXVJcWpxWVE4VnIwdHZ4OUs1cGpxTTcwZDVCaDNncDFQWHhQSFl1ZTJjZHY0ampKWkJuUVFKbjNzd0N5SjF4WDZQcnhhdVFLYUVwVFhsd2Z5c3FvbHBnWm9ST2xZTkxobUVESDBmSDZacHhSUg",
-  "CBMiwwFBVV95cUxNa25HanoteThXd2lib2FtRlZvd3p4ZTd6VHJ6aWUyWENoTnVhbUJQbkV4UHV3aUN0eXdjWHYzNFdkTTRWeVIybWNjYmlRSHZucEl1NDZVQVFqNmVVMFpLZmkzTXhFbHNHeGRPUlJaaE9hdXRMSXVTV3BlZW92czhLNm9rclZ2RW1QQlAxMDBNMWpQaHlKLWthTTc3YUJ0azhvLU1nNEJROTJ6WGlOeDJsc2VkU2FZYU1ZdGx5VWs4enFzb2s",
-  "CBMickFVX3lxTE1idTJGb1ltdDMxdFhUWHhQRERaMVFxc2t3MngzQ0RLZE5OcS0zdHZOQ1Y3U1U3d1EzaUQyQ1VKdGN6bUItRmpGV1ZFQTFvd2xqSThKbjFva0pyX09DUi1yclBCZ0M0UDZTM1NkNnZTZWpXQQ",
   "CBMiigFBVV95cUxQbzk4OFVteWx4WUVRM3F4WkJ2dVZ0VHRheFIwSExwTzZEcE44X1lzand1N05VVUc4akZiRzRCMUZXUGhuWmJVVUdQR0laV0I5TkhxUFlobDJGTkVobzRVREVKZVFubWFqX3ZYdXcwY3M1MmZHc2kyWmg5b2t2SjJwUU41SXFoa0J6R1E",
   "CBMizAFBVV95cUxPSkdFR0ppNThGcnFUbE1vVHBkWG5GQkFrQ3B5M2x0VFh4bDNRVFdXUm9LazNYYUI4WnpBdXpQQ0NpS2llVWFEcE1LTWpLRWVqdFp4eTRibUtROW16ZU5XeXRmc1RwaTZCbzV2UXlKcEhvaHpCNlJSeTFucnl4ZXZvUWVWbXl2MUtHY1hXUzJ3SEFCR3ZZUDY2VGFuTC1lek80UmRZTGlxRkItd2I4S1lrcnotSF8tVG5tTnJySnBoMlJ0NXJtcEo5bjROV1c",
   "CBMid0FVX3lxTFBxNlAyakEtOUJYSkxIUF92S1dCSTJIdE53TGJjQ0pQS3B3Ynl5bjcxZnZZaHFYQXI1UGtJc3k0ZVBtd2M0UXBxQV9rR0EtS0NzaGF3aEdscERrYmVnOWFqZ09HMEdHYkhYUG45Z3l5MnJtVWg2a0s4",
@@ -799,45 +793,15 @@
   "CBMivwFBVV95cUxPWFdrRW9vVm1ueWY2cWNnbTlZTHA4bl9kRGtMM3dUR3dlSVdTRjNJT2FLS0VzX3dES3NXb2RtaVF0dFZ4WndEZG82bWN3eDVCZFl5SVlXeG9jU1Rqajg3MGFyejlQdjZXSnhkNTBWRGNwekZaNE1QQ3pCRW5FYUJKNDMwYzdrWURYR2hXY0RJODVqb3RKd2VjeFR6WDBYOXdYQS13cFRrajF4Z0ZTYlItVmJQeFY2VnVyX3FvWGM4NA",
   "CBMirgFBVV95cUxQdDRCNFR5eHloSC1haTJXMjlKUk44M1lLenpialBsb0ZsYzdGWHVjT2VCRnJlVVNVdVdGT2JzUElXalMzbklmbUs2YUZrVTl0R3VscTJhMzFfSmR2QzVfSjgybVFWSzA1RzE1d01ncXJPZjdSRXBuZjRhaHZVXzJwZ2JYazJoN0ZhSHNXUGlkNTc5R1lzVzlnMm9GTjBvT0pZTFloa1hfNFUzWGRMeGc",
   "https://www.theguardian.com/us-news/2026/dec/18/florida-daycare-infant-racoon-death-parents",
-  "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles"
+  "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
+  "https://thehill.com/?p=6290989",
+  "https://www.washingtonexaminer.com/?p=4837829",
+  "CBMinAFBVV95cUxQbEZhaHVuc1RLcE90NHlmWXF5TE01cTFJYmtoM1RjRVRiNlRBanVTUFBaSVRka2NIWlFoUmJ0RDhmbDl3UDlsM0tJSkV2dG9XOGswRU1uamd5bVd1SHMxZl9uclFhbmNiS0NzSzZEclZCS29kX0NWSDdzeHk1cGhwRmxrVGtrdmM2LW9qN0hkSDBzUW5NRzJLVld0SEU",
+  "CBMilgFBVV95cUxQVE51d2NHeHg3Q0lKM0pkdGd0eHBnXzZ0SDlxQi1LMk9nLUVrMVZKUll0OURHNTlRRl96dElNck01WHhYRGY2eHMyV0F5LTVhY0pqem9DTUFwRzRLckZhamgzSldrNEU2TTNTQ3ItNXpfRGpOR21mcVFNMk9uRmJIUjRHWjNiYUp5dDkxZUx1ajJfQlBoVUE",
+  "https://www.washingtonexaminer.com/?p=4839017",
+  "https://thehill.com/?p=6289766"
  ],
  "posts": [
-  {
-   "fp": "cancer china drug keytruda late licensed lung rivals stage summit trial",
-   "title": "Summit's China-licensed lung cancer drug rivals Keytruda in late-stage trial",
-   "source": "Reuters",
-   "at": "2026-11-30T21:59:48.098620+00:00"
-  },
-  {
-   "fp": "alphabet ends other rebounding stocks street wall",
-   "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
-   "source": "Reuters",
-   "at": "2026-11-30T21:59:49.860189+00:00"
-  },
-  {
-   "fp": "congress history identical making other replacing twins",
-   "title": "These identical twins are making history, with one replacing the other in Congress",
-   "source": "NPR News",
-   "at": "2026-11-30T21:59:51.691847+00:00"
-  },
-  {
-   "fp": "back bloc deal decade greens labor talks trade trading",
-   "title": "Greens to back Labor\u2019s EU trade deal after a decade of talks with trading bloc",
-   "source": "Guardian World",
-   "at": "2026-11-30T21:59:53.463710+00:00"
-  },
-  {
-   "fp": "2027 across ahead cheer election elections europe leaders look results right spain",
-   "title": "Far-right leaders across Europe cheer results of election in Spain and look ahead to 2027 elections",
-   "source": "AP",
-   "at": "2026-11-30T21:59:55.209780+00:00"
-  },
-  {
-   "fp": "anthropic legislation outlines principles",
-   "title": "Anthropic CEO outlines 5 principles for AI legislation",
-   "source": "The Hill",
-   "at": "2026-11-30T21:59:56.981849+00:00"
-  },
   {
    "fp": "plant protects rare scientist years",
    "title": "Scientist, 100, protects rare plant 70 years on",
@@ -3201,15 +3165,45 @@
    "title": "RFK Jr said a tragedy in Samoa created a \u2018natural experiment\u2019, then tried to exploit it",
    "source": "Guardian World",
    "at": "2026-12-18T16:39:53.125695+00:00"
+  },
+  {
+   "fp": "congress dems live next priorities schumer senate watch",
+   "title": "Watch live: Schumer, Senate Dems lay out priorities for next Congress",
+   "source": "The Hill",
+   "at": "2026-12-18T17:26:30.075406+00:00"
+  },
+  {
+   "fp": "program protecting vaccine works worth",
+   "title": "A vaccine program that works is worth protecting",
+   "source": "Washington Examiner",
+   "at": "2026-12-18T17:26:31.861026+00:00"
+  },
+  {
+   "fp": "agriculture bill farm food passes senate sending shore support trump year",
+   "title": "Senate passes 5-year farm bill to shore up food and agriculture support, sending it to Trump",
+   "source": "AP",
+   "at": "2026-12-18T17:26:33.547401+00:00"
+  },
+  {
+   "fp": "finish last rise stocks toward week winning",
+   "title": "US stocks rise toward the finish of their first winning week in the last 3",
+   "source": "AP",
+   "at": "2026-12-18T17:26:35.231296+00:00"
+  },
+  {
+   "fp": "bill bipartisan desk farm heads senate trump vote",
+   "title": "Farm bill heads to Trump\u2019s desk after bipartisan Senate vote",
+   "source": "Washington Examiner",
+   "at": "2026-12-18T17:26:37.033440+00:00"
+  },
+  {
+   "fp": "approves await bill extension farm fisa live massive nominations senate updates votes",
+   "title": "Live updates: Senate approves massive farm bill; FISA extension, nominations await votes",
+   "source": "The Hill",
+   "at": "2026-12-18T17:26:38.718228+00:00"
   }
  ],
  "titles": [
-  "cancer china drug keytruda late licensed lung rivals stage summit trial",
-  "alphabet ends other rebounding stocks street wall",
-  "congress history identical making other replacing twins",
-  "back bloc deal decade greens labor talks trade trading",
-  "2027 across ahead cheer election elections europe leaders look results right spain",
-  "anthropic legislation outlines principles",
   "plant protects rare scientist years",
   "congress crisis face huang leadership nvidia scandal triggered",
   "december dollar eases gains kick stocks world",
@@ -3603,6 +3597,12 @@
   "earthquake hokkaido japan lifted magnitude near strikes threat tsunami",
   "children including island italian kills lampedusa least migrants shipwreck",
   "baby daycare florida heartbroken killed parents raccoon unlicensed",
-  "created experiment exploit natural samoa then tragedy tried"
+  "created experiment exploit natural samoa then tragedy tried",
+  "congress dems live next priorities schumer senate watch",
+  "program protecting vaccine works worth",
+  "agriculture bill farm food passes senate sending shore support trump year",
+  "finish last rise stocks toward week winning",
+  "bill bipartisan desk farm heads senate trump vote",
+  "approves await bill extension farm fisa live massive nominations senate updates votes"
  ]
 }
