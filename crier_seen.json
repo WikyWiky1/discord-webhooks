@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://nypost.com/?post_type=article&p=41881423",
   "https://nypost.com/?post_type=article&p=41883214",
   "https://nypost.com/?post_type=article&p=41881345",
   "https://www.washingtonexaminer.com/?p=4804290",
@@ -799,15 +798,10 @@
   "https://pagesix.com/?post_type=article&p=9583560",
   "CBMivwFBVV95cUxPWFdrRW9vVm1ueWY2cWNnbTlZTHA4bl9kRGtMM3dUR3dlSVdTRjNJT2FLS0VzX3dES3NXb2RtaVF0dFZ4WndEZG82bWN3eDVCZFl5SVlXeG9jU1Rqajg3MGFyejlQdjZXSnhkNTBWRGNwekZaNE1QQ3pCRW5FYUJKNDMwYzdrWURYR2hXY0RJODVqb3RKd2VjeFR6WDBYOXdYQS13cFRrajF4Z0ZTYlItVmJQeFY2VnVyX3FvWGM4NA",
   "CBMirgFBVV95cUxQdDRCNFR5eHloSC1haTJXMjlKUk44M1lLenpialBsb0ZsYzdGWHVjT2VCRnJlVVNVdVdGT2JzUElXalMzbklmbUs2YUZrVTl0R3VscTJhMzFfSmR2QzVfSjgybVFWSzA1RzE1d01ncXJPZjdSRXBuZjRhaHZVXzJwZ2JYazJoN0ZhSHNXUGlkNTc5R1lzVzlnMm9GTjBvT0pZTFloa1hfNFUzWGRMeGc",
-  "https://www.theguardian.com/us-news/2026/dec/18/florida-daycare-infant-racoon-death-parents"
+  "https://www.theguardian.com/us-news/2026/dec/18/florida-daycare-infant-racoon-death-parents",
+  "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles"
  ],
  "posts": [
-  {
-   "fp": "austria diplomat fears killed left people russia stateless ties",
-   "title": "'I have not killed people': Austria's ex-top diplomat fears being left stateless over Russia ties",
-   "source": "Reuters",
-   "at": "2026-11-30T14:46:34.708512+00:00"
-  },
   {
    "fp": "cancer china drug keytruda late licensed lung rivals stage summit trial",
    "title": "Summit's China-licensed lung cancer drug rivals Keytruda in late-stage trial",
@@ -3201,10 +3195,15 @@
    "title": "Florida parents of baby killed by raccoon at unlicensed daycare say they are \u2018heartbroken\u2019",
    "source": "Guardian World",
    "at": "2026-12-18T15:48:11.682827+00:00"
+  },
+  {
+   "fp": "created experiment exploit natural samoa then tragedy tried",
+   "title": "RFK Jr said a tragedy in Samoa created a \u2018natural experiment\u2019, then tried to exploit it",
+   "source": "Guardian World",
+   "at": "2026-12-18T16:39:53.125695+00:00"
   }
  ],
  "titles": [
-  "austria diplomat fears killed left people russia stateless ties",
   "cancer china drug keytruda late licensed lung rivals stage summit trial",
   "alphabet ends other rebounding stocks street wall",
   "congress history identical making other replacing twins",
@@ -3603,6 +3602,7 @@
   "anderson bitch blanchard fight filled gypsy killed raging rose ryan slur video wild",
   "earthquake hokkaido japan lifted magnitude near strikes threat tsunami",
   "children including island italian kills lampedusa least migrants shipwreck",
-  "baby daycare florida heartbroken killed parents raccoon unlicensed"
+  "baby daycare florida heartbroken killed parents raccoon unlicensed",
+  "created experiment exploit natural samoa then tragedy tried"
  ]
 }
