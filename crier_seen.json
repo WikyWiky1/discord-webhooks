@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.washingtonexaminer.com/?p=4805064",
   "https://www.theguardian.com/world/live/2026/nov/17/europe-ukraine-russia-crimea-kerch-bridge-attack-latest-news-updates",
   "https://www.bbc.co.uk/news/articles/cw772jk4rvmxo#0",
   "https://nypost.com/?post_type=article&p=41916148",
@@ -799,15 +798,10 @@
   "https://nypost.com/?post_type=article&p=42717906",
   "CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c",
   "CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR",
-  "CBMiqAFBVV95cUxObG9NMmVPN3llTkg2NWNGWVFmWkRRYnR0M2U1UHpkcHpSbkJnZGlBdldNNlNYRXR2ZkhQdllCS1pxb254NG9HMFZWdTNsM245UXdsd3Q2XzRxRVdqZmVoVWRWUWJXUlVWelNHU2pVdHJ0TktRQ0tQazhmUDVWRDRUMEZLOWZrMFByd3llTzVqblh5Q3FKYUM1UDlsUmtjTWZwYzF2bEJRbjY"
+  "CBMiqAFBVV95cUxObG9NMmVPN3llTkg2NWNGWVFmWkRRYnR0M2U1UHpkcHpSbkJnZGlBdldNNlNYRXR2ZkhQdllCS1pxb254NG9HMFZWdTNsM245UXdsd3Q2XzRxRVdqZmVoVWRWUWJXUlVWelNHU2pVdHJ0TktRQ0tQazhmUDVWRDRUMEZLOWZrMFByd3llTzVqblh5Q3FKYUM1UDlsUmtjTWZwYzF2bEJRbjY",
+  "CBMirAFBVV95cUxOeVMzR2xmTXpUTnFMSmduaWhHU0dJX2tZcE1NOV9zeG5kYzdIRDljMTUybVpfV211SnJZTmdMV1VlN0FORncyWjRBQ01MV0VsSUVxTzNlUVQ3MVlKLXNRQzdpeUlmMmdoNWQ4UFkwMjRGR2xCcVMxZlIxRDFMOWlhdFJjTXdJS2tzUDE5N2NaQm4xRHVDbHhNdmlUVmZVdnpfdy1xNHZudVJlVl9u"
  ],
  "posts": [
-  {
-   "fp": "canada controversy exhibit head human museum palestine resigns rights",
-   "title": "Head of Canada\u2019s human rights museum resigns over Palestine exhibit controversy",
-   "source": "Guardian World",
-   "at": "2026-12-03T21:09:58.048183+00:00"
-  },
   {
    "fp": "attack chief claim exercise houthis killed naval saudi syria",
    "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
@@ -3201,10 +3195,15 @@
    "title": "Death toll in migrant shipwreck off Italy rises to 19, including 9 children",
    "source": "AP",
    "at": "2026-12-19T15:09:23.626765+00:00"
+  },
+  {
+   "fp": "behind essay hollywood multiverse obsession physics quantum real",
+   "title": "Essay | The Real Quantum Physics Behind Hollywood\u2019s Multiverse Obsession",
+   "source": "WSJ",
+   "at": "2026-12-19T15:44:35.764311+00:00"
   }
  ],
  "titles": [
-  "canada controversy exhibit head human museum palestine resigns rights",
   "attack chief claim exercise houthis killed naval saudi syria",
   "blackout chaos energy fears land much nils pratley price resignation signals",
   "2026 election house live minnesota results",
@@ -3603,6 +3602,7 @@
   "cycle dead energy former infielder loved mets mike phillips",
   "bomb charges commander killed kyiv military suspect ukraine",
   "anger blast death grief india mine mount rises toll",
-  "children death including italy migrant rises shipwreck toll"
+  "children death including italy migrant rises shipwreck toll",
+  "behind essay hollywood multiverse obsession physics quantum real"
  ]
 }
