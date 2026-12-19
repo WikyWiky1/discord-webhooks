@@ -1,11 +1,5 @@
 {
  "ids": [
-  "https://www.theguardian.com/world/live/2026/nov/17/europe-ukraine-russia-crimea-kerch-bridge-attack-latest-news-updates",
-  "https://www.bbc.co.uk/news/articles/cw772jk4rvmxo#0",
-  "https://nypost.com/?post_type=article&p=41916148",
-  "https://nypost.com/?post_type=article&p=41916023",
-  "https://www.bbc.co.uk/news/articles/cvglr977x3z0o#1",
-  "https://www.theguardian.com/us-news/live/2026/nov/17/donald-trump-alaska-senate-race-midterms-democrats-republicans-latest-news-updates",
   "https://www.theguardian.com/world/2026/nov/17/anti-arab-hate-speech-surged-on-social-media-during-israel-election-report",
   "CBMiqgFBVV95cUxOemNySVhGbms1VkxVYXFsTFdtdVh1MjNQQk16Y1ZfNGFHMFhDRWUtZldZRzJzSWxpNlBLWVpTenJnU2FHZndaVUlEclFtQVNvTzJBWTNpM1p0N3dmWjlyMEFKbkowZkpSanhVcEVLUjZfOWxNcW5OZVFuLTNFNF93ZDd4b0wxX1VzNlJPODdqc0xob1ZrR0xuQkJ6bExvNDdQMk5saFVSdkVBZw",
   "https://www.npr.org/2026/11/17/nx-s1-6044213/jensen-huang-nvidia-congress",
@@ -799,45 +793,15 @@
   "CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c",
   "CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR",
   "CBMiqAFBVV95cUxObG9NMmVPN3llTkg2NWNGWVFmWkRRYnR0M2U1UHpkcHpSbkJnZGlBdldNNlNYRXR2ZkhQdllCS1pxb254NG9HMFZWdTNsM245UXdsd3Q2XzRxRVdqZmVoVWRWUWJXUlVWelNHU2pVdHJ0TktRQ0tQazhmUDVWRDRUMEZLOWZrMFByd3llTzVqblh5Q3FKYUM1UDlsUmtjTWZwYzF2bEJRbjY",
-  "CBMirAFBVV95cUxOeVMzR2xmTXpUTnFMSmduaWhHU0dJX2tZcE1NOV9zeG5kYzdIRDljMTUybVpfV211SnJZTmdMV1VlN0FORncyWjRBQ01MV0VsSUVxTzNlUVQ3MVlKLXNRQzdpeUlmMmdoNWQ4UFkwMjRGR2xCcVMxZlIxRDFMOWlhdFJjTXdJS2tzUDE5N2NaQm4xRHVDbHhNdmlUVmZVdnpfdy1xNHZudVJlVl9u"
+  "CBMirAFBVV95cUxOeVMzR2xmTXpUTnFMSmduaWhHU0dJX2tZcE1NOV9zeG5kYzdIRDljMTUybVpfV211SnJZTmdMV1VlN0FORncyWjRBQ01MV0VsSUVxTzNlUVQ3MVlKLXNRQzdpeUlmMmdoNWQ4UFkwMjRGR2xCcVMxZlIxRDFMOWlhdFJjTXdJS2tzUDE5N2NaQm4xRHVDbHhNdmlUVmZVdnpfdy1xNHZudVJlVl9u",
+  "https://nypost.com/?post_type=article&p=42709527",
+  "CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw",
+  "https://thehill.com/?p=6292455",
+  "CBMirwFBVV95cUxNVWtET2hubXhCSjZvRFQzRkNuRndYS3BaaWZHM2RSQVg1VGNjTVU5Q1VnLTlwbU1mWGhwT29JNlJCWFQyZGZkcHNKVjdoVWFKSEdHSUdSNHhtY05EbnJvMkJUUWNpTnF4ckhVdTk3blNkTFdjb2RKOXJNd2w2Nm1IQzY4SFIzTzVkbE9palJ5Q2MxM1lNaTNMbmM4TWJ2UlBSTi1iZFp4NXo3MHRfZ3RJ",
+  "CBMieEFVX3lxTE4tcUkxNkRQTVlMejRTUTJIREgwZUFlOEJVTDlXcVkxZVdqbDFhWGI2eDczdnN5Sl85M01VdE9aWUlfVUtwT19FYjNaNENlRUFwTDhIS0gzVFRnakhNSG9DWTVUcDdaekZiSlU5ZzhqUUtreUdiRFowdw",
+  "CBMiigFBVV95cUxNYzlBaTEyQUQ4TWgxNTRQOFVERXl1WFE2YWZuZHBLb0VjSG5SNUdVSDRhV2YxY0paczFNNG9CZFpTdS1hUzc0cnYtYVc5WE9FUEhsTl9MNTltQTB6bTdHNHpZVFZBZlBQSDFfYl9MY1ZPLVMwWFdoX2dVN3BFMkdFcVdyTXlEZ0h0bHc"
  ],
  "posts": [
-  {
-   "fp": "attack chief claim exercise houthis killed naval saudi syria",
-   "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-   "source": "BBC World",
-   "at": "2026-12-03T21:09:59.743966+00:00"
-  },
-  {
-   "fp": "blackout chaos energy fears land much nils pratley price resignation signals",
-   "title": "Blackout fears, bad price signals and a resignation: too much chaos in energy land | Nils Pratley",
-   "source": "Guardian World",
-   "at": "2026-12-03T21:10:01.431898+00:00"
-  },
-  {
-   "fp": "2026 election house live minnesota results",
-   "title": "Minnesota U.S. House Election Live Results 2026",
-   "source": "AP",
-   "at": "2026-12-04T09:30:12.321234+00:00"
-  },
-  {
-   "fp": "congress deference embraces nvidia oversight trump years",
-   "title": "Congress embraces oversight of Nvidia after years of deference to Trump",
-   "source": "Reuters",
-   "at": "2026-12-04T09:30:14.142153+00:00"
-  },
-  {
-   "fp": "bitcoin drop encryption extends fall fear jitters return stocks",
-   "title": "Stocks drop as AI jitters return, bitcoin extends fall on encryption fear",
-   "source": "Reuters",
-   "at": "2026-12-04T09:30:16.002544+00:00"
-  },
-  {
-   "fp": "backbone call hosts leader majority ossoff senate showing view vote",
-   "title": "\u2018The View\u2019 hosts call out Jon Ossoff for not showing a \u2018backbone\u2019 in Senate majority leader vote",
-   "source": "New York Post",
-   "at": "2026-12-04T09:30:17.784739+00:00"
-  },
   {
    "fp": "edmundo election exile gonz presidential recognized returns venezuela widely winner",
    "title": "Edmundo Gonz\u00e1lez, widely recognized as Venezuela\u2019s presidential election winner, returns from exile",
@@ -3201,15 +3165,45 @@
    "title": "Essay | The Real Quantum Physics Behind Hollywood\u2019s Multiverse Obsession",
    "source": "WSJ",
    "at": "2026-12-19T15:44:35.764311+00:00"
+  },
+  {
+   "fp": "california changing coastal employees gobbling jacking just market prices properties spacex totally wealthy",
+   "title": "Wealthy SpaceX employees gobbling up California coastal properties and jacking up prices: \u2018They\u2019re totally just changing the market\u2019",
+   "source": "New York Post",
+   "at": "2026-12-19T16:35:57.224180+00:00"
+  },
+  {
+   "fp": "exclusive iran lawmaker probe senate senior took trump",
+   "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
+   "source": "Reuters",
+   "at": "2026-12-19T16:35:58.969153+00:00"
+  },
+  {
+   "fp": "adjournment college fisa live past pending planned protect senate sports updates works",
+   "title": "Live updates: Senate works past planned adjournment with Protect College Sports Act, FISA pending",
+   "source": "The Hill",
+   "at": "2026-12-19T16:36:00.783847+00:00"
+  },
+  {
+   "fp": "fewer guard mission national poised rely republican states troops trump",
+   "title": "Trump's DC National Guard mission is poised to rely on fewer Republican-run states for troops",
+   "source": "AP",
+   "at": "2026-12-19T16:36:02.717300+00:00"
+  },
+  {
+   "fp": "capital corp financials hcccu healthcare journal street wall",
+   "title": "Healthcare Capital Corp. (HCCCU) Financials - The Wall Street Journal",
+   "source": "WSJ",
+   "at": "2026-12-19T16:36:04.477990+00:00"
+  },
+  {
+   "fp": "find overexposed retirees stocks themselves",
+   "title": "Would-Be Retirees Find Themselves Overexposed to Stocks",
+   "source": "WSJ",
+   "at": "2026-12-19T16:36:06.529794+00:00"
   }
  ],
  "titles": [
-  "attack chief claim exercise houthis killed naval saudi syria",
-  "blackout chaos energy fears land much nils pratley price resignation signals",
-  "2026 election house live minnesota results",
-  "congress deference embraces nvidia oversight trump years",
-  "bitcoin drop encryption extends fall fear jitters return stocks",
-  "backbone call hosts leader majority ossoff senate showing view vote",
   "edmundo election exile gonz presidential recognized returns venezuela widely winner",
   "bruising china chips hearing huang jensen senate smuggled",
   "center dead emergency leaves main nuclear research russia",
@@ -3603,6 +3597,12 @@
   "bomb charges commander killed kyiv military suspect ukraine",
   "anger blast death grief india mine mount rises toll",
   "children death including italy migrant rises shipwreck toll",
-  "behind essay hollywood multiverse obsession physics quantum real"
+  "behind essay hollywood multiverse obsession physics quantum real",
+  "california changing coastal employees gobbling jacking just market prices properties spacex totally wealthy",
+  "exclusive iran lawmaker probe senate senior took trump",
+  "adjournment college fisa live past pending planned protect senate sports updates works",
+  "fewer guard mission national poised rely republican states troops trump",
+  "capital corp financials hcccu healthcare journal street wall",
+  "find overexposed retirees stocks themselves"
  ]
 }
