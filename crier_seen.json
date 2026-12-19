@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.washingtonexaminer.com/?p=4806900",
-  "https://thehill.com/?p=6226826",
-  "https://www.washingtonexaminer.com/?p=4806936",
   "CBMiogFBVV95cUxPcll5dHZkX3V1YXFqb0d6X0ZVUmZDV0htM096X3VQcEFUbVE5SlAtRFFkenNqM1ZhVjlmM3BvTlRRNWR3ZmxRYUttYnNOcUIwdmI5SXFBQlhMcEVVRFlMWEdGazdrVUl5aWhwZ0JWeVoxeHU2bHhORHAyZkxhUEtsSzhyOU9qMWdFa3Yxc3d0UGhieXZzVTQ1Z21OTGctRW9kcEE",
   "https://thehill.com/?p=6226487",
   "CBMiYkFVX3lxTFBQUTZmME9jSS1hcHpORlVFa3hFLTlKa3RndlRQOWszdmtXZndCc2hINGFBWlZsY3Z3YjJpVm9kTXJBVFhDSl9hR3BxdlBGdjJOeXFGM2I5OXdvMEpVcE1DVi1B",
@@ -799,27 +796,12 @@
   "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
   "CBMisgFBVV95cUxOV2dldU1VTkw3MGhCZW5JVHJGN2t2VVNvRG5nN2U5TzJ4NDJoSW1VbjhvM256YnJHX3hWSXlCdndwWUVDQk5Ia2s5YXJGRUI3YlA5WWN0cWVzTWhEbXcydjFsdVdtR1YzUjFtWjEwREVwR2lRQ3NvU3dwT0NfNkRqWnZmZVVVaU9aT1lrd042b0Naa3hHdFRKVmhXTVB2MHp0RDZTMy0tOENDWXdELVBNNWF3",
   "https://thehill.com/?p=6292743",
-  "CBMipwFBVV95cUxQdml2bGg0TWtId3VEUmJDX2ZrRXczM1BWUFBVTDlHUk5IX20zdzZ0X1hQc05VRi1ndEItM3NVbE9idjBaQ3JKUmJpWk10YnoyR213QmNPb0JvLUw2ejVldGhJUXBlcXp1dlFnaVc1T2VrTU1jMFNkNC1Lb0tqamJxVmY2S2ZDcDBRRW5UdVhUOVZvd2lXRVU4c04wZ2tXYXViT0hnM3hjNA"
+  "CBMipwFBVV95cUxQdml2bGg0TWtId3VEUmJDX2ZrRXczM1BWUFBVTDlHUk5IX20zdzZ0X1hQc05VRi1ndEItM3NVbE9idjBaQ3JKUmJpWk10YnoyR213QmNPb0JvLUw2ejVldGhJUXBlcXp1dlFnaVc1T2VrTU1jMFNkNC1Lb0tqamJxVmY2S2ZDcDBRRW5UdVhUOVZvd2lXRVU4c04wZ2tXYXViT0hnM3hjNA",
+  "CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn",
+  "https://nypost.com/?post_type=article&p=42722871",
+  "CBMirAFBVV95cUxNeGFacUlLbUtvYmRhU2NlcHRyaDNobGd1dGRnU2EwYnhQTUVERlhPOEhTT2ZVUEJKSkxmb0pBelkyakMxdl9kanBTbHdmM0tMR3cza05MU3h3eXF5VnJuS1d1QXFUc25HU0U1YU9Id3g3VVBGcVZZQ0F2cFNjVzdGZFBOam0wNjlrR2VTdEJSb0h6bF9jby1jeFk0Y2FwRFVTUS1DcU9PaWxBUDE2"
  ],
  "posts": [
-  {
-   "fp": "breaking decades finally japan long torpor",
-   "title": "Japan is finally breaking out of its decades-long torpor",
-   "source": "Telegraph",
-   "at": "2026-12-04T10:40:25.605524+00:00"
-  },
-  {
-   "fp": "activates attack cyber measures possible roche security",
-   "title": "Roche activates security measures after possible cyber attack",
-   "source": "Reuters",
-   "at": "2026-12-04T19:31:49.230453+00:00"
-  },
-  {
-   "fp": "dies measles ongoing outbreak person second york",
-   "title": "Second person dies in New York\u2019s ongoing measles outbreak",
-   "source": "New York Post",
-   "at": "2026-12-04T19:31:51.134082+00:00"
-  },
   {
    "fp": "backed energy hungary nuclear paks project reassesses russian shift",
    "title": "Hungary reassesses Russian-backed Paks nuclear project amid energy shift",
@@ -3201,12 +3183,27 @@
    "title": "He\u2019s a Roger Stone Prot\u00e9g\u00e9\u2014and Congress Isn\u2019t Ready for Him",
    "source": "WSJ",
    "at": "2026-12-19T20:55:19.708957+00:00"
+  },
+  {
+   "fp": "attack church deadly execute jordan media state three",
+   "title": "Jordan to execute three men over deadly church attack, state media says",
+   "source": "Reuters World",
+   "at": "2026-12-19T22:13:00.615466+00:00"
+  },
+  {
+   "fp": "across california deadly hospitalized killed nearly sickness surges",
+   "title": "Deadly sickness surges across California as nearly 500 killed, 18K hospitalized",
+   "source": "New York Post",
+   "at": "2026-12-19T22:13:02.327061+00:00"
+  },
+  {
+   "fp": "deadly ecuador flooding heavy missing rains searches turbocharged unleash",
+   "title": "Ecuador searches for the missing after heavy rains turbocharged by El Ni\u00f1o unleash deadly flooding",
+   "source": "AP",
+   "at": "2026-12-19T22:13:04.042950+00:00"
   }
  ],
  "titles": [
-  "breaking decades finally japan long torpor",
-  "activates attack cyber measures possible roche security",
-  "dies measles ongoing outbreak person second york",
   "backed energy hungary nuclear paks project reassesses russian shift",
   "explosion facility five kills nuclear research russian",
   "center fire five killed main nuclear people research russia weapons",
@@ -3603,6 +3600,9 @@
   "catastrophic dead ecuador fuelled least rains",
   "abuses alleges billing clinic exclusive methadone operator report senate",
   "beyond booker christmas congress judicial keep nominee stand trump until working",
-  "congress prot ready roger stone"
+  "congress prot ready roger stone",
+  "attack church deadly execute jordan media state three",
+  "across california deadly hospitalized killed nearly sickness surges",
+  "deadly ecuador flooding heavy missing rains searches turbocharged unleash"
  ]
 }
