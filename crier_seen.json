@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://www.theguardian.com/australia-news/2026/nov/16/albanese-treads-tightrope-in-upcoming-trump-meeting-wanting-indo-pacific-engagement-and-end-to-iran-and-ukraine-wars",
-  "https://www.theguardian.com/society/2026/nov/16/how-milburn-won-over-labour-tackling-rising-youth-unemployment",
   "CBMikAFBVV95cUxOcGw5a2lMb1B2bEtyYWotSkJYcWhXNHN2R3lwQlNuSUxfSHB5VzJ4Y25wNjZvcnVMLWhlN01rNnM3LXo2OHVScndJZm5VRWhjVFNrNnJZZDRhdEpoSThDelpzbDJlMTB0QXZ2al9FLWFkS3JTU1FfaFpBVkp1X2lrMU93bU5FbzlIQl9qbzFQLXE",
   "https://nypost.com/?post_type=article&p=41913107",
   "https://nypost.com/?post_type=article&p=41912823",
@@ -799,21 +797,11 @@
   "CBMioAFBVV95cUxQbXh0eVpEdE5MbzVNLWJjYXlvZ0ZZSFNfWXhfVVZFVmItWVRtRmc3Z1lubXpEOVdRSzY5VHpIYWxoYmdPeTR5akFtZXh5cERTR3poMWtnZTV0RExYZDdOM3RrVGVuT05qRFRuM3dvM1hoLW1ONFp3c0ZlUkFXUkNkMVFwYmVvbDRYQUpMMk96UUxSbFNPbkItTkJMQU1hTDZt",
   "https://www.washingtonexaminer.com/?p=4840301",
   "https://www.foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions",
-  "CBMixAFBVV95cUxNSXFickZUTWJoek8yT0RXVVJWZHZ4aFRYMnkwemhYU29KOHZNRWxCMjR6V19UZ21FemNLWVhMQjh0U1JPX19URlgyZEZjZHVlSXRYaVQ4Rm80cGZja1FMT0FPLTlJd1FycXNLWUNoOGxmMlFOX3pLdWJBOExNLTlLZTd6YXAwbVpLX3lGOWhYaDYwTVdyN0VlNjJkSmw5d09KOFREc1loQUF0WGhYbVBJR3c4U1V4U2VoNjlpUTliRzBZQUI4"
+  "CBMixAFBVV95cUxNSXFickZUTWJoek8yT0RXVVJWZHZ4aFRYMnkwemhYU29KOHZNRWxCMjR6V19UZ21FemNLWVhMQjh0U1JPX19URlgyZEZjZHVlSXRYaVQ4Rm80cGZja1FMT0FPLTlJd1FycXNLWUNoOGxmMlFOX3pLdWJBOExNLTlLZTd6YXAwbVpLX3lGOWhYaDYwTVdyN0VlNjJkSmw5d09KOFREc1loQUF0WGhYbVBJR3c4U1V4U2VoNjlpUTliRzBZQUI4",
+  "https://nypost.com/?post_type=article&p=42716481",
+  "https://nypost.com/?post_type=article&p=42715715"
  ],
  "posts": [
-  {
-   "fp": "chair controlled nobel ouster peace politically prize shows trump",
-   "title": "Trump says Nobel chair's ouster shows Peace Prize 'politically controlled'",
-   "source": "Reuters",
-   "at": "2026-12-03T17:02:11.280393+00:00"
-  },
-  {
-   "fp": "loom meet merger shareholders spacex talks tesla",
-   "title": "Tesla shareholders set to meet as SpaceX merger talks loom",
-   "source": "Reuters",
-   "at": "2026-12-03T17:02:13.681454+00:00"
-  },
   {
    "fp": "asks hearing lutnick senate subpoena tillis",
    "title": "Tillis asks to subpoena Lutnick for Senate hearing",
@@ -3201,11 +3189,21 @@
    "title": "DOJ lawyer who defended Trump policies wins Senate confirmation for judgeship",
    "source": "Reuters",
    "at": "2026-12-19T04:02:48.548019+00:00"
+  },
+  {
+   "fp": "check deputies gunman hours killed long michigan police response shot standoff welfare",
+   "title": "Michigan deputies shot in standoff after welfare check; gunman killed after hours-long police response",
+   "source": "New York Post",
+   "at": "2026-12-19T09:36:34.200530+00:00"
+  },
+  {
+   "fp": "alabama assailant attack black college graduation hide made police story",
+   "title": "Alabama man made up story of attack by Black assailant to hide college graduation lie: police",
+   "source": "New York Post",
+   "at": "2026-12-19T09:36:36.297077+00:00"
   }
  ],
  "titles": [
-  "chair controlled nobel ouster peace politically prize shows trump",
-  "loom meet merger shareholders spacex talks tesla",
   "asks hearing lutnick senate subpoena tillis",
   "ammunition bias donald handing head nobel norway ousts peace political prize trump",
   "about bitcoin drops encryption slip stocks threats toward warning",
@@ -3603,6 +3601,8 @@
   "castellanos cleared denied emergency game miami ncaa playoff stay tech texas",
   "allegations backs brian corruption deputy following incoming schatz schumer senate",
   "administration cuban pressure ramps regime round sanctions trump",
-  "confirmation defended judgeship lawyer policies senate trump wins"
+  "confirmation defended judgeship lawyer policies senate trump wins",
+  "check deputies gunman hours killed long michigan police response shot standoff welfare",
+  "alabama assailant attack black college graduation hide made police story"
  ]
 }
