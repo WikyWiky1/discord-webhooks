@@ -1,8 +1,5 @@
 {
  "ids": [
-  "CBMikAFBVV95cUxOcGw5a2lMb1B2bEtyYWotSkJYcWhXNHN2R3lwQlNuSUxfSHB5VzJ4Y25wNjZvcnVMLWhlN01rNnM3LXo2OHVScndJZm5VRWhjVFNrNnJZZDRhdEpoSThDelpzbDJlMTB0QXZ2al9FLWFkS3JTU1FfaFpBVkp1X2lrMU93bU5FbzlIQl9qbzFQLXE",
-  "https://nypost.com/?post_type=article&p=41913107",
-  "https://nypost.com/?post_type=article&p=41912823",
   "CBMiuAFBVV95cUxPdWVVdldZOXZsVElHNUkwYWR2aGpfaVhRTFZKZ183elNOOVNNZ196a2drOXhxQTQwVGk3eWtQLXJZYjZiX2JSOXduOG1Gb2tZRUJGUDdhVXo5RW1TRloxWFRhNjFWZmhqaXFyYmRsQkxtZzFZWmpxWTNhaEQxQnJybEE1MGQ0ZmZ4UFFtSm10U0RIUE1zSUxMT3UtSW9zdXBXRzBZUnN5cXNQejJPSkE0TmliWkF4YU5S",
   "https://www.theguardian.com/world/2026/nov/17/serbia-student-list-mps-sworn-in-election-triumph",
   "CBMiogFBVV95cUxPR3pCLU9Xd1c1amM5dzdoNy1paUJHS3lMOVdsTkp4ZEdSVG9oanlSRHcyV1Njb25xZ1lfSmFsU0JSNlR2MWVkb0owTDNRQW1zZzdqTXpYUVYzTWJUQnB2YXd0Q2g0eUhZT0lDVzdZSmd3SE1FYnNEQ0RoTWhhZDJYR2llcGlRbzJ3SlB1UXJZRmkxQkNPd2dYMVkydlR4OU96YlE",
@@ -799,27 +796,12 @@
   "https://www.foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions",
   "CBMixAFBVV95cUxNSXFickZUTWJoek8yT0RXVVJWZHZ4aFRYMnkwemhYU29KOHZNRWxCMjR6V19UZ21FemNLWVhMQjh0U1JPX19URlgyZEZjZHVlSXRYaVQ4Rm80cGZja1FMT0FPLTlJd1FycXNLWUNoOGxmMlFOX3pLdWJBOExNLTlLZTd6YXAwbVpLX3lGOWhYaDYwTVdyN0VlNjJkSmw5d09KOFREc1loQUF0WGhYbVBJR3c4U1V4U2VoNjlpUTliRzBZQUI4",
   "https://nypost.com/?post_type=article&p=42716481",
-  "https://nypost.com/?post_type=article&p=42715715"
+  "https://nypost.com/?post_type=article&p=42715715",
+  "https://thehill.com/?p=6292094",
+  "CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E",
+  "CBMipAFBVV95cUxPWW5KNlFWWU5NWkEtbFR4cU9ZeUxlNlo1Y2p3R2c2MGNJbTdrVFlmRGt5UHRNcmgxRG1BOWlBc0NkTzBIbldNZ21KdzFXakw2OGtlMVNCR3hmSGFpN2c2bVlWdUxPMWZuUHVfRW1oaG5GaFRuY3ZYS0JaanByWTlSR3Y5YTduNmtHT1RCRGY3MlZkaGZYZ2lVdXRwMUZHdlFXbGNPQQ"
  ],
  "posts": [
-  {
-   "fp": "asks hearing lutnick senate subpoena tillis",
-   "title": "Tillis asks to subpoena Lutnick for Senate hearing",
-   "source": "The Hill",
-   "at": "2026-12-03T17:02:15.485339+00:00"
-  },
-  {
-   "fp": "ammunition bias donald handing head nobel norway ousts peace political prize trump",
-   "title": "Norway ousts Nobel peace prize head, handing Donald Trump \u2018political bias\u2019 ammunition",
-   "source": "Guardian World",
-   "at": "2026-12-03T17:02:17.228992+00:00"
-  },
-  {
-   "fp": "about bitcoin drops encryption slip stocks threats toward warning",
-   "title": "Bitcoin drops toward $53,000, and US stocks slip after a warning about AI threats to encryption",
-   "source": "AP",
-   "at": "2026-12-03T17:02:18.979468+00:00"
-  },
   {
    "fp": "civilian deal faces nuclear question republicans safeguards saudi senate trump vote",
    "title": "Trump\u2019s Saudi civilian nuclear deal faces a key Senate vote as some Republicans question safeguards",
@@ -3201,12 +3183,27 @@
    "title": "Alabama man made up story of attack by Black assailant to hide college graduation lie: police",
    "source": "New York Post",
    "at": "2026-12-19T09:36:36.297077+00:00"
+  },
+  {
+   "fp": "bills chip ditch effort last makes pass senate",
+   "title": "Senate makes last-ditch effort to pass chip bills",
+   "source": "The Hill",
+   "at": "2026-12-19T11:32:55.918699+00:00"
+  },
+  {
+   "fp": "companies lifts nine sanctions tankers treasury",
+   "title": "US Treasury lifts sanctions on six companies and nine tankers",
+   "source": "Reuters",
+   "at": "2026-12-19T11:32:57.664020+00:00"
+  },
+  {
+   "fp": "cast fall fears long outlook shadow stocks tech",
+   "title": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow",
+   "source": "WSJ",
+   "at": "2026-12-19T11:32:59.391769+00:00"
   }
  ],
  "titles": [
-  "asks hearing lutnick senate subpoena tillis",
-  "ammunition bias donald handing head nobel norway ousts peace political prize trump",
-  "about bitcoin drops encryption slip stocks threats toward warning",
   "civilian deal faces nuclear question republicans safeguards saudi senate trump vote",
   "85th ahead anniversary archives attack harbor national pearl recovers telegram",
   "accuses allies call happened nato never nuclear phone plotting russia",
@@ -3603,6 +3600,9 @@
   "administration cuban pressure ramps regime round sanctions trump",
   "confirmation defended judgeship lawyer policies senate trump wins",
   "check deputies gunman hours killed long michigan police response shot standoff welfare",
-  "alabama assailant attack black college graduation hide made police story"
+  "alabama assailant attack black college graduation hide made police story",
+  "bills chip ditch effort last makes pass senate",
+  "companies lifts nine sanctions tankers treasury",
+  "cast fall fears long outlook shadow stocks tech"
  ]
 }
