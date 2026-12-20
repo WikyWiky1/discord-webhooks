@@ -1,8 +1,5 @@
 {
  "ids": [
-  "CBMioAFBVV95cUxPLS1aa2RCdVBHNXQxZ29XN0RvNGVxa3AwNHpBODVJRXc0aThWX283QllXWmFfQzNxVUowS2xrUlR5M1BKMjV2LXowanYwVHZUVzZnaUVjMXVWRmdJSU4wR1ExOElxZktDbTNpZVlOeTlaYmUxSTNiNlJXZHJodUpMQTgwT095bnNHVWtfeVFSSnBlU3FxdEYtdGpNdG5tdExq",
-  "https://www.washingtonexaminer.com/?p=4807752",
-  "https://thehill.com/?p=6227652",
   "CBMirwFBVV95cUxPMkFKcjYyblpFekN4MnNrTUo1Z0ZIVGkyRTJHSENPZ2N6bEE3QmNPVWVnX1VkRG5xbk1IRzBsM1hkaHgwaWo1NkdQSW9PUzZoS1h5TUFteGhGakcxdVUyaml1SDNCXzNkYkhiSkpQVWFkRjh3d3JOeVlkRGt4X01sazQteW42UGIwMjJCZklydHBVbWYwLThsVUEyRnZ3ckZTZkhrcFdfcENjVG9Rc3dJ",
   "https://www.washingtonexaminer.com/?p=4807763",
   "CBMigAFBVV95cUxNX1lkRWYwR3NqU25ZcUc5aE4xV19SR1ExNWFndm1sTWxrVmUzYVRET0VwZ2lKeVN0YlRtQjFIUDcycGlVTm9QNE9ROHd0Tk9IOTlEb3pPZXJpSTc1S2JBX0lzX3JxX3lYRlVJTnJCTFNrYlE5T1FCUng3WGtPSDU3eA",
@@ -799,27 +796,12 @@
   "https://www.bbc.co.uk/news/articles/cwgklldrp8lko#3",
   "CBMipwFBVV95cUxQNW0wYWdHUDlrd3NnV0RqaEdMa2tzM3RkcDhIYXhxVUxLbXRjbmJ1YkFBQ3JWYXJEQ1loclpoR3ZzUHN4M3B6X1NTX3RsQS1zMHJKclFYZjIzdzNRQ3FTS1RBLU9CaElZT0NicVA4S0RlVXd3TzQ4ckV3c1N0OTQzRWhvNVZQcm5jYU5hUTZ0N3Q5UEhmM2VqTnhueC1qTkFEQ2hQOGNrdw",
   "CBMif0FVX3lxTE5qVHJQTW85QkZBdEVWZU9ZUW9kR2MzLURwLUlOOHo0RUdPTngwOTB0WHB0ZXZiaGV1cWVPdHdrVm1iM0ZkYlRZeGw4V191WWdUR0xlU2xTNEJ6MlJHVXE0LUx1UmowQ0RKN0MxN1B6Q29Ea3RVbnBuUE5raEhFTGM",
-  "https://thehill.com/?p=6292911"
+  "https://thehill.com/?p=6292911",
+  "CBMisgFBVV95cUxON25IaU9GYjJWVFV4WmtJZGs0TDUySW1yZ2lvMVpQWkNVNWg3Q2JXTnNnOFRyQU53S3hfU2JSR2VDeGpldFI1TWFSbXVFYVZnQTJGREx1NWRFdjRPbXg1OGVlemNUUFUwcFRHQ3EzRWxzSU1iQ0tsdlRYWU53RGJ2T21vaUlzalJZbDlDRFYzYVZMZ3NxcWw1MU5SVHJCMUE3c1Z5NU9lUlNadlBzUVJQSzFB",
+  "https://nypost.com/?post_type=article&p=42731699",
+  "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974"
  ],
  "posts": [
-  {
-   "fp": "asia boost fragile gains look stocks tech",
-   "title": "Asia Stocks Get Tech Boost But Gains Look Fragile",
-   "source": "WSJ",
-   "at": "2026-12-04T20:22:53.557886+00:00"
-  },
-  {
-   "fp": "court execution firing fort halt hasan hood killed nidal people squad supreme",
-   "title": "Supreme Court won\u2019t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
-   "source": "AP",
-   "at": "2026-12-05T02:02:42.067136+00:00"
-  },
-  {
-   "fp": "boss brooklyn building collapse deadly inspectors short union",
-   "title": "NYC was short over 100 inspectors before deadly Brooklyn building collapse, union boss says",
-   "source": "New York Post",
-   "at": "2026-12-05T02:02:43.866089+00:00"
-  },
   {
    "fp": "huang interview know nvidia private recall times",
    "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
@@ -3201,12 +3183,27 @@
    "title": "Sunday shows preview: Congress blows past holiday exit date; Veto override rattles Trump",
    "source": "The Hill",
    "at": "2026-12-20T03:50:54.006361+00:00"
+  },
+  {
+   "fp": "city drones kill remaining residents russian turned ukrainian zone",
+   "title": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents",
+   "source": "AP",
+   "at": "2026-12-20T06:26:08.318644+00:00"
+  },
+  {
+   "fp": "jackson john pitino positive rick sees shooting signs slump",
+   "title": "Rick Pitino sees positive St. John\u2019s signs amid Ian Jackson\u2019s shooting slump",
+   "source": "New York Post",
+   "at": "2026-12-20T06:26:09.943204+00:00"
+  },
+  {
+   "fp": "attack australia cyber department national security",
+   "title": "Australia's department for national security hit by cyber attack",
+   "source": "Sky News",
+   "at": "2026-12-20T06:26:11.572605+00:00"
   }
  ],
  "titles": [
-  "asia boost fragile gains look stocks tech",
-  "court execution firing fort halt hasan hood killed nidal people squad supreme",
-  "boss brooklyn building collapse deadly inspectors short union",
   "huang interview know nvidia private recall times",
   "congress defends grilling huang jensen nvidia trump",
   "2028 calendar follow hampshire incoming primary secretary state",
@@ -3603,6 +3600,9 @@
   "cheating dead exam found results sparked stunning suspicions then",
   "cyberattacks fingerprints offices state unemployment widespread",
   "aios historical journal prices street tech wall",
-  "blows congress date exit holiday override past preview rattles shows sunday trump veto"
+  "blows congress date exit holiday override past preview rattles shows sunday trump veto",
+  "city drones kill remaining residents russian turned ukrainian zone",
+  "jackson john pitino positive rick sees shooting signs slump",
+  "attack australia cyber department national security"
  ]
 }
