@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.bbc.co.uk/news/articles/cqev3v2ygzlvo#0",
-  "https://www.theguardian.com/world/2026/nov/18/us-sanctions-icj-judges-myanmar-genocide-ruling-israel-gaza-court",
-  "CBMitgFBVV95cUxQeVFyOU5ZTWtBVzZob0FxRUQxME5TdllYbHgxNDVsTTZYaDBQMkNnU0x6czdEaUtlemhyQXJWVHk3cURHeWJ5NXRncmtubDZtZnNvTG5ac1E0Vm1YS0o3OWRrRm5GNi1wOEFwallTZmhyaHBqX0Z2MG80S3gzb3ViQnhZTWgxSmlkRHFTa09NNXA5MHhGVzYtQ28yVVRIdzVyZ2RJYTJ4cldqZms3dFg1ekplQUp1QQ",
   "CBMioAFBVV95cUxPLS1aa2RCdVBHNXQxZ29XN0RvNGVxa3AwNHpBODVJRXc0aThWX283QllXWmFfQzNxVUowS2xrUlR5M1BKMjV2LXowanYwVHZUVzZnaUVjMXVWRmdJSU4wR1ExOElxZktDbTNpZVlOeTlaYmUxSTNiNlJXZHJodUpMQTgwT095bnNHVWtfeVFSSnBlU3FxdEYtdGpNdG5tdExq",
   "https://www.washingtonexaminer.com/?p=4807752",
   "https://thehill.com/?p=6227652",
@@ -799,27 +796,12 @@
   "https://nypost.com/?post_type=article&p=42726423",
   "https://nypost.com/?post_type=article&p=42726558",
   "https://nypost.com/?post_type=article&p=42725451",
-  "https://www.bbc.co.uk/news/articles/cwgklldrp8lko#3"
+  "https://www.bbc.co.uk/news/articles/cwgklldrp8lko#3",
+  "CBMipwFBVV95cUxQNW0wYWdHUDlrd3NnV0RqaEdMa2tzM3RkcDhIYXhxVUxLbXRjbmJ1YkFBQ3JWYXJEQ1loclpoR3ZzUHN4M3B6X1NTX3RsQS1zMHJKclFYZjIzdzNRQ3FTS1RBLU9CaElZT0NicVA4S0RlVXd3TzQ4ckV3c1N0OTQzRWhvNVZQcm5jYU5hUTZ0N3Q5UEhmM2VqTnhueC1qTkFEQ2hQOGNrdw",
+  "CBMif0FVX3lxTE5qVHJQTW85QkZBdEVWZU9ZUW9kR2MzLURwLUlOOHo0RUdPTngwOTB0WHB0ZXZiaGV1cWVPdHdrVm1iM0ZkYlRZeGw4V191WWdUR0xlU2xTNEJ6MlJHVXE0LUx1UmowQ0RKN0MxN1B6Q29Ea3RVbnBuUE5raEhFTGM",
+  "https://thehill.com/?p=6292911"
  ],
  "posts": [
-  {
-   "fp": "asks britain broker deal iran peace",
-   "title": "Iran asks Britain to broker US peace deal",
-   "source": "Telegraph",
-   "at": "2026-12-04T20:22:48.076372+00:00"
-  },
-  {
-   "fp": "commerce hearing join lutnick members push senate",
-   "title": "Senate Commerce members push to join Lutnick hearing",
-   "source": "The Hill",
-   "at": "2026-12-04T20:22:49.857481+00:00"
-  },
-  {
-   "fp": "christine davos economic forum head host lagarde picked summit world",
-   "title": "Christine Lagarde picked to head World Economic Forum, host of Davos summit",
-   "source": "Reuters",
-   "at": "2026-12-04T20:22:51.565375+00:00"
-  },
   {
    "fp": "asia boost fragile gains look stocks tech",
    "title": "Asia Stocks Get Tech Boost But Gains Look Fragile",
@@ -3201,12 +3183,27 @@
    "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
    "source": "BBC World",
    "at": "2026-12-20T01:01:27.268894+00:00"
+  },
+  {
+   "fp": "cyberattacks fingerprints offices state unemployment widespread",
+   "title": "Widespread Cyberattacks With AI Fingerprints Hit State Unemployment Offices",
+   "source": "WSJ",
+   "at": "2026-12-20T03:50:50.616630+00:00"
+  },
+  {
+   "fp": "aios historical journal prices street tech wall",
+   "title": "AIOS Tech Inc. Cl A (AIOS) Historical Prices - The Wall Street Journal",
+   "source": "WSJ",
+   "at": "2026-12-20T03:50:52.309148+00:00"
+  },
+  {
+   "fp": "blows congress date exit holiday override past preview rattles shows sunday trump veto",
+   "title": "Sunday shows preview: Congress blows past holiday exit date; Veto override rattles Trump",
+   "source": "The Hill",
+   "at": "2026-12-20T03:50:54.006361+00:00"
   }
  ],
  "titles": [
-  "asks britain broker deal iran peace",
-  "commerce hearing join lutnick members push senate",
-  "christine davos economic forum head host lagarde picked summit world",
   "asia boost fragile gains look stocks tech",
   "court execution firing fort halt hasan hood killed nidal people squad supreme",
   "boss brooklyn building collapse deadly inspectors short union",
@@ -3603,6 +3600,9 @@
   "coast dead humpback island long shocking sighting washes whale",
   "behind blasts deadly explosives factory intelligence russian serbian spies",
   "attack beaten brutally good heartthrob identified random rushed samaritan tourist weho",
-  "cheating dead exam found results sparked stunning suspicions then"
+  "cheating dead exam found results sparked stunning suspicions then",
+  "cyberattacks fingerprints offices state unemployment widespread",
+  "aios historical journal prices street tech wall",
+  "blows congress date exit holiday override past preview rattles shows sunday trump veto"
  ]
 }
