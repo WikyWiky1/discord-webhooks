@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://www.theguardian.com/us-news/2026/nov/19/british-woman-florida-murder-case-sonia-exelby",
-  "https://www.theguardian.com/science/2026/nov/19/potatoes-moon-base-nasa",
   "https://www.washingtonexaminer.com/?p=4807965",
   "CBMioAFBVV95cUxOVGRaS0psc00yb1MySC1qZTVTdjhELU1HdmxSSmdhWE52YWM4b0hmVzMzYlFlYmVUZTl3d19OVzk5UFl4YkRMek82NEZLbFJIeWtpSnEwMExFVlYtazRuQ0liTjg2ZFFHX0ZFbUlEbnV5UU5OVFNiNEVYOC02bzBJdzBPREp4ek1VYXA3V01Oa0h4TFF5TFlzQVdhR3ZwTTVy",
   "https://thehill.com/?p=6230965",
@@ -799,21 +797,11 @@
   "CBMiygFBVV95cUxPQ1V4WmhpVFJHRzJVVTRweGNnZUJ0RVBFYS0yVGNpSHprcVRNbVZoQ3hPZmRfWEx5YmV0eG5tejNyU0syUkJPcW5pUTgyUlJqWUYwdVNER0k3RW11QVZ5QVJkN2lUOU53bEhVSFAtVlNVQzBaaDgwTlhvT2gxRTc3U3RObm44SjdLVUgxWXprdjk0dWJpRDlLcHVJSlpNZ2U3X0JGbFhYcDg2VVVjdzZrRHNGbVdteVp4WEtDcVpyN2VsQWZteW1CV2NB",
   "https://nypost.com/?post_type=article&p=42738409",
   "CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ",
-  "CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ"
+  "CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ",
+  "https://nypost.com/?post_type=article&p=42739440",
+  "https://thehill.com/?p=6293531"
  ],
  "posts": [
-  {
-   "fp": "california crops deadly disease outbreak potential revealed scale targets treasured",
-   "title": "Deadly disease targets treasured California crops as scale of potential outbreak revealed",
-   "source": "New York Post",
-   "at": "2026-12-06T00:58:45.218108+00:00"
-  },
-  {
-   "fp": "carville james lunatic predicts resignation slams strategist trump unhinged",
-   "title": "Trump slams James Carville after \u2018unhinged lunatic\u2019 Dem strategist predicts his resignation",
-   "source": "New York Post",
-   "at": "2026-12-06T00:58:46.952445+00:00"
-  },
   {
    "fp": "beach california cliff collapses onto pedestrian suddenly terror walkway",
    "title": "California beach terror as cliff suddenly collapses onto pedestrian walkway",
@@ -3201,11 +3189,21 @@
    "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
    "source": "Reuters",
    "at": "2026-12-20T20:42:29.433924+00:00"
+  },
+  {
+   "fp": "bans gallego having pols randy rule senate staffers",
+   "title": "Senate\u2019s new rule bans randy pols from having sex with staffers: \u2018Gallego rule\u2019",
+   "source": "New York Post",
+   "at": "2026-12-20T21:09:57.019886+00:00"
+  },
+  {
+   "fp": "banking gave lutnick scott senate testimony truth unsure whole",
+   "title": "Scott says he's unsure Lutnick gave 'the whole truth' in Senate Banking testimony",
+   "source": "The Hill",
+   "at": "2026-12-20T21:09:58.893784+00:00"
   }
  ],
  "titles": [
-  "california crops deadly disease outbreak potential revealed scale targets treasured",
-  "carville james lunatic predicts resignation slams strategist trump unhinged",
   "beach california cliff collapses onto pedestrian suddenly terror walkway",
   "attack coast found human missing remains search shark south surfer suspected",
   "decent spoil stocks surprisingly year",
@@ -3603,6 +3601,8 @@
   "affair crime deadly netflix pamela review revisits smart sordid story",
   "bill breaking bullets defense fails pass running senate streak year",
   "attacks bridge crimea drones kerch kills kyiv missiles russia ukraine",
-  "anti beirut government hezbollah killed largest rally stages"
+  "anti beirut government hezbollah killed largest rally stages",
+  "bans gallego having pols randy rule senate staffers",
+  "banking gave lutnick scott senate testimony truth unsure whole"
  ]
 }
