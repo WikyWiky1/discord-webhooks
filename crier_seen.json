@@ -1,11 +1,5 @@
 {
  "ids": [
-  "https://thehill.com/?p=6230965",
-  "https://nypost.com/?post_type=article&p=41977340",
-  "CBMiowFBVV95cUxQV2lFRzhLTFFzUDAyQlFERWhQTjQwbzExSnlMaEVMYnhnOEdTRm9yNTJxWWgwRjluUHkxZVFWUnJYTXVOaVhoRGtGRE5PRXhiRF9WX3RtVVJGTkVIV3BLRDZPWVJQUFN0RjY3UXBpUktQSlNHQzlmS1N5Q0lCQkpLSjU4c29PQTM3bXI1cDlzSjAwTG95Vkt1Sk90NGlid0ptUG1v",
-  "CBMizwFBVV95cUxPMlRBdU1MbG9haFIzV3RrZEx0YkN0R0FvdEtnaWVrdWV1Q0FRUFRiVTdQalV4d3p2UDVrUWFHZUZsMV9QMGtTM2VnUHUtSzhtZXlRXzhFbEdocGExeXhKRXZZbU91NjNSNVlVNklWQS1pcGlzeDdSOWxJaWFPQ1hMT1c0a2pyU01jU0pfUzR0WXByakIyYU01eVNJaTFURWZaeVFTYnBLV3lrMmpGWi1peUVOUnlTeldYcGgzeVU1WjhwSXFmQThNMW43RV9VVXM",
-  "CBMilwFBVV95cUxOUFBtSTFsdTBzdnM2dzloZXROSmMtM0IwWkVOYVpCQzFlMlo1UHZYT3p6WmpMcTJVYWRycHN6bDBPS0Iwa2lNWkNoQUNUMlplUk5VMWJCYmN5SjZNc3FlemRDakZsQjFxMm9iV3ZYYjdTTndrb21SQ2dvcHhzSEpHNHhtNjNWajNTajNqY05tSXEySHJBc3k0",
-  "https://www.theguardian.com/us-news/2026/nov/19/record-executions-florida-texas",
   "CBMitgFBVV95cUxPQlpEemZGMG1ZOWZGZ1R2UFFrM0ZwcmQ0dnRrSkVsZlRhYm1Pd3FKVktodU5DYXFTb0w0d21HV0JMZHI1RUVCdktndGhVd2lzSzBNcDN4QXNzcjQ0Ung4cDdfUzJaNEtkeWFGeVJyTmNOR0c3Q3Z1ODV4c1YzXzljVnk5MlJhcy1WWGp4OXI3SFNlMG5xbW05U2txQmNvdmlYbW1EWGF6NjM3d2QyMGE3eEFJbDJ3dw",
   "https://www.theguardian.com/australia-news/2026/nov/19/mark-speakman-resigns-and-says-liberals-face-existential-threat-as-nsw-exodus-continues",
   "CBMiwAFBVV95cUxNVW1XVDJYZ3lvNndWZTU2TXBhRElmUlhGRjdvQTF4ZHNDMXlyUDFTUVpEVjI1YUFtLTdKbzAwSkF6S0UzaFk4QkVzMlJmTDVZVWJjSUFvRVMzY3VDYjVqb0ktc0VNSXVFX2VMSGo2bzR1VGQzNzBRVUtWN3VVRjB3eHByTFk5b1B6eGcxUXYwblpZTV9BVVVPQ0doRGJxWWFiMmVZMDk4NW5MMElldW5fcEY1V3FwYmhXUDJRU3FVaFM",
@@ -799,45 +793,15 @@
   "https://nypost.com/?post_type=article&p=42739440",
   "https://thehill.com/?p=6293531",
   "CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM",
-  "https://www.foxnews.com/world/deadly-car-explosion-near-tehran-sparks-assassination-claims-iran-issues-defiant-warning"
+  "https://www.foxnews.com/world/deadly-car-explosion-near-tehran-sparks-assassination-claims-iran-issues-defiant-warning",
+  "CBMingFBVV95cUxPLVNiMmRETlAtcklONm1IaXRnOE5tRFJmMnpKSUl2dmhIZjlsQ1RsaHNhdXNYbnFwSnRuZlpTeGRleE9Ud3FQUXVFempnNE5wcTR4ZTRRUklLY2h5X2lOT3hDNEJtejBQOWpiVW93dTNjS19pdVE2MFZTTThldm1LbERTOWlWZUZDeUhUQ1EtcV9ncVFpeTBxTUtXU0wtUQ",
+  "CBMisgFBVV95cUxNTEVTZWRlTVRnemJXSFVvOW1NdFl3dF9iMzgzU0lJeV9IUExrek1ucGMzU3dFLVZUWWtPdzU1TDVUdmp4QjNhOHNnTDdFM3Q3X2JSWjJOclRlMzNfbUtQSVJXMmdfRnNiV01hbHE3NmwzYmZENURuU0NYNmdvNElicnFObUlCNHVnLXFIN3h4cTA0UzNzLUljMGJubzZTNXo3NVNkaVVSSDVHNmcyaWVhRUt3",
+  "CBMid0FVX3lxTE8tbXB0V3FYZHVMcUFyYnZQdXQyUy1WdnNFbEZoQjdGSmVSMUNDNC1ULTJUMVF1eEJSanNOTmpKdVEtVzV0WFp1RnB6YzFtaVJaWHNKS1czUm1ZRVI3ckh1dnJObVdvWThSZ2FaNXhUb3ZxTXkzRGhR",
+  "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+  "CBMisAFBVV95cUxNOFctd2NqWUh5Ry0tQlZvNTJoVHhEVW5DUVYxRi02QWlpYURGZTltd01tSFpyWl9DRU1vMGNMY01sMXlzUWlhWU9MR0JTWVF4cDI1RHB2eXdtUHlUc0xKc05HRlRUVUx0YTJ3ZnJEY1hNWU45ek9xSGd3ZEFPYURLYlhDdnU0ZnljXzl3b25jOVU4NGgwcDNIdzBGNXE4dE1Rc20xbGhLZ0RqbkZZU2Nvcw",
+  "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
  ],
  "posts": [
-  {
-   "fp": "decent spoil stocks surprisingly year",
-   "title": "The Fed Could Spoil a Surprisingly Decent Year for Stocks",
-   "source": "WSJ",
-   "at": "2026-12-06T02:05:09.102446+00:00"
-  },
-  {
-   "fp": "2028 albanese contest disquiet election federal labor victorian vows wipeout",
-   "title": "Albanese vows to contest 2028 federal election amid Labor disquiet over Victorian wipeout",
-   "source": "Guardian World",
-   "at": "2026-12-06T02:05:10.826656+00:00"
-  },
-  {
-   "fp": "2026 archive december journal news street wall",
-   "title": "The Wall Street Journal's News Archive for December 6, 2026 - WSJ.com",
-   "source": "WSJ",
-   "at": "2026-12-06T02:05:12.547527+00:00"
-  },
-  {
-   "fp": "boosted chief election lies russian warns weaponised year",
-   "title": "MI6 chief warns of weaponised Russian lies boosted by AI during key election year",
-   "source": "Sky News",
-   "at": "2026-12-06T02:05:14.243138+00:00"
-  },
-  {
-   "fp": "congress continues deadline down faces funding huang preview saga shows sunday",
-   "title": "Sunday shows preview: Huang saga continues as Congress faces down funding deadline",
-   "source": "The Hill",
-   "at": "2026-12-06T02:05:15.928718+00:00"
-  },
-  {
-   "fp": "chief gaza hamas killed military overnight strike",
-   "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-   "source": "BBC World",
-   "at": "2026-12-06T08:37:18.943627+00:00"
-  },
   {
    "fp": "attack beach bondi gather honour sydney terror thousands victims",
    "title": "Thousands gather at Sydney\u2019s Bondi beach to honour victims of terror attack",
@@ -3201,15 +3165,45 @@
    "title": "Deadly car explosion near Tehran sparks \u2018assassination\u2019 claims as Iran issues defiant warning",
    "source": "Fox News World",
    "at": "2026-12-21T00:04:10.260696+00:00"
+  },
+  {
+   "fp": "been chip japan oversold related stocks",
+   "title": "Japan Chip-Related Stocks May Have Been Oversold",
+   "source": "WSJ",
+   "at": "2026-12-21T04:13:58.737196+00:00"
+  },
+  {
+   "fp": "marcos nominates philippines president senator sotto veteran vice vicente",
+   "title": "Philippines' Marcos nominates veteran senator Vicente Sotto for vice president",
+   "source": "Reuters World",
+   "at": "2026-12-21T04:14:00.547955+00:00"
+  },
+  {
+   "fp": "btbt digital financials journal street wall",
+   "title": "Bit Digital Inc. (BTBT) Financials - The Wall Street Journal",
+   "source": "WSJ",
+   "at": "2026-12-21T04:14:03.393200+00:00"
+  },
+  {
+   "fp": "australia coalition indigenous people plan protest tear thousands treaty victorian",
+   "title": "Thousands protest against Victorian Coalition\u2019s plan to tear up Australia\u2019s first treaty with Indigenous people",
+   "source": "Guardian World",
+   "at": "2026-12-21T04:14:05.116114+00:00"
+  },
+  {
+   "fp": "democrats departing join pick rejects republicans senate trump",
+   "title": "US Senate rejects Trump's FTC pick as departing Republicans join Democrats",
+   "source": "Reuters",
+   "at": "2026-12-21T04:14:06.900470+00:00"
+  },
+  {
+   "fp": "bill concerns control export nvidia passes senate",
+   "title": "US Senate passes export-control bill amid Nvidia concerns",
+   "source": "Guardian World",
+   "at": "2026-12-21T04:14:08.531194+00:00"
   }
  ],
  "titles": [
-  "decent spoil stocks surprisingly year",
-  "2028 albanese contest disquiet election federal labor victorian vows wipeout",
-  "2026 archive december journal news street wall",
-  "boosted chief election lies russian warns weaponised year",
-  "congress continues deadline down faces funding huang preview saga shows sunday",
-  "chief gaza hamas killed military overnight strike",
   "attack beach bondi gather honour sydney terror thousands victims",
   "allegedly breaking chief confronting custody fatally minnesota police shot suspects",
   "brad growth incoming lander pause street wall wants",
@@ -3603,6 +3597,12 @@
   "bans gallego having pols randy rule senate staffers",
   "banking gave lutnick scott senate testimony truth unsure whole",
   "attack city coalition houthis industrial jazan pier port saudi",
-  "assassination claims deadly defiant explosion iran issues near sparks tehran warning"
+  "assassination claims deadly defiant explosion iran issues near sparks tehran warning",
+  "been chip japan oversold related stocks",
+  "marcos nominates philippines president senator sotto veteran vice vicente",
+  "btbt digital financials journal street wall",
+  "australia coalition indigenous people plan protest tear thousands treaty victorian",
+  "democrats departing join pick rejects republicans senate trump",
+  "bill concerns control export nvidia passes senate"
  ]
 }
