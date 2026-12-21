@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://www.washingtonexaminer.com/?p=4807965",
-  "CBMioAFBVV95cUxOVGRaS0psc00yb1MySC1qZTVTdjhELU1HdmxSSmdhWE52YWM4b0hmVzMzYlFlYmVUZTl3d19OVzk5UFl4YkRMek82NEZLbFJIeWtpSnEwMExFVlYtazRuQ0liTjg2ZFFHX0ZFbUlEbnV5UU5OVFNiNEVYOC02bzBJdzBPREp4ek1VYXA3V01Oa0h4TFF5TFlzQVdhR3ZwTTVy",
   "https://thehill.com/?p=6230965",
   "https://nypost.com/?post_type=article&p=41977340",
   "CBMiowFBVV95cUxQV2lFRzhLTFFzUDAyQlFERWhQTjQwbzExSnlMaEVMYnhnOEdTRm9yNTJxWWgwRjluUHkxZVFWUnJYTXVOaVhoRGtGRE5PRXhiRF9WX3RtVVJGTkVIV3BLRDZPWVJQUFN0RjY3UXBpUktQSlNHQzlmS1N5Q0lCQkpLSjU4c29PQTM3bXI1cDlzSjAwTG95Vkt1Sk90NGlid0ptUG1v",
@@ -799,21 +797,11 @@
   "CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ",
   "CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ",
   "https://nypost.com/?post_type=article&p=42739440",
-  "https://thehill.com/?p=6293531"
+  "https://thehill.com/?p=6293531",
+  "CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM",
+  "https://www.foxnews.com/world/deadly-car-explosion-near-tehran-sparks-assassination-claims-iran-issues-defiant-warning"
  ],
  "posts": [
-  {
-   "fp": "beach california cliff collapses onto pedestrian suddenly terror walkway",
-   "title": "California beach terror as cliff suddenly collapses onto pedestrian walkway",
-   "source": "New York Post",
-   "at": "2026-12-06T00:58:48.817989+00:00"
-  },
-  {
-   "fp": "attack coast found human missing remains search shark south surfer suspected",
-   "title": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
-   "source": "Guardian World",
-   "at": "2026-12-06T00:58:50.512352+00:00"
-  },
   {
    "fp": "decent spoil stocks surprisingly year",
    "title": "The Fed Could Spoil a Surprisingly Decent Year for Stocks",
@@ -3201,11 +3189,21 @@
    "title": "Scott says he's unsure Lutnick gave 'the whole truth' in Senate Banking testimony",
    "source": "The Hill",
    "at": "2026-12-20T21:09:58.893784+00:00"
+  },
+  {
+   "fp": "attack city coalition houthis industrial jazan pier port saudi",
+   "title": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port",
+   "source": "Reuters World",
+   "at": "2026-12-21T00:04:08.555276+00:00"
+  },
+  {
+   "fp": "assassination claims deadly defiant explosion iran issues near sparks tehran warning",
+   "title": "Deadly car explosion near Tehran sparks \u2018assassination\u2019 claims as Iran issues defiant warning",
+   "source": "Fox News World",
+   "at": "2026-12-21T00:04:10.260696+00:00"
   }
  ],
  "titles": [
-  "beach california cliff collapses onto pedestrian suddenly terror walkway",
-  "attack coast found human missing remains search shark south surfer suspected",
   "decent spoil stocks surprisingly year",
   "2028 albanese contest disquiet election federal labor victorian vows wipeout",
   "2026 archive december journal news street wall",
@@ -3603,6 +3601,8 @@
   "attacks bridge crimea drones kerch kills kyiv missiles russia ukraine",
   "anti beirut government hezbollah killed largest rally stages",
   "bans gallego having pols randy rule senate staffers",
-  "banking gave lutnick scott senate testimony truth unsure whole"
+  "banking gave lutnick scott senate testimony truth unsure whole",
+  "attack city coalition houthis industrial jazan pier port saudi",
+  "assassination claims deadly defiant explosion iran issues near sparks tehran warning"
  ]
 }
