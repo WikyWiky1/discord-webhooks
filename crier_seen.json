@@ -1,10 +1,5 @@
 {
  "ids": [
-  "https://www.bbc.co.uk/news/articles/c69vwyjp0339o#0",
-  "https://nypost.com/?post_type=article&p=42007512",
-  "https://nypost.com/?post_type=article&p=42006209",
-  "https://www.foxnews.com/world/senate-foreign-relations-chairman-warns-horrific-trend-christians-killed-ethiopia",
-  "CBMi1AFBVV95cUxPSlFDZ0t2LWZfOElkUERrS0d5RVdaVERpejI2Q2lYdTNIY0RLSHVqQTM2UFJGVVlYNm9veHRzVHYxRmRyVjVCWlJhRnlXQTRpOF9MYVZ2d180X0tZM09sZnVUbzFJalZBbmVmRjJaUkJrbHpJUjI3Y0cwUl9zTlNuSnhsdHByUXNkOVRxV2RwaEkwYzVBeHJRMXdGY3VIdkJGdXZHOEVONmdWVmFOX2hQSkdFT2J1SjZaUXpsTnZ2UmlOUzdEOEhjOWFLX2U3UjBCb2ZjeA",
   "https://nypost.com/?post_type=article&p=42013392",
   "https://www.washingtonexaminer.com/?p=4809915",
   "CBMiYkFVX3lxTE44NG5GcVVHSFJUa0trQTE0UzNVaWFUZ2ZHaVlQTDhWSXVmZkNEcFlWR2hGeGc0ZUtCUmF0a1l3ZVZCUmktQ1d5elZJMV9OS0tjSW1HaVg1SlJCRmt3d2pWRkJB",
@@ -799,39 +794,14 @@
   "https://thehill.com/?p=6294091",
   "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
   "CBMiuAFBVV95cUxQM3RVMEU3NmRmbzdBYmVKQmRHSXp2a0w5dlNvQWc4MG9CNGVEMGZ0Y1JIcWR4dHlEUlp6SGtJZXU3Y1dORU0xQ2hvSDBfYTlMalZDNXNfYzJrM3JRR3JYaG0zczhGMUpWUG1KMVFKUHM3bDgtTGV1T1BoVVZrajd1bFhCNThvOGlKVjhzU2Q0Zm5kSEpOUFlUdk8wSDl0TzdRc3hTc1Z2NHNTbnkwV05fRkthWjRUSW9m",
-  "https://reason.com/?post_type=volokh-post&p=8416552"
+  "https://reason.com/?post_type=volokh-post&p=8416552",
+  "https://nypost.com/?post_type=article&p=42761939",
+  "CBMizgFBVV95cUxOR0lkVmJpcjJpckRhZERVa2Z1QnZjVVFVVWJUSHlXcEZPZ2F4VXFWcnhWeUFyRmZtcGhKUmpxVWpETnU0eklhOXdWdjhabm16QlZ1aTVkM3lTNi0tWXpaek01bTJfWEZUYkprNWhtM0ZSVkc2YTJGQTFPUFlmeFlIMjhPMnpldUFxZVIyU1FWQUNaM082bmlRV2d0dFJCM3AwT0hiWmFJV0I4TDViRF9ZNklfSTRPalM3NkJIQ3p1TFN4VEJoU3d4VUtyMVlYQQ",
+  "https://www.theguardian.com/us-news/2026/dec/21/payton-gendron-hate-crime-buffalo-shooting",
+  "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq",
+  "https://www.theguardian.com/us-news/2026/dec/21/nj-stafford-shooting-death-toll"
  ],
  "posts": [
-  {
-   "fp": "across arkansas city damages dangerous pushes south storm system tornado",
-   "title": "Tornado damages Arkansas city as dangerous storm system pushes across South",
-   "source": "AP",
-   "at": "2026-12-06T17:26:49.858290+00:00"
-  },
-  {
-   "fp": "chief gaza hamas israeli kills military others strike three",
-   "title": "Israeli strike kills Hamas military chief and three others in Gaza",
-   "source": "Washington Examiner",
-   "at": "2026-12-06T17:26:51.602674+00:00"
-  },
-  {
-   "fp": "boss huge london payday shows snubbed",
-   "title": "Arm boss\u2019s huge payday shows why it snubbed London",
-   "source": "Telegraph",
-   "at": "2026-12-06T19:07:22.566128+00:00"
-  },
-  {
-   "fp": "activist bases defeat parties primary problems",
-   "title": "Primary problems: How the parties\u2019 activist bases set them up for defeat",
-   "source": "Washington Examiner",
-   "at": "2026-12-06T19:55:49.725002+00:00"
-  },
-  {
-   "fp": "election gambian president term third tight wins",
-   "title": "Gambian president wins third term in tight election",
-   "source": "BBC World",
-   "at": "2026-12-06T19:55:51.493893+00:00"
-  },
   {
    "fp": "2026 congress editor huang jensen letters testifies",
    "title": "Jensen Huang testifies before Congress: Letters to the Editor \u2014 Dec. 7, 2026",
@@ -3201,14 +3171,39 @@
    "title": "Imposing A Laptop Ban For The First Time",
    "source": "Reason",
    "at": "2026-12-21T20:07:40.521593+00:00"
+  },
+  {
+   "fp": "bicknell boston coach college dead football former jack",
+   "title": "Former Boston College football coach Jack Bicknell dead at 88",
+   "source": "New York Post",
+   "at": "2026-12-21T21:55:54.705799+00:00"
+  },
+  {
+   "fp": "2020 beirut blast deadly former indicts judge lebanese officials port",
+   "title": "Lebanese judge indicts former officials over deadly 2020 Beirut port blast",
+   "source": "Reuters",
+   "at": "2026-12-21T21:55:56.483556+00:00"
+  },
+  {
+   "fp": "buffalo convicted crimes grocery hate killed people racial store",
+   "title": "Man who killed 10 people at Buffalo grocery store convicted of racial hate crimes",
+   "source": "Guardian World",
+   "at": "2026-12-21T21:55:58.717251+00:00"
+  },
+  {
+   "fp": "baghdad basra drone highway iranians iraq killed southern strike suspected three",
+   "title": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
+   "source": "Fox News World",
+   "at": "2026-12-21T21:56:00.459952+00:00"
+  },
+  {
+   "fp": "death dies four grandmother hospital jersey rises shooting toll",
+   "title": "New Jersey shooting death toll rises to four after grandmother dies in hospital",
+   "source": "Guardian World",
+   "at": "2026-12-21T21:56:02.939822+00:00"
   }
  ],
  "titles": [
-  "across arkansas city damages dangerous pushes south storm system tornado",
-  "chief gaza hamas israeli kills military others strike three",
-  "boss huge london payday shows snubbed",
-  "activist bases defeat parties primary problems",
-  "election gambian president term third tight wins",
   "2026 congress editor huang jensen letters testifies",
   "2028 announces full read retirement schumer senate",
   "between congress education higher partnership renew",
@@ -3603,6 +3598,11 @@
   "college congress does here legislation passed reshaping sports",
   "congress israel last priorities protests tackles turn violent",
   "anthropic driven fall index nasdaq poised support test",
-  "imposing laptop time"
+  "imposing laptop time",
+  "bicknell boston coach college dead football former jack",
+  "2020 beirut blast deadly former indicts judge lebanese officials port",
+  "buffalo convicted crimes grocery hate killed people racial store",
+  "baghdad basra drone highway iranians iraq killed southern strike suspected three",
+  "death dies four grandmother hospital jersey rises shooting toll"
  ]
 }
