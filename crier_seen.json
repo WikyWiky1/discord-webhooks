@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.npr.org/2026/11/20/g-s1-154576/uk-eu-summit",
   "https://www.bbc.co.uk/news/articles/c69vwyjp0339o#0",
   "https://nypost.com/?post_type=article&p=42007512",
   "https://nypost.com/?post_type=article&p=42006209",
@@ -799,15 +798,10 @@
   "CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc",
   "https://thehill.com/?p=6294091",
   "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
-  "CBMiuAFBVV95cUxQM3RVMEU3NmRmbzdBYmVKQmRHSXp2a0w5dlNvQWc4MG9CNGVEMGZ0Y1JIcWR4dHlEUlp6SGtJZXU3Y1dORU0xQ2hvSDBfYTlMalZDNXNfYzJrM3JRR3JYaG0zczhGMUpWUG1KMVFKUHM3bDgtTGV1T1BoVVZrajd1bFhCNThvOGlKVjhzU2Q0Zm5kSEpOUFlUdk8wSDl0TzdRc3hTc1Z2NHNTbnkwV05fRkthWjRUSW9m"
+  "CBMiuAFBVV95cUxQM3RVMEU3NmRmbzdBYmVKQmRHSXp2a0w5dlNvQWc4MG9CNGVEMGZ0Y1JIcWR4dHlEUlp6SGtJZXU3Y1dORU0xQ2hvSDBfYTlMalZDNXNfYzJrM3JRR3JYaG0zczhGMUpWUG1KMVFKUHM3bDgtTGV1T1BoVVZrajd1bFhCNThvOGlKVjhzU2Q0Zm5kSEpOUFlUdk8wSDl0TzdRc3hTc1Z2NHNTbnkwV05fRkthWjRUSW9m",
+  "https://reason.com/?post_type=volokh-post&p=8416552"
  ],
  "posts": [
-  {
-   "fp": "building collapses east indonesia java market",
-   "title": "2 die after a market building collapses in Indonesia\u2019s East Java",
-   "source": "AP",
-   "at": "2026-12-06T17:26:48.052203+00:00"
-  },
   {
    "fp": "across arkansas city damages dangerous pushes south storm system tornado",
    "title": "Tornado damages Arkansas city as dangerous storm system pushes across South",
@@ -3201,10 +3195,15 @@
    "title": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
    "source": "Reuters",
    "at": "2026-12-21T14:23:27.270792+00:00"
+  },
+  {
+   "fp": "imposing laptop time",
+   "title": "Imposing A Laptop Ban For The First Time",
+   "source": "Reason",
+   "at": "2026-12-21T20:07:40.521593+00:00"
   }
  ],
  "titles": [
-  "building collapses east indonesia java market",
   "across arkansas city damages dangerous pushes south storm system tornado",
   "chief gaza hamas israeli kills military others strike three",
   "boss huge london payday shows snubbed",
@@ -3603,6 +3602,7 @@
   "fuel higher hopes megacaps open rally stocks wall year",
   "college congress does here legislation passed reshaping sports",
   "congress israel last priorities protests tackles turn violent",
-  "anthropic driven fall index nasdaq poised support test"
+  "anthropic driven fall index nasdaq poised support test",
+  "imposing laptop time"
  ]
 }
