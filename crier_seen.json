@@ -1,11 +1,5 @@
 {
  "ids": [
-  "https://nypost.com/?post_type=article&p=42013392",
-  "https://www.washingtonexaminer.com/?p=4809915",
-  "CBMiYkFVX3lxTE44NG5GcVVHSFJUa0trQTE0UzNVaWFUZ2ZHaVlQTDhWSXVmZkNEcFlWR2hGeGc0ZUtCUmF0a1l3ZVZCUmktQ1d5elZJMV9OS0tjSW1HaVg1SlJCRmt3d2pWRkJB",
-  "CBMivAFBVV95cUxOY0VmbDFSZy1pMm1jZlE3SG1PMDdjcHdmZnp3WWFQbTBSSHBndDktSEhpRFB4MkRYZUhTQXFhNm9YY0pwNlczMkxtOF9ZMVA2R1VHN2k1MmE3VkN6d292amFiX1JKUUxVcmN4NmxFTGYwbkhlakpkeTZ4eE5yRkxxTTlubE9PUU1jWmtrZVF6RjhiMWhhYmp2Q29Ucy1aMm13T0F0WTMwSGRBZWdQV3pyRjlZRm9pUEVnV0EzQQ",
-  "CBMiswFBVV95cUxQVGl6dU85bExfQlhuODY0Rkh6a3M2UVhRTlV1QmRsclI5ZHpRbWo5M3JIbUdydkRzOFNrZkZ6RDBIMHJVNGhqeklnRl9UVVAzRFpFUUk0OTVDVnU3RVh2VjdWZ2ktMUhMNmZZMUZkVDE5RFAtTjJ4UEZjUDlKZWd4YlhSaFBoYXdnYVI1ajFaRkdnTkpyMExkU0U4YjBHMTNSblZkRWt6aUVtTGJ5UWU1RVdrNA",
-  "https://thehill.com/?p=6233321",
   "https://nypost.com/?post_type=article&p=42019937",
   "https://www.washingtonexaminer.com/?p=4809943",
   "https://www.bbc.co.uk/news/articles/cmde1lj4yjxno#0",
@@ -799,45 +793,15 @@
   "CBMizgFBVV95cUxOR0lkVmJpcjJpckRhZERVa2Z1QnZjVVFVVWJUSHlXcEZPZ2F4VXFWcnhWeUFyRmZtcGhKUmpxVWpETnU0eklhOXdWdjhabm16QlZ1aTVkM3lTNi0tWXpaek01bTJfWEZUYkprNWhtM0ZSVkc2YTJGQTFPUFlmeFlIMjhPMnpldUFxZVIyU1FWQUNaM082bmlRV2d0dFJCM3AwT0hiWmFJV0I4TDViRF9ZNklfSTRPalM3NkJIQ3p1TFN4VEJoU3d4VUtyMVlYQQ",
   "https://www.theguardian.com/us-news/2026/dec/21/payton-gendron-hate-crime-buffalo-shooting",
   "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq",
-  "https://www.theguardian.com/us-news/2026/dec/21/nj-stafford-shooting-death-toll"
+  "https://www.theguardian.com/us-news/2026/dec/21/nj-stafford-shooting-death-toll",
+  "CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ",
+  "https://thehill.com/?p=6295726",
+  "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+  "CBMixwFBVV95cUxOd0JVWkwtM3FIR01SMUpJUVdEM093bkluUDlZczVhcnZhVEw0eUsyOHRtN2FMTXJ5eDYwSTU2WjZaMjRYNGtJTE0xTlhEWU1ESXcwVGZqMDY5YmFxS1dsUkxjMjZIYUhhQmdrQXp4anNnQURfUXJxcDlSdWVaVUJ4ZGo0TGl6aDNkbWdyNmxVQkRPTGJCVjJZaUdNclVod1hveFdsWTlBem9jUG9rWjJ1b2tHWEkza3cxUHh0Qnl2anFhUXc0YkNJ",
+  "CBMilAFBVV95cUxNR1UzVUJpU1RXdUlna2hyb2lxdUcxNGFLRzhPUV9WcEZ0Qzk4LWNaZ1M4UndXNzc3MjFydXRSczhYdlNEb3NMS0RWaV9xZWphbTVwUkVEYkgtNDJUclBMdDhjNWZFUG82dGp6T1gtYlpWcW4xdG1fck1qWHBqLUxLSXYxeHRLbXJ0cG9wb1NPMDkwb1Fu",
+  "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o#0"
  ],
  "posts": [
-  {
-   "fp": "2026 congress editor huang jensen letters testifies",
-   "title": "Jensen Huang testifies before Congress: Letters to the Editor \u2014 Dec. 7, 2026",
-   "source": "New York Post",
-   "at": "2026-12-06T19:55:53.297052+00:00"
-  },
-  {
-   "fp": "2028 announces full read retirement schumer senate",
-   "title": "READ IN FULL: Schumer announces 2028 Senate retirement",
-   "source": "Washington Examiner",
-   "at": "2026-12-06T19:55:55.008327+00:00"
-  },
-  {
-   "fp": "between congress education higher partnership renew",
-   "title": "How to renew the partnership between Congress and higher education",
-   "source": "The Hill",
-   "at": "2026-12-06T19:55:56.757614+00:00"
-  },
-  {
-   "fp": "chase fire grandma grandson himself opens police turning year",
-   "title": "NJ grandson, 25, opens fire on 86-year-old grandma before turning gun on himself after police chase",
-   "source": "New York Post",
-   "at": "2026-12-06T23:37:27.693115+00:00"
-  },
-  {
-   "fp": "alleged boat caribbean drug kills military strike",
-   "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
-   "source": "Guardian World",
-   "at": "2026-12-06T23:37:29.442587+00:00"
-  },
-  {
-   "fp": "commander gaza hamas israel killed strike",
-   "title": "Israel says it killed Hamas commander in Gaza strike",
-   "source": "The Hill",
-   "at": "2026-12-06T23:37:31.194278+00:00"
-  },
   {
    "fp": "chip gains lead nikkei rises stocks",
    "title": "Nikkei Rises 1.0%; Chip Stocks Lead Gains",
@@ -3201,15 +3165,45 @@
    "title": "New Jersey shooting death toll rises to four after grandmother dies in hospital",
    "source": "Guardian World",
    "at": "2026-12-21T21:56:02.939822+00:00"
+  },
+  {
+   "fp": "approves chips control export house legislation sends trump",
+   "title": "US House approves chips export-control legislation, sends to Trump",
+   "source": "Reuters",
+   "at": "2026-12-21T22:23:45.363434+00:00"
+  },
+  {
+   "fp": "bills chip desk house passes sending trump",
+   "title": "House passes chip bills, sending to Trump\u2019s desk",
+   "source": "The Hill",
+   "at": "2026-12-21T22:23:47.180926+00:00"
+  },
+  {
+   "fp": "advanced bill chips controls export house live nvidia passes scandal tighten unanimously",
+   "title": "House unanimously passes bill to tighten export controls on advanced AI chips amid Nvidia scandal \u2013 live",
+   "source": "Guardian World",
+   "at": "2026-12-21T22:23:48.959862+00:00"
+  },
+  {
+   "fp": "full launches recovery rocket spacex starship",
+   "title": "SpaceX launches Starship in bid for first full rocket recovery",
+   "source": "Reuters",
+   "at": "2026-12-21T22:23:50.677767+00:00"
+  },
+  {
+   "fp": "another gain longest october roll since stocks streak street wall winning",
+   "title": "US stocks roll to another gain and Wall Street\u2019s longest winning streak since October",
+   "source": "AP",
+   "at": "2026-12-21T22:23:52.601474+00:00"
+  },
+  {
+   "fp": "chip congress export nvidia passes restrictions scandal wake",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "source": "BBC World",
+   "at": "2026-12-21T22:23:54.363098+00:00"
   }
  ],
  "titles": [
-  "2026 congress editor huang jensen letters testifies",
-  "2028 announces full read retirement schumer senate",
-  "between congress education higher partnership renew",
-  "chase fire grandma grandson himself opens police turning year",
-  "alleged boat caribbean drug kills military strike",
-  "commander gaza hamas israel killed strike",
   "chip gains lead nikkei rises stocks",
   "endless step stocks toward trade",
   "about beginning nasdaq nyse only open overnight",
@@ -3603,6 +3597,12 @@
   "2020 beirut blast deadly former indicts judge lebanese officials port",
   "buffalo convicted crimes grocery hate killed people racial store",
   "baghdad basra drone highway iranians iraq killed southern strike suspected three",
-  "death dies four grandmother hospital jersey rises shooting toll"
+  "death dies four grandmother hospital jersey rises shooting toll",
+  "approves chips control export house legislation sends trump",
+  "bills chip desk house passes sending trump",
+  "advanced bill chips controls export house live nvidia passes scandal tighten unanimously",
+  "full launches recovery rocket spacex starship",
+  "another gain longest october roll since stocks streak street wall winning",
+  "chip congress export nvidia passes restrictions scandal wake"
  ]
 }
