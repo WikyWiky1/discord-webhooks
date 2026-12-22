@@ -1,9 +1,5 @@
 {
  "ids": [
-  "https://www.theguardian.com/us-news/2026/nov/21/vance-trump-iran-nuclear-weapon",
-  "CBMiQ0FVX3lxTE1PRFY2SmRjOGtzcEdoNlUzaU5aR2c4MnhydnlTTm9ZR3lOaEFNbzVhZGd3Zmh2S0IySTVERXRBX3pfTjA",
-  "CBMixAFBVV95cUxNcGJaYVIzb00tWkFac2pEaFdTRnVFYWFTRHVZeWtRU1ZuMUZCSXVnOTAyUU9WSHVmWHEtaTdSQlF0eUpoTHBVeXhUYTVseTY0SXZmX2pTVWNDR19fVlhBYlVxZzdHSURLekxjd3daXzZ2V0R5V0xiUXNCQ0ZoRWZHVDNpS0ZHSF9VTEVPVFAzWjI4Q2lzLW5TSElRa3FGTDlGR2xCU3VOTzB4MGtiaFRQOE9kbkxFbEJVYWw5c0dvRjlseG94",
-  "https://thehill.com/?p=6231959",
   "https://www.washingtonexaminer.com/?p=4811197",
   "https://thehill.com/?p=6235181",
   "https://nypost.com/?post_type=article&p=42036459",
@@ -799,33 +795,13 @@
   "https://nypost.com/?post_type=article&p=42780637",
   "https://www.theguardian.com/us-news/2026/dec/22/measles-plan-outbreak-vaccine",
   "CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE",
-  "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece"
+  "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+  "https://nypost.com/?post_type=article&p=42784096",
+  "https://nypost.com/?post_type=article&p=42788288",
+  "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o#1",
+  "https://thehill.com/?p=6297522"
  ],
  "posts": [
-  {
-   "fp": "attack charged chef chinese dies immigrant subway year",
-   "title": "A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged",
-   "source": "AP",
-   "at": "2026-12-08T05:04:58.327554+00:00"
-  },
-  {
-   "fp": "across attack australia cyber down online second shopping shut woolworths zealand",
-   "title": "Woolworths online shopping shut down across Australia and New Zealand after second cyber-attack",
-   "source": "Guardian World",
-   "at": "2026-12-08T05:05:00.175696+00:00"
-  },
-  {
-   "fp": "businessman california crash identified plane victim",
-   "title": "California businessman, 28, identified as victim of plane crash",
-   "source": "New York Post",
-   "at": "2026-12-08T05:05:02.383063+00:00"
-  },
-  {
-   "fp": "athlete ethiopian found frehiwot gesese home killed",
-   "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-   "source": "BBC World",
-   "at": "2026-12-08T16:47:04.351911+00:00"
-  },
   {
    "fp": "children classification deadly popular poses risk serious snack tots triggering",
    "title": "Popular children\u2019s snack poses deadly risk for tots, triggering FDA\u2019s most serious classification",
@@ -3201,13 +3177,33 @@
    "title": "Huge mosaic found at \u2018world\u2019s first university\u2019 where Aristotle taught Alexander the Great",
    "source": "Guardian World",
    "at": "2026-12-22T17:54:08.556304+00:00"
+  },
+  {
+   "fp": "behind bets carl disastrous downfall fortune icahn legend lost street wall",
+   "title": "How Wall Street legend Carl Icahn lost most of his $25B fortune \u2014 and the disastrous bets behind his downfall",
+   "source": "New York Post",
+   "at": "2026-12-22T20:42:22.056350+00:00"
+  },
+  {
+   "fp": "achieves caught earth grail holy landing massive returning spacex spectacularly starship",
+   "title": "SpaceX achieves \u2018Holy Grail\u2019 landing as massive Starship spectacularly caught after returning to Earth",
+   "source": "New York Post",
+   "at": "2026-12-22T20:42:23.786626+00:00"
+  },
+  {
+   "fp": "bill cuts diplomatic johannesburg mayor mission nigerian services unpaid",
+   "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+   "source": "BBC World",
+   "at": "2026-12-22T20:42:25.535337+00:00"
+  },
+  {
+   "fp": "announce democrats house klobuchar morrison picks plans seat senate",
+   "title": "Democrats announce plans to run for Morrison House seat after Klobuchar picks for Senate",
+   "source": "The Hill",
+   "at": "2026-12-22T20:42:27.311582+00:00"
   }
  ],
  "titles": [
-  "attack charged chef chinese dies immigrant subway year",
-  "across attack australia cyber down online second shopping shut woolworths zealand",
-  "businessman california crash identified plane victim",
-  "athlete ethiopian found frehiwot gesese home killed",
   "children classification deadly popular poses risk serious snack tots triggering",
   "didn evidence kill times where york",
   "case memo pentagon read shutdown support threatening ukraine",
@@ -3603,6 +3599,10 @@
   "aaron admission clippers denver gordon kill star unfiltered vows",
   "deadly fails measles outbreak plan prioritize tackle vaccination",
   "attack iran iranians iraq killed unanswered",
-  "alexander aristotle found great huge mosaic taught university where world"
+  "alexander aristotle found great huge mosaic taught university where world",
+  "behind bets carl disastrous downfall fortune icahn legend lost street wall",
+  "achieves caught earth grail holy landing massive returning spacex spectacularly starship",
+  "bill cuts diplomatic johannesburg mayor mission nigerian services unpaid",
+  "announce democrats house klobuchar morrison picks plans seat senate"
  ]
 }
