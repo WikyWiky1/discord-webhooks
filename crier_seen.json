@@ -1,10 +1,5 @@
 {
  "ids": [
-  "https://www.washingtonexaminer.com/?p=4811197",
-  "https://thehill.com/?p=6235181",
-  "https://nypost.com/?post_type=article&p=42036459",
-  "https://www.theguardian.com/australia-news/2026/nov/22/man-found-dead-on-flinders-island-linked-to-shooting-of-police-officer-tasmanian-authorities-say",
-  "https://nypost.com/?post_type=article&p=42036000",
   "CBMiqwFBVV95cUxOa2RiNXlYT1VFSmc3cEJmU0N4QW9Ydk9rX1RBZ3hvakVOYWtIa1ZDdGlhVm8wSUp5MUk2bWg0TFNyc2lvN3VXazhaamp3WTZBOVpqXzBPcnV5OVVGREVtU1FNVDBXb2d2ck5mVmhybmptaUtCMGRJNEt0UGhxU25fM0JWZE5NSUF2NmRxZVlZOGJSaUpncmt6dnFkNEpDdG9ZejlidXU5RnJUdm8",
   "CBMixAFBVV95cUxPRlVOa1hkTkNLZ2tVNTdiR1RIUVJ3ODE5WlMzN1BtaHlzNjlnTmtrVHF5NVhqcjUycmhIb2dtOFRVbFhZaHNybEtWdGJ3X2pXX2FXZHRzNl9OSUEzaUw5VHVfZjZPYVRfRjRaSmRKSHJrS3NCY3A0MndnOXdOaVdPTTJHN3FOZmd0V0dZejExMV9nVjlwbmZDLXRjSHVodzhTN0ZldEZnQTgxc0ppcHJmdjVpeEs5c1hvT1ZxU0c2SFBaTTY2",
   "CBMiqwFBVV95cUxQVGh0bmJObHpuamE0THBab0FlVkplMFE2SmlzWGliRkZad2JIdVg0bkMxVUNPdi1TSDlic2J3R1JoTEtpTXlHVlNTcG5XeVZLRDY0eWpOOVpDYUU3M2hPOHBoSUNlWl9FY0NkOF9oNUgzR2VUdWtnaFlET1UwRnpnYXhmVFA0aHdmX0VXckVkdVJSU2xxNWpMZWlCaFRsWVdvWmJyN3ZscENTZ0E",
@@ -799,39 +794,14 @@
   "https://nypost.com/?post_type=article&p=42784096",
   "https://nypost.com/?post_type=article&p=42788288",
   "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o#1",
-  "https://thehill.com/?p=6297522"
+  "https://thehill.com/?p=6297522",
+  "https://www.washingtonexaminer.com/?p=4842887",
+  "https://www.foxnews.com/world/deadly-blast-serbian-explosives-factory-raises-fears-russian-sabotage",
+  "https://www.bbc.co.uk/news/articles/cre33wvjq8qno#0",
+  "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+  "CBMisgFBVV95cUxORlpjRlZtVHI1cm9MQXhpZnY5OWRGTzVRbnRBVE1UZy1kRHRiMlBzX1NjM001NWg0ZmV3MGt5LTVIWVlPUDBMOWhORWx4VHdTa2x4LUtMMjBXZ1l5THo4OHRnX1Z1UlZKWmFPMVN4R1VTcm1kSGZ3N1VaUWV3bTg4a05zdWV0TEFyYldHV1R6OWIxSVNkb2VzRktDYndkamsydno1b3UtY1A0YXMtelh0SXNB"
  ],
  "posts": [
-  {
-   "fp": "children classification deadly popular poses risk serious snack tots triggering",
-   "title": "Popular children\u2019s snack poses deadly risk for tots, triggering FDA\u2019s most serious classification",
-   "source": "New York Post",
-   "at": "2026-12-08T16:47:06.034581+00:00"
-  },
-  {
-   "fp": "didn evidence kill times where york",
-   "title": "The New York Times says the CIA didn\u2019t kill JFK. Where is the evidence?",
-   "source": "Washington Examiner",
-   "at": "2026-12-08T16:47:07.829125+00:00"
-  },
-  {
-   "fp": "case memo pentagon read shutdown support threatening ukraine",
-   "title": "Read: Pentagon's memo threatening Ukraine support in case of shutdown",
-   "source": "The Hill",
-   "at": "2026-12-08T16:47:09.594106+00:00"
-  },
-  {
-   "fp": "attack backers bitcoin defenses fears powered race shore",
-   "title": "Bitcoin\u2019s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack",
-   "source": "WSJ",
-   "at": "2026-12-08T16:47:11.327695+00:00"
-  },
-  {
-   "fp": "announces climate concerns cost despite eight french macron nuclear reactors",
-   "title": "Macron announces eight more French nuclear reactors despite cost, climate concerns",
-   "source": "Reuters",
-   "at": "2026-12-08T16:47:12.998212+00:00"
-  },
   {
    "fp": "deadline dems funding iran live looms senate shutdown take watch",
    "title": "Watch live: Senate Dems take aim at Iran war funding as shutdown deadline looms",
@@ -3201,14 +3171,39 @@
    "title": "Democrats announce plans to run for Morrison House seat after Klobuchar picks for Senate",
    "source": "The Hill",
    "at": "2026-12-22T20:42:27.311582+00:00"
+  },
+  {
+   "fp": "ambassadorship general move political reopen resigns rift threatens ukrainian",
+   "title": "Ukrainian general resigns from UK ambassadorship in move that threatens to reopen political rift",
+   "source": "Washington Examiner",
+   "at": "2026-12-22T22:24:27.322939+00:00"
+  },
+  {
+   "fp": "blast deadly explosives factory fears raises russian sabotage serbian",
+   "title": "Deadly blast at Serbian explosives factory raises fears of Russian sabotage",
+   "source": "Fox News World",
+   "at": "2026-12-22T22:24:29.047966+00:00"
+  },
+  {
+   "fp": "ahead attacks bridges ceasefire christmas russia step ukraine",
+   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "source": "BBC World",
+   "at": "2026-12-22T22:24:30.712035+00:00"
+  },
+  {
+   "fp": "also attacks killed kyiv least russian zaporizhzhia",
+   "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+   "source": "Guardian World",
+   "at": "2026-12-22T22:24:32.403505+00:00"
+  },
+  {
+   "fp": "apple attack exploited extremely flaw security sophisticated",
+   "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
+   "source": "Reuters",
+   "at": "2026-12-22T22:24:34.084478+00:00"
   }
  ],
  "titles": [
-  "children classification deadly popular poses risk serious snack tots triggering",
-  "didn evidence kill times where york",
-  "case memo pentagon read shutdown support threatening ukraine",
-  "attack backers bitcoin defenses fears powered race shore",
-  "announces climate concerns cost despite eight french macron nuclear reactors",
   "deadline dems funding iran live looms senate shutdown take watch",
   "administration congress countries deports does people third told track trump",
   "alexandria cortez live mamdani ocasio politics sayed senate welcomed",
@@ -3603,6 +3598,11 @@
   "behind bets carl disastrous downfall fortune icahn legend lost street wall",
   "achieves caught earth grail holy landing massive returning spacex spectacularly starship",
   "bill cuts diplomatic johannesburg mayor mission nigerian services unpaid",
-  "announce democrats house klobuchar morrison picks plans seat senate"
+  "announce democrats house klobuchar morrison picks plans seat senate",
+  "ambassadorship general move political reopen resigns rift threatens ukrainian",
+  "blast deadly explosives factory fears raises russian sabotage serbian",
+  "ahead attacks bridges ceasefire christmas russia step ukraine",
+  "also attacks killed kyiv least russian zaporizhzhia",
+  "apple attack exploited extremely flaw security sophisticated"
  ]
 }
