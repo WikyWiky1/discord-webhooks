@@ -1467,6 +1467,15 @@
    "expired": true,
    "posted_at": "2026-12-14T05:29:06+00:00",
    "expired_at": "2026-12-14T23:16:29+00:00"
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.df34f93a95b72405daca793dc1ef5b426aa17869.001.1",
+   "message_id": "1585005979353747627",
+   "event": "Freeze Warning",
+   "area": "Western Clark and Southern Nye County",
+   "expired": false,
+   "posted_at": "2026-12-22T18:47:53+00:00",
+   "expired_at": null
   }
  ]
 }
