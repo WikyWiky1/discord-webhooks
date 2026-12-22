@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://nypost.com/?post_type=article&p=42017034",
-  "https://www.bbc.co.uk/news/articles/cqpv94d10rwpo#3",
   "https://www.washingtonexaminer.com/?p=4810819",
   "CBMigAFBVV95cUxPdHhGRGxWZnRpVHNOZlpoSkZrM2N4S1dnYXJXUE92cHlGejcyY25wQm9RZHhLVjNiQ1V3X0JRQ21xTGktUVMyeWgxSjFZR19vNzRONnZydy1abmdOOGhrd1J6VVlSSDBJQjByMUhHT1hqc0EtRlkzaThyMV95WnpiaQ",
   "https://nypost.com/?post_type=article&p=42025556",
@@ -799,15 +797,11 @@
   "CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw",
   "CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB",
   "CBMilwFBVV95cUxOZ1pCd2ZSOFc5UUlqM24wb093WkoxT0llUWRrcUtsQzFwNGpaclZ6Yklod2hTZzJVcGhWQXdic05jUnR4akEzMXZxTi1kVHh2VFFyUU5tbGY0ZXJkWENsUWpsM3hzNURpc3JrcjhqZnM1U1lELTJwaTJYZFpJeWJMbjNuTTZuLVZkMm5CY0xkeGx6YUZnU2Vr",
-  "CBMiiAFBVV95cUxPTGJwdHZ4SFo1Zk1XSFRyNnR6WlloNGlqUVRoTVNiUkdTbXYwNjdSVGhUa2dlZmxBb2lId2pZazJvX2xQaUt5aVY4a3dXREt6ZUdqU2Z0UGN2X0FpTldzMl9INVZiU0dxZlJWbVMzRnM3NlNKZ0JSTzlNY0dEall4Q1hxS3dvVmx4"
+  "CBMiiAFBVV95cUxPTGJwdHZ4SFo1Zk1XSFRyNnR6WlloNGlqUVRoTVNiUkdTbXYwNjdSVGhUa2dlZmxBb2lId2pZazJvX2xQaUt5aVY4a3dXREt6ZUdqU2Z0UGN2X0FpTldzMl9INVZiU0dxZlJWbVMzRnM3NlNKZ0JSTzlNY0dEall4Q1hxS3dvVmx4",
+  "https://nypost.com/?post_type=article&p=42774000",
+  "CBMisgFBVV95cUxQVVNSeXJXMWdsTjN0TzFoZnR5Mm03b2txME8tc05RLVhia1BSMEF5ZlNuZVZoMC10WndCeHFaZjZvQnJ2OHZZRmRsdUhxN3ZmNTlCelo4RDhCWDI3T3JqNkhOc2xNTU5BV1BqeVIzZkI3dUVzVFd5MHp4M1pJRTdla0hBV0w4S1NIODJvNGhsdGVpcWhrREg3eGtQVzZud01QOEpWd0E1NWhhazNLT3RtSjln"
  ],
  "posts": [
-  {
-   "fp": "dozen injure kill russian strikes ukraine",
-   "title": "Russian strikes kill one, injure over a dozen in Ukraine",
-   "source": "Reuters World",
-   "at": "2026-12-07T04:34:40.995798+00:00"
-  },
   {
    "fp": "bargain breaking builders disaster ensures housing market",
    "title": "Breaking this bargain with NYC builders ensures a housing-market disaster",
@@ -3167,12 +3161,6 @@
    "at": "2026-12-21T22:23:54.363098+00:00"
   },
   {
-   "fp": "edition journal print street wall",
-   "title": "Print Edition | Wall Street Journal",
-   "source": "WSJ",
-   "at": "2026-12-22T05:43:43.981001+00:00"
-  },
-  {
    "fp": "ahead chest election federal members nation next tells",
    "title": "One Nation tells members of $16m war chest ahead of next federal election",
    "source": "Guardian World",
@@ -3201,10 +3189,21 @@
    "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
    "source": "AP",
    "at": "2026-12-22T05:43:52.582288+00:00"
+  },
+  {
+   "fp": "account boebert cameo congress launches lauren resigning",
+   "title": "Lauren Boebert launches Cameo account after resigning from Congress",
+   "source": "New York Post",
+   "at": "2026-12-22T09:54:33.528377+00:00"
+  },
+  {
+   "fp": "assassinations chief hasty iran promises revenge security",
+   "title": "Iran's security chief promises revenge for 'hasty assassinations'",
+   "source": "Reuters",
+   "at": "2026-12-22T09:54:35.436883+00:00"
   }
  ],
  "titles": [
-  "dozen injure kill russian strikes ukraine",
   "bargain breaking builders disaster ensures housing market",
   "arkansas dozens hits injured tornado",
   "call deadlock merger spacex talks tesla valuation",
@@ -3598,11 +3597,12 @@
   "full launches recovery rocket spacex starship",
   "another gain longest october roll since stocks streak street wall winning",
   "chip congress export nvidia passes restrictions scandal wake",
-  "edition journal print street wall",
   "ahead chest election federal members nation next tells",
   "begin children distributing millions musk shares spacex",
   "anthropic autonomy curb improvement safeguards self unveils",
   "blasts booster flight redo returns spacex starship test time",
-  "accounts arrive children millions shares spacex trump"
+  "accounts arrive children millions shares spacex trump",
+  "account boebert cameo congress launches lauren resigning",
+  "assassinations chief hasty iran promises revenge security"
  ]
 }
