@@ -1500,9 +1500,9 @@
    "message_id": "1585139721703788665",
    "event": "Tornado Watch",
    "area": "Barry, MO; Christian, MO; Greene, MO; Lawrence, MO; McDonald, MO; Newton, MO; Stone, MO; Taney, MO",
-   "expired": false,
+   "expired": true,
    "posted_at": "2026-12-23T03:39:20+00:00",
-   "expired_at": null
+   "expired_at": "2026-12-23T10:57:32+00:00"
   }
  ]
 }
