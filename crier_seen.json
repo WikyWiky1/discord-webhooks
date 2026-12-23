@@ -1,11 +1,5 @@
 {
  "ids": [
-  "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo#0",
-  "CBMitgFBVV95cUxNTERSMk14WEFYekl4TFNXSVNPMW0xMUFveUdlRG9aNlE3TWtJNWxoUE5HWG95ZUZGdEE2WTBodGwxUVRiTF9XUnBidDlJcDMzdUhMOTVKV2lrRS0wVGZzUW9RcHNVdURKVmVZYVA4REZ6TzZjTGRBN0xNMjZqZHRDNFhOdmp5V2Z5X3N5dzJpVzFwZ2NDbDZCQXdqZ1FVRllsbUdRSHRudkFBMEhRWFdBdjFRUDA4UQ",
-  "CBMinwFBVV95cUxPMG5BRkNWNzJ4alhTazFUeExrT1RMSjczaE1NOF8yNEVja1ROZ2xBakszdXdjTHZDMzlDY29Qc1ZKYTVHZDFQbFVhazVqYjNLVFVPMVdNM0praFAxem9IUW9JZnRuRU9MdkxBbEJBQklfc250SV9tQWtrV29VeHJrZTZfYlNzODNQU2FsMTg2R092dExYV2ktc1R1RXdQT0k",
-  "https://www.foxnews.com/world/flavio-bolsonaro-claims-judge-ordered-passports-seized-just-7-minutes-after-brazil-election-loss",
-  "https://thehill.com/?p=6235788",
-  "https://www.theguardian.com/australia-news/live/2026/nov/23/anthony-albanese-digital-duty-of-care-labor-greens-coalition-one-nation-angus-taylor-pauline-hanson-penny-wong-ai-ntwnfb",
   "https://www.npr.org/2026/11/22/nx-s1-6050248/what-its-like-at-a-climate-conference-as-talks-collapse",
   "CBMifEFVX3lxTE1DZHh3bzd4M0V5bFczaFBpaC1tMWxsWDlodEVxOXZpWWVSbnJGNnRBVk1hVThhOFhfWmpEbG5pcGlHSUJGMVNGU2RhZUNnVHF2ekdDLUMwUllXV2pJcF95OHhTSjdUZVA0NF9XOGRHeXdTYVhuVUt0RFYtUWg",
   "CBMijgFBVV95cUxQSHU3NmsxWHB4a0x6ZTdpdG9ZWWlqS29GMXowZ3BEQndXZVBuU0tBc1EycDY2blB2SnNhV3pxTHctWDNFajhDWENxRlVzbHBTU193TjZsVVhXQlB3ZTZwQUZNT25KWDM5bWxXTG9FSUtvOW9zZ0wwTFBsTmFGcHZEOWlvN1QzanQtd1hQYzNR",
@@ -799,45 +793,15 @@
   "https://www.washingtonexaminer.com/?p=4843407",
   "https://thehill.com/?p=6299487",
   "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire",
-  "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics"
+  "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+  "CBMiogFBVV95cUxQNUVOZTlBMGwzRHczaTkyTktxMHBaT09nR3pSMi1tUHI0STRRRXFpS3R0UHl6RzJROUtRSUptcDJrb05xSXpHTzFncDZycjFRWEx4NDhqcTJzR1pJWnIySFY0NWJqTk1Rd0htV2Y0a1psZUczVFQ3SERWUHJELVBLVWYxX1o4OUFucUhfREdTVEo2cFBEUG9oX1JQWTBVU1lpbGc",
+  "CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ",
+  "CBMilgFBVV95cUxOd3RydV9EckZIc2dOa0xuTnpNMWszbTRvSWJRdWx3WGZkd09mWnk0SkVqdW5aWVdMdWJ5YlIxMjNwbWg1bkc2dWU4MFdqem0wS09qdnBwZFVPUWM0TXpwVVc5X1gwYzFEak1tSjFZOW16WEl6Wm1lR3hpelBiRmIyc3ZJeTBNWDdVSXMzMGM3R1RtUWVnbEE",
+  "CBMimwFBVV95cUxPeEt3UlVJVExRVFVzTHp1Vi0tZUMtZDNnUm53ZktfRWlNOUwxVTFLTnJjVm1qUWMtNHR2YWJCam85eFg4Y01vdnh5aXUxcGRES2Y1ZnBCZDBzaW9xc2lNTEppaDJRclR6b3JVVldYRzdvREpMSkN2ZmwtN3o2LWVpZEJzN2lZWWtGd1hhVldxZzdkTzVLbFZScm1Iaw",
+  "CBMie0FVX3lxTE5OYUp4d3E4QjlrNnhIVFJnQUYtWjlraTFUWlJIT2JRNm92Y2cxd0hOYk1ReTdqa3ZlNk11NzJOa1BiTkc3Q05xR2V4NndTVUpMME1mV2NueWFXSEZEMS1oc3Ewb3J2cElmSGxBdkNIM1RtenZGWU81QlhZOA",
+  "https://thehill.com/?p=6299497"
  ],
  "posts": [
-  {
-   "fp": "action commission european including kill rapid reveals switch tools trade",
-   "title": "European Commission reveals rapid-action trade war tools including \u2018kill switch\u2019",
-   "source": "Guardian World",
-   "at": "2026-12-09T14:56:37.235138+00:00"
-  },
-  {
-   "fp": "exclusive flags ignored mass openai school shooting",
-   "title": "Exclusive | The Red Flags OpenAI Ignored Before a Mass School Shooting",
-   "source": "WSJ",
-   "at": "2026-12-09T14:56:39.038389+00:00"
-  },
-  {
-   "fp": "approach avert different house pursues senate shutdown tees vote",
-   "title": "US House tees up vote to avert shutdown, but Senate pursues a different approach",
-   "source": "Reuters",
-   "at": "2026-12-09T14:56:40.769443+00:00"
-  },
-  {
-   "fp": "barbecuers queen start stupid very wildfires",
-   "title": "Queen: Barbecuers who start wildfires are \u2018very stupid\u2019",
-   "source": "Telegraph",
-   "at": "2026-12-09T14:56:42.569099+00:00"
-  },
-  {
-   "fp": "chinese counter europe imports kill readies switch",
-   "title": "Europe Readies \u2018Kill Switch\u2019 to Counter Chinese Imports",
-   "source": "WSJ",
-   "at": "2026-12-09T14:56:44.303893+00:00"
-  },
-  {
-   "fp": "comes fight head house leaders live shutdown speak watch",
-   "title": "Watch live: House GOP leaders speak as shutdown fight comes to a head",
-   "source": "The Hill",
-   "at": "2026-12-09T14:56:46.074332+00:00"
-  },
   {
    "fp": "allegedly altercation daughter dead girls mother ohio shoots",
    "title": "Ohio mother allegedly shoots dead two girls in altercation with her daughter",
@@ -3201,15 +3165,45 @@
    "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
    "source": "Guardian World",
    "at": "2026-12-23T17:47:27.834055+00:00"
+  },
+  {
+   "fp": "bill casts chip stocks tick trump uncertainty",
+   "title": "U.S. Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill",
+   "source": "WSJ",
+   "at": "2026-12-23T18:43:06.865789+00:00"
+  },
+  {
+   "fp": "drones extensively spacex starlink ukraine unauthorized used",
+   "title": "SpaceX says Starlink was extensively used by unauthorized drones in Ukraine",
+   "source": "Reuters",
+   "at": "2026-12-23T18:43:08.599018+00:00"
+  },
+  {
+   "fp": "2027 advances election france presidential week",
+   "title": "France advances 2027 presidential election by a week",
+   "source": "Reuters",
+   "at": "2026-12-23T18:43:10.301935+00:00"
+  },
+  {
+   "fp": "drifts full last street trading wall week",
+   "title": "Wall Street drifts in its last full day of trading this week",
+   "source": "AP",
+   "at": "2026-12-23T18:43:12.003888+00:00"
+  },
+  {
+   "fp": "back bounce dollar jumps markets micron stocks strengthens tech",
+   "title": "Tech Stocks Bounce Back as Micron Jumps While Dollar Strengthens on AI | Markets P.M. for Dec. 16",
+   "source": "WSJ",
+   "at": "2026-12-23T18:43:13.713932+00:00"
+  },
+  {
+   "fp": "discussion fight join live next refund tariff trump",
+   "title": "What's next in Trump's tariff refund fight? Join the live discussion",
+   "source": "The Hill",
+   "at": "2026-12-23T18:43:15.550678+00:00"
   }
  ],
  "titles": [
-  "action commission european including kill rapid reveals switch tools trade",
-  "exclusive flags ignored mass openai school shooting",
-  "approach avert different house pursues senate shutdown tees vote",
-  "barbecuers queen start stupid very wildfires",
-  "chinese counter europe imports kill readies switch",
-  "comes fight head house leaders live shutdown speak watch",
   "allegedly altercation daughter dead girls mother ohio shoots",
   "afghanistan agency attack deadly facility mine pakistani strikes",
   "come despite federal hikes interest lifts pressure rate reserve signals trump",
@@ -3603,6 +3597,12 @@
   "colombian fatal fires involved maine motorist officer shooting",
   "calls former impeachment maga star trump",
   "ceasefire civilians holiday hours kill missiles russian ukraine",
-  "botswana continental core plate rewriting tectonics year"
+  "botswana continental core plate rewriting tectonics year",
+  "bill casts chip stocks tick trump uncertainty",
+  "drones extensively spacex starlink ukraine unauthorized used",
+  "2027 advances election france presidential week",
+  "drifts full last street trading wall week",
+  "back bounce dollar jumps markets micron stocks strengthens tech",
+  "discussion fight join live next refund tariff trump"
  ]
 }
