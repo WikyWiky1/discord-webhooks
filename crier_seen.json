@@ -1,9 +1,5 @@
 {
  "ids": [
-  "CBMiZ0FVX3lxTFA4UWJCbDZsTEh3OS1mM3RieVNhQ1FQY282M2M3MnNnRW9qSk9WYzl0SHRNMFZ0X0lQcExKZkpKcnlIOEtNMW9hNFdKR05OWmU4d051ekNubXRIbXRpUXZ5SmlleG5SOVE",
-  "https://nypost.com/?post_type=article&p=42044866",
-  "https://nypost.com/?post_type=article&p=42044612",
-  "https://nypost.com/?post_type=article&p=42044225",
   "CBMiywFBVV95cUxNSHNFQ2hvQUxyR05zYXIyVjczNjE3eEVLWWhMdk1mS01BQV91dy03OU5SSzVzbzlvVk1ManQ2TFhqU2xkRkhZcGthVlZad0E1aVRKU1E5ZWxJTWRQVG5UYmFYYmcxZGJ1TFc1YzE0a2E4XzQ4SGJLNjNlc0otTGhGRnRWTHpmeW1mWnVBLTNhYmFLU3JOUTVfSTliN19fMG9rRWlmeFdKNHFSU1JVTTdnQUNhUlBUWmRSTDVXUUJuUW9fNEV2cjNWdTlPZw",
   "CBMifkFVX3lxTE83eTl2ZlN6aXJPY2U0ZHd6R1JxdEhsN2JBTmJlcUFaVDJCN2F3SmRTTzBkSlk0c3FVVjhIYVdLN1VTWWpVbkFFNU9lQkR1YUpJbXkxVVBhaU9QaXZORzZQR3ZVc2ZzekVaU1J0U3lzdExfOG8xblRxdGEtbVh5QQ",
   "CBMiiwFBVV95cUxPZHFKMHJIajluckJkM3hjLUFzSmtPb2hqNGpYU3dTYW9TM2ZVN3B5NDFyNERXcFMzYTI3UjgxWVZiX21jMlJDNllmNVdpWmtwekw3cmRqYjNjZDFHaHJMR2RJU2hjUzN4WENmaDVzd0ktTGhwcVZZM2M3Q050RnlxQjhkWmJ1bTFiZklj",
@@ -799,33 +795,13 @@
   "CBMitwFBVV95cUxNNXBrcDJBSzhMd1pxSnd2RXItbTlERWNHcWVNTlltc0Z1SU92QllkbGJwTGpta3BOTnoxWmcxNWw2SUVRRnZ4SzFJcVl0d1Z1NGxuc1pWUTQyYm9Nc014Ui1DNTRyS181VWtvWE54RmpNMVNpU0p5S1g1NWV0aDBVSEJsQ2NhaEZZUWRhaUpjODVjbHJIaTR1dEZlRDRSY2hhYnNfakxxQk5ZTlpoOXBHS1FraDJFczA",
   "https://decider.com/2026/12/23/nocturne-ending-explained-is-jurek-dead/",
   "CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ",
-  "CBMingFBVV95cUxNcXFXX3A4ZGtHMmxLc0hhTHU1VVdzY25fN3EtMDVfMGFUajlnZXEtVUE2MEQtblNVUnZ2anFfRnF4ZWVFaVBWMzNrT1ljQlhQU05mem05VEpGdlBlZ2g3SjR4LXF3aEh1VVR4WHJSb0wtenp5akFUWHBoZDV0VFRVRE1qeHhLYUtBRUVXSVh6R1d4c3E5R3d4U1NsdFJLdw"
+  "CBMingFBVV95cUxNcXFXX3A4ZGtHMmxLc0hhTHU1VVdzY25fN3EtMDVfMGFUajlnZXEtVUE2MEQtblNVUnZ2anFfRnF4ZWVFaVBWMzNrT1ljQlhQU05mem05VEpGdlBlZ2g3SjR4LXF3aEh1VVR4WHJSb0wtenp5akFUWHBoZDV0VFRVRE1qeHhLYUtBRUVXSVh6R1d4c3E5R3d4U1NsdFJLdw",
+  "CBMitAFBVV95cUxNeHJPTVF6cFdDbWUyaGVKZUlEVlJidWJ0ZjlMZDRfWHdCZHJqQm1SWkdxUWlYMVNWMndFNkFfRlpVRzQ1cXRvZzIxMlRNNWI0cFBoSG9Kb2RfS2FrWUFVRURqLW5PN1JzVDJoUkJXXzJlVEZVblZNZHlCT3FELVlkWWctcEttQUNSdFJRSERhaFRJTE1QRHZ1bzJsTTNZTVI4QzVqdXFXVmpINWxQRU9MZWd0Zmo",
+  "CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c",
+  "CBMisgFBVV95cUxNUkpRaGYtQ2J4QkJrMjBzVlV3aENfbzV5Q09VVHdkWF9SRmVvTWRNM0xEZWxacXk2OHFxN19KRWJmWlRwM3hPa2pJNjFnR2phMkMtX2MzV2VuRVMwaTBQVVZMMUFDSG1fdW4tYlVOcERJNkRsMmRfTnIxSHJTdGlTUGxBbWxGVHZkLUl4dkRPQklrbDZNWTZkYl8waUJ3dTQwekxPSU9NUVRib3gtcjlFanRR",
+  "CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw"
  ],
  "posts": [
-  {
-   "fp": "attack chef chinese fatal following guard increase national nypd presence subway",
-   "title": "NYPD and National Guard increase subway presence following fatal attack on Chinese chef",
-   "source": "AP",
-   "at": "2026-12-09T02:14:43.993911+00:00"
-  },
-  {
-   "fp": "attack canada chatgpt deadly exchanged messages nearly school shooter",
-   "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
-   "source": "Guardian World",
-   "at": "2026-12-09T02:14:45.685214+00:00"
-  },
-  {
-   "fp": "cybersecurity stocks vulnerabilities",
-   "title": "Cybersecurity Stocks Have Their Own Vulnerabilities",
-   "source": "WSJ",
-   "at": "2026-12-09T03:17:54.901312+00:00"
-  },
-  {
-   "fp": "2028 announces campaign cortez ocasio passing presidential replace schumer senate",
-   "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
-   "source": "AP",
-   "at": "2026-12-09T03:17:58.190613+00:00"
-  },
   {
    "fp": "gavin good news newsom plans presidential senate",
    "title": "AOC\u2019s Senate run is good news for Gavin Newsom\u2019s presidential plans",
@@ -3201,13 +3177,33 @@
    "title": "Afghan officials say new Pakistani airstrikes killed 12 civilians; Pakistan says 19 militants killed",
    "source": "AP",
    "at": "2026-12-23T09:26:05.077028+00:00"
+  },
+  {
+   "fp": "congress epstein files next overrides trump veto",
+   "title": "What\u2019s Next for the Epstein Files After Congress Overrides Trump\u2019s Veto",
+   "source": "WSJ",
+   "at": "2026-12-23T09:37:11.723058+00:00"
+  },
+  {
+   "fp": "bill cause china chip exclusive exports likely restricting trade trump",
+   "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War",
+   "source": "WSJ",
+   "at": "2026-12-23T09:37:13.483621+00:00"
+  },
+  {
+   "fp": "approves congress philippine president sotto vice vicente",
+   "title": "Philippine Congress approves Vicente Sotto as vice president",
+   "source": "Reuters",
+   "at": "2026-12-23T09:37:15.188135+00:00"
+  },
+  {
+   "fp": "chip curbs doubts revive stocks stumble sweeping",
+   "title": "Stocks stumble as sweeping US chip curbs revive AI doubts",
+   "source": "Reuters",
+   "at": "2026-12-23T09:37:16.888164+00:00"
   }
  ],
  "titles": [
-  "attack chef chinese fatal following guard increase national nypd presence subway",
-  "attack canada chatgpt deadly exchanged messages nearly school shooter",
-  "cybersecurity stocks vulnerabilities",
-  "2028 announces campaign cortez ocasio passing presidential replace schumer senate",
   "gavin good news newsom plans presidential senate",
   "adieu bids congress final floor house pelosi speech",
   "address caps congress farewell nearly pelosi years",
@@ -3603,6 +3599,10 @@
   "bank blast central chief deadly munitions pick serbia soskic students wake",
   "dead ending explained nocturne spoiler",
   "ahead attack ballistic ceasefire forces homes infrastructure missiles russian ukraine",
-  "afghan airstrikes civilians killed militants officials pakistan pakistani"
+  "afghan airstrikes civilians killed militants officials pakistan pakistani",
+  "congress epstein files next overrides trump veto",
+  "bill cause china chip exclusive exports likely restricting trade trump",
+  "approves congress philippine president sotto vice vicente",
+  "chip curbs doubts revive stocks stumble sweeping"
  ]
 }
