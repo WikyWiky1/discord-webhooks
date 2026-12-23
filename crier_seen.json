@@ -1,6 +1,5 @@
 {
  "ids": [
-  "CBMiowFBVV95cUxPSV94RVFwcGlsN1pRazZNUHpIT052NWV5Y0ROcXoxcU9IRWFMLVJWeXJTZXNZV1ZLUkp2SHRqWl8tU3FtUDRQYXlQZlQ1QmNuOW9KVjNQaVBIeDhjUWtzN3hjTXBtNlphLUFLNkhkaFJ0N1BhRk9yc0JtaEFWWmZtVlJUTXozM1NBSGVET2V3czhuSTlWbGRjdEJmc2J0UE5TT09J",
   "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo#0",
   "CBMitgFBVV95cUxNTERSMk14WEFYekl4TFNXSVNPMW0xMUFveUdlRG9aNlE3TWtJNWxoUE5HWG95ZUZGdEE2WTBodGwxUVRiTF9XUnBidDlJcDMzdUhMOTVKV2lrRS0wVGZzUW9RcHNVdURKVmVZYVA4REZ6TzZjTGRBN0xNMjZqZHRDNFhOdmp5V2Z5X3N5dzJpVzFwZ2NDbDZCQXdqZ1FVRllsbUdRSHRudkFBMEhRWFdBdjFRUDA4UQ",
   "CBMinwFBVV95cUxPMG5BRkNWNzJ4alhTazFUeExrT1RMSjczaE1NOF8yNEVja1ROZ2xBakszdXdjTHZDMzlDY29Qc1ZKYTVHZDFQbFVhazVqYjNLVFVPMVdNM0praFAxem9IUW9JZnRuRU9MdkxBbEJBQklfc250SV9tQWtrV29VeHJrZTZfYlNzODNQU2FsMTg2R092dExYV2ktc1R1RXdQT0k",
@@ -799,15 +798,10 @@
   "https://nypost.com/?post_type=article&p=42804342",
   "https://www.washingtonexaminer.com/?p=4843407",
   "https://thehill.com/?p=6299487",
-  "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire"
+  "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire",
+  "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics"
  ],
  "posts": [
-  {
-   "fp": "calls hegseth irresponsibility negligence pritzker resignation",
-   "title": "Pritzker calls for Hegseth resignation over 'irresponsibility and negligence'",
-   "source": "The Hill",
-   "at": "2026-12-09T14:56:35.485122+00:00"
-  },
   {
    "fp": "action commission european including kill rapid reveals switch tools trade",
    "title": "European Commission reveals rapid-action trade war tools including \u2018kill switch\u2019",
@@ -3201,10 +3195,15 @@
    "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
    "source": "Fox News World",
    "at": "2026-12-23T16:50:36.372925+00:00"
+  },
+  {
+   "fp": "botswana continental core plate rewriting tectonics year",
+   "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+   "source": "Guardian World",
+   "at": "2026-12-23T17:47:27.834055+00:00"
   }
  ],
  "titles": [
-  "calls hegseth irresponsibility negligence pritzker resignation",
   "action commission european including kill rapid reveals switch tools trade",
   "exclusive flags ignored mass openai school shooting",
   "approach avert different house pursues senate shutdown tees vote",
@@ -3603,6 +3602,7 @@
   "claims doxxed family grieving husband olivia provoked quinn rage road shooting",
   "colombian fatal fires involved maine motorist officer shooting",
   "calls former impeachment maga star trump",
-  "ceasefire civilians holiday hours kill missiles russian ukraine"
+  "ceasefire civilians holiday hours kill missiles russian ukraine",
+  "botswana continental core plate rewriting tectonics year"
  ]
 }
