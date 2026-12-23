@@ -1473,17 +1473,35 @@
    "message_id": "1585005979353747627",
    "event": "Freeze Warning",
    "area": "Western Clark and Southern Nye County",
-   "expired": false,
+   "expired": true,
    "posted_at": "2026-12-22T18:47:53+00:00",
-   "expired_at": null
+   "expired_at": "2026-12-23T03:39:21+00:00"
   },
   {
    "id": "urn:oid:2.49.0.1.840.0.0677e5fa7d928c859854b1716cbedbb72669fb58.003.1",
    "message_id": "1585078622618919065",
    "event": "Tornado Watch",
    "area": "Chambers, TX; Grimes, TX; Harris, TX; Liberty, TX; Montgomery, TX; Polk, TX; San Jacinto, TX; Walker, TX",
-   "expired": false,
+   "expired": true,
    "posted_at": "2026-12-22T23:36:33+00:00",
+   "expired_at": "2026-12-23T03:39:23+00:00"
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.cd76cf4dbe664a6830c8348174e3e09569bfe3e9.001.2",
+   "message_id": "1585139709687107737",
+   "event": "Freeze Warning",
+   "area": "Western Clark and Southern Nye County",
+   "expired": false,
+   "posted_at": "2026-12-23T03:39:17+00:00",
+   "expired_at": null
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.26a6bfac70f9c4bc18b951cb2e5547786eb7e437.001.1",
+   "message_id": "1585139721703788665",
+   "event": "Tornado Watch",
+   "area": "Barry, MO; Christian, MO; Greene, MO; Lawrence, MO; McDonald, MO; Newton, MO; Stone, MO; Taney, MO",
+   "expired": false,
+   "posted_at": "2026-12-23T03:39:20+00:00",
    "expired_at": null
   }
  ]
