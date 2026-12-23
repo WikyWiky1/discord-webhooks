@@ -1509,8 +1509,35 @@
    "message_id": "1585353936687210557",
    "event": "Freeze Warning",
    "area": "Western Clark and Southern Nye County",
-   "expired": false,
+   "expired": true,
    "posted_at": "2026-12-23T17:50:33+00:00",
+   "expired_at": "2026-12-23T22:29:11+00:00"
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.ad2bc04301ffd67d059b923f4fe9d9959caab76c.002.1",
+   "message_id": "1585424038766055589",
+   "event": "Freeze Warning",
+   "area": "Las Vegas Valley",
+   "expired": false,
+   "posted_at": "2026-12-23T22:29:06+00:00",
+   "expired_at": null
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.ad2bc04301ffd67d059b923f4fe9d9959caab76c.001.1",
+   "message_id": "1585424046550556775",
+   "event": "Freeze Warning",
+   "area": "Lake Havasu and Fort Mohave; Lake Mohave - AZ side; San Bernardino County-Upper Colorado River Valley; Lake Mohave - NV side",
+   "expired": false,
+   "posted_at": "2026-12-23T22:29:08+00:00",
+   "expired_at": null
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.ad2bc04301ffd67d059b923f4fe9d9959caab76c.004.1",
+   "message_id": "1585424053840249005",
+   "event": "Freeze Warning",
+   "area": "Western Clark and Southern Nye County",
+   "expired": false,
+   "posted_at": "2026-12-23T22:29:10+00:00",
    "expired_at": null
   }
  ]
