@@ -1491,9 +1491,9 @@
    "message_id": "1585139709687107737",
    "event": "Freeze Warning",
    "area": "Western Clark and Southern Nye County",
-   "expired": false,
+   "expired": true,
    "posted_at": "2026-12-23T03:39:17+00:00",
-   "expired_at": null
+   "expired_at": "2026-12-23T17:50:34+00:00"
   },
   {
    "id": "urn:oid:2.49.0.1.840.0.26a6bfac70f9c4bc18b951cb2e5547786eb7e437.001.1",
@@ -1503,6 +1503,15 @@
    "expired": true,
    "posted_at": "2026-12-23T03:39:20+00:00",
    "expired_at": "2026-12-23T10:57:32+00:00"
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.374ec8c01431e70d8c635d43b72048d8e456caa8.003.1",
+   "message_id": "1585353936687210557",
+   "event": "Freeze Warning",
+   "area": "Western Clark and Southern Nye County",
+   "expired": false,
+   "posted_at": "2026-12-23T17:50:33+00:00",
+   "expired_at": null
   }
  ]
 }
