@@ -1,9 +1,5 @@
 {
  "ids": [
-  "CBMiRkFVX3lxTE50a25Nc3cyeDNMMGlPNEVMU19HcXFkeHI1MkpNb0F4ZmRKVVVuaV9vMm9JU1d0TTBOa3JmWDJSMnMzQ1F4RHc",
-  "https://nypost.com/?post_type=article&p=42039639",
-  "CBMirAFBVV95cUxOT3B6VkpjZGJoaUJSX2xTUlNWekU1cVJBNzRHdWZZTl9Oa3NRazQ3WnprNTJ5TmduWDdMMjFRTnBhS1c3M1hKSUJuRWJTNnFKVjA4c054S0hHUnZINzkxU2FzV3RjLVhQY3NjaXA0dUhIQ2phSWRycmdULTJaTElNZXc0UU1pRmdOUk83YWIzN3hCdGlHbDc4a3VncElSWXVFNW8ySEU2elluRkxm",
-  "https://nypost.com/?post_type=article&p=42041262",
   "CBMipgFBVV95cUxPTXUxa0FLT1o3Tzh4MUR0MV9ZenU1LU9PZl9QSzhsQXlOQThFNUxWbWFXRXZTOHFpb1lJdG1GTV9hOUZsc2x4YzBOSzV3ZHZkV2pyNjNIaTVWZEViQ2lLb3JkcjJsbGhVNXFmWXQ5c0pDTkVXeG9IbmlKV3AxYUtfNE5DVnhWX3lvNmg0SF9SZ1lHQzEtSnY1REsycUlvWFVEOFlBSXR3",
   "https://nypost.com/?post_type=article&p=42039605",
   "https://www.bbc.co.uk/news/articles/cj752ddve27ko#0",
@@ -799,33 +795,13 @@
   "https://nypost.com/?post_type=article&p=42787879",
   "https://thehill.com/?p=6298433",
   "https://thehill.com/?p=6298427",
-  "CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ"
+  "CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ",
+  "https://nypost.com/?post_type=article&p=42798954",
+  "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+  "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
+  "https://www.washingtonexaminer.com/?p=4842566"
  ],
  "posts": [
-  {
-   "fp": "audits campaign midterm republicans senate spending",
-   "title": "Senate Republicans' campaign arm audits midterm spending",
-   "source": "The Hill",
-   "at": "2026-12-08T17:44:22.287537+00:00"
-  },
-  {
-   "fp": "images nasa newest releases space telescope",
-   "title": "Nasa releases first images from newest space telescope",
-   "source": "Telegraph",
-   "at": "2026-12-08T22:16:11.672197+00:00"
-  },
-  {
-   "fp": "deterrent invest nuclear rise second threats urged",
-   "title": "UK urged to invest in second nuclear deterrent as threats rise",
-   "source": "Sky News",
-   "at": "2026-12-09T02:14:31.736934+00:00"
-  },
-  {
-   "fp": "arabia away deal effort nuclear reject saudi senate trump turns",
-   "title": "Senate turns away effort to reject Trump\u2019s nuclear deal with Saudi Arabia",
-   "source": "AP",
-   "at": "2026-12-09T02:14:33.601569+00:00"
-  },
   {
    "fp": "attack avoid canadian chatgpt detection helped plan school shooter",
    "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
@@ -3201,13 +3177,33 @@
    "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices",
    "source": "Reuters",
    "at": "2026-12-23T01:03:55.786633+00:00"
+  },
+  {
+   "fp": "actor clint dead director eastwood hollywood legendary",
+   "title": "Clint Eastwood, legendary Hollywood actor and director, dead at 96",
+   "source": "New York Post",
+   "at": "2026-12-23T02:52:05.537656+00:00"
+  },
+  {
+   "fp": "attack australian bodies break christmas crisis cyber down government online services shut",
+   "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
+   "source": "Guardian World",
+   "at": "2026-12-23T02:52:07.325495+00:00"
+  },
+  {
+   "fp": "attack chips drones east forces found inside iranian middle nvidia report used",
+   "title": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
+   "source": "Fox News World",
+   "at": "2026-12-23T02:52:09.069728+00:00"
+  },
+  {
+   "fp": "court emergency grapples request reverse reviving ruling supreme venezuela",
+   "title": "Supreme Court grapples with emergency request to reverse ruling reviving TPS for Venezuela",
+   "source": "Washington Examiner",
+   "at": "2026-12-23T02:52:10.892231+00:00"
   }
  ],
  "titles": [
-  "audits campaign midterm republicans senate spending",
-  "images nasa newest releases space telescope",
-  "deterrent invest nuclear rise second threats urged",
-  "arabia away deal effort nuclear reject saudi senate trump turns",
   "attack avoid canadian chatgpt detection helped plan school shooter",
   "declaring fort hood shooting terrorism trump",
   "attack central hits houthis missile reuters riyadh threaten tower witness",
@@ -3603,6 +3599,10 @@
   "district like poorly senate serve serves",
   "grill hegseth iran senate",
   "chip criticism gets international legislation",
-  "attacks east lower middle prices push street wall worries"
+  "attacks east lower middle prices push street wall worries",
+  "actor clint dead director eastwood hollywood legendary",
+  "attack australian bodies break christmas crisis cyber down government online services shut",
+  "attack chips drones east forces found inside iranian middle nvidia report used",
+  "court emergency grapples request reverse reviving ruling supreme venezuela"
  ]
 }
