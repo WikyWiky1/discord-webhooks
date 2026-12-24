@@ -1572,26 +1572,35 @@
    "message_id": "1585597219120357459",
    "event": "Freeze Warning",
    "area": "Lake Havasu and Fort Mohave; Lake Mohave - AZ side; San Bernardino County-Upper Colorado River Valley; Lake Mohave - NV side",
-   "expired": false,
+   "expired": true,
    "posted_at": "2026-12-24T09:57:16+00:00",
-   "expired_at": null
+   "expired_at": "2026-12-24T17:10:04+00:00"
   },
   {
    "id": "urn:oid:2.49.0.1.840.0.53ad584121eab1a9045b21c62556b0ec22418c14.004.1",
    "message_id": "1585597226632224819",
    "event": "Freeze Warning",
    "area": "Las Vegas Valley",
-   "expired": false,
+   "expired": true,
    "posted_at": "2026-12-24T09:57:17+00:00",
-   "expired_at": null
+   "expired_at": "2026-12-24T17:10:06+00:00"
   },
   {
    "id": "urn:oid:2.49.0.1.840.0.53ad584121eab1a9045b21c62556b0ec22418c14.003.1",
    "message_id": "1585597234114990132",
    "event": "Freeze Warning",
    "area": "Western Clark and Southern Nye County",
-   "expired": false,
+   "expired": true,
    "posted_at": "2026-12-24T09:57:19+00:00",
+   "expired_at": "2026-12-24T17:10:08+00:00"
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.ea137d69d2ba7a4dc54c63ff70914a59691eb376.003.1",
+   "message_id": "1585706130653581375",
+   "event": "Freeze Warning",
+   "area": "Western Clark and Southern Nye County",
+   "expired": false,
+   "posted_at": "2026-12-24T17:10:02+00:00",
    "expired_at": null
   }
  ]
