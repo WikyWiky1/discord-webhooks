@@ -1545,26 +1545,53 @@
    "message_id": "1585490672499163139",
    "event": "Freeze Warning",
    "area": "Lake Havasu and Fort Mohave; Lake Mohave - AZ side; San Bernardino County-Upper Colorado River Valley; Lake Mohave - NV side",
-   "expired": false,
+   "expired": true,
    "posted_at": "2026-12-24T02:53:53+00:00",
-   "expired_at": null
+   "expired_at": "2026-12-24T09:57:21+00:00"
   },
   {
    "id": "urn:oid:2.49.0.1.840.0.5849c98c627a5ba19cb4e365c3aa6fd0842cce4e.004.1",
    "message_id": "1585490680250105857",
    "event": "Freeze Warning",
    "area": "Las Vegas Valley",
-   "expired": false,
+   "expired": true,
    "posted_at": "2026-12-24T02:53:55+00:00",
-   "expired_at": null
+   "expired_at": "2026-12-24T09:57:23+00:00"
   },
   {
    "id": "urn:oid:2.49.0.1.840.0.5849c98c627a5ba19cb4e365c3aa6fd0842cce4e.003.1",
    "message_id": "1585490687619502184",
    "event": "Freeze Warning",
    "area": "Western Clark and Southern Nye County",
-   "expired": false,
+   "expired": true,
    "posted_at": "2026-12-24T02:53:57+00:00",
+   "expired_at": "2026-12-24T09:57:25+00:00"
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.53ad584121eab1a9045b21c62556b0ec22418c14.001.1",
+   "message_id": "1585597219120357459",
+   "event": "Freeze Warning",
+   "area": "Lake Havasu and Fort Mohave; Lake Mohave - AZ side; San Bernardino County-Upper Colorado River Valley; Lake Mohave - NV side",
+   "expired": false,
+   "posted_at": "2026-12-24T09:57:16+00:00",
+   "expired_at": null
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.53ad584121eab1a9045b21c62556b0ec22418c14.004.1",
+   "message_id": "1585597226632224819",
+   "event": "Freeze Warning",
+   "area": "Las Vegas Valley",
+   "expired": false,
+   "posted_at": "2026-12-24T09:57:17+00:00",
+   "expired_at": null
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.53ad584121eab1a9045b21c62556b0ec22418c14.003.1",
+   "message_id": "1585597234114990132",
+   "event": "Freeze Warning",
+   "area": "Western Clark and Southern Nye County",
+   "expired": false,
+   "posted_at": "2026-12-24T09:57:19+00:00",
    "expired_at": null
   }
  ]
