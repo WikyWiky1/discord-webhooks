@@ -1,9 +1,5 @@
 {
  "ids": [
-  "CBMipwFBVV95cUxNNF9ZLU84V2VPZHBHcGx0V3p5TVVoV21zbUYyQWFOWU96ZjBmcExvQ1lpVmtFRzl5RVpXdFg3TGhUM3ZHM282MkdnMVgxZ2lwUTRkcm9KaWlHMEcyZ3R6amZIM25vMFRRM0l1OXNxMFFSQVVnR3hzY3BNb1NyUWwxa2hLMndRMkpVZ2l2X0N2Z3JFcmRVMzRMZldCbzlEZkpGZjNmTVJZdw",
-  "CBMiigFBVV95cUxOMldXbGg0UF9xaEtzeVRMMEltSExuOWxmT2tkQmptWlRuRFJMbUNvM0pNY1dmcE9ZT21ESUFUTWpvN3I3V2tBZkNmZ0VJc1ROd3RGZC1TSEc2Tlkydk82MTJnRU9PYVZoS1R5WUlyV0xGVDJBd2hXQ1dYVFRINXNYSUtTRzRVQllmTEE",
-  "CBMiqgFBVV95cUxNNEVIVnBMbFk4UVlXOGlieWlkeWhldU5HWnFSdWNVU3BIU2YycVJnV3NWZGxGNXFMTjlKU3VuUTBnWGxZUjBtV3JCVlZjNU11MXZOT0s4V3QyRTNPNDlBRzAzX095cHphSWNSYnBTZmprLTVmdUVKd0RHc1FCbHdITU9Mb3BZMWlZM3pLQkF5MElMakFJME1WVWZOY0xJVWJnbTQ4dnpsQlNEZw",
-  "https://nypost.com/?post_type=article&p=42063618",
   "https://www.washingtonexaminer.com/?p=4810352",
   "CBMimwFBVV95cUxNeWxmUHVQSmZGb3dYUl9UZzNOXzlEcW1hcUFTNlZzY0xNS3ZySEE5bzhTYW94eFJJTmN1RnVqLWZXeFJtUUVqUmpkaTNoS19vWlcwWHZza3hqanhPX2pGTjc2czRONGswbEJWT1Fjalh2eTNYTWJ0RjlWUnFld3JKbnUtaUpIZ1Q3RWdVQUtvSXdPajQ1cG1IejZZSQ",
   "CBMiqAFBVV95cUxPR1VjenRaWHFSYy04RXNZOGtGZ21ldWg3a1B4WVp3dk1OY2pPZ2pRcXFCLTk0YnJjalVEMnBqV2M2UnpCSENVWVNPVDhEZXhNQTdPZnlPWDJhNXR5VThOTVdKT2JRYmJfOW9hTzdqRUdMakNOUEFHVmdwWnNNOEx6ZmFiRVc5Z1JyZE5nNHFwODlkTkp5aHRVNUZxZVo2aDR0TnN6U2VRTlE",
@@ -799,33 +795,13 @@
   "https://nypost.com/?post_type=article&p=42823476",
   "https://nypost.com/?post_type=article&p=42824961",
   "https://nypost.com/?post_type=article&p=42824504",
-  "https://www.washingtonexaminer.com/?p=4844146"
+  "https://www.washingtonexaminer.com/?p=4844146",
+  "https://www.bbc.co.uk/news/articles/c9m228j70d4go#0",
+  "https://nypost.com/?post_type=article&p=42830400",
+  "CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI",
+  "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama"
  ],
  "posts": [
-  {
-   "fp": "bill bipartisan democrats derail farm hardliners johnson plans salvage",
-   "title": "Democrats salvage bipartisan farm bill after hardliners derail Johnson\u2019s plans",
-   "source": "Washington Examiner",
-   "at": "2026-12-10T21:16:36.412160+00:00"
-  },
-  {
-   "fp": "attack both driver grease hospitalized jets lawsuit left mark sanchez settles truck",
-   "title": "Ex-Jets QB Mark Sanchez settles lawsuit over attack on grease truck driver that left both hospitalized",
-   "source": "New York Post",
-   "at": "2026-12-10T21:16:38.247229+00:00"
-  },
-  {
-   "fp": "abduct gunmen kill nigeria raid school students teacher",
-   "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
-   "source": "BBC World",
-   "at": "2026-12-10T21:16:40.068879+00:00"
-  },
-  {
-   "fp": "bill blow college dealing house kills ncaa sports trump",
-   "title": "House kills college sports NIL bill, dealing blow to NCAA and Trump",
-   "source": "The Hill",
-   "at": "2026-12-10T21:16:41.867079+00:00"
-  },
   {
    "fp": "blames bodies both durbin majorities potential shutdown",
    "title": "Durbin blames potential shutdown on GOP: 'They have majorities in both bodies'",
@@ -3201,13 +3177,33 @@
    "title": "Texas warehouse collapses, killing three and injuring three",
    "source": "Washington Examiner",
    "at": "2026-12-24T02:07:49.299335+00:00"
+  },
+  {
+   "fp": "between bombardment ceasefire christmas force heavy russia ukraine",
+   "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+   "source": "BBC World",
+   "at": "2026-12-24T08:55:25.501053+00:00"
+  },
+  {
+   "fp": "driver indian injures kill people police rams singapore vehicles",
+   "title": "Singapore police kill Indian bus driver after he rams 45 vehicles and injures 21 people",
+   "source": "New York Post",
+   "at": "2026-12-24T08:55:27.178171+00:00"
+  },
+  {
+   "fp": "bombing killed least northwest pakistan police",
+   "title": "At least 13 killed in bombing in northwest Pakistan, police say",
+   "source": "Reuters",
+   "at": "2026-12-24T08:55:28.834039+00:00"
+  },
+  {
+   "fp": "attack bargains christmas custard cyber drama litres sixty weeks weird woolworths",
+   "title": "\u2018Sixty litres of custard\u2019: Woolworths\u2019 \u2018weird\u2019 Christmas Eve bargains after weeks of cyber-attack drama",
+   "source": "Guardian World",
+   "at": "2026-12-24T08:55:30.643865+00:00"
   }
  ],
  "titles": [
-  "bill bipartisan democrats derail farm hardliners johnson plans salvage",
-  "attack both driver grease hospitalized jets lawsuit left mark sanchez settles truck",
-  "abduct gunmen kill nigeria raid school students teacher",
-  "bill blow college dealing house kills ncaa sports trump",
   "blames bodies both durbin majorities potential shutdown",
   "authorities city kills russian strike taganrog ukrainian",
   "behind blast documents exclusive experimental killed military nuclear plant project russian scientists show",
@@ -3603,6 +3599,10 @@
   "attack cease christmas fire kill least massive russian strikes trump warned zelensky",
   "collapses construction dead injured texas under warehouse",
   "again cosmos dead york",
-  "collapses injuring killing texas three warehouse"
+  "collapses injuring killing texas three warehouse",
+  "between bombardment ceasefire christmas force heavy russia ukraine",
+  "driver indian injures kill people police rams singapore vehicles",
+  "bombing killed least northwest pakistan police",
+  "attack bargains christmas custard cyber drama litres sixty weeks weird woolworths"
  ]
 }
