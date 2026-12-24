@@ -1,7 +1,5 @@
 {
  "ids": [
-  "CBMihgFBVV95cUxOMVJUNEh6Z2lBOXBNSXJVYWpWc05CdGc5TVdiQW5vVnZfX0dzRWlYRDdnS1RvME5hUlIwLVFrRktmSTR2VkZTUkNvRFViNmZuU1BHNjUweDRXbU1NTnJLdVE0dHpnbnNBVHU4dFRVN1E2RGczeVNjVlZXN25vSmNiLTdxLUJzQQ",
-  "https://nypost.com/?post_type=article&p=42079289",
   "https://nypost.com/?post_type=article&p=42078963",
   "https://www.bbc.co.uk/news/articles/c9x2er1ry2mzo#0",
   "CBMilwFBVV95cUxPTno4Y1I0UnZqSU1JaG15VG5qTm1HNjhQbUpab2ZIbDQ4YTY1YTdxMkxWenVxOUFOMWhXQUlTT1NIVGZYUGJrRUdkXzdxLXZEMzFmLVlxelhRRXlWbFVQQ1JuVTlBZDhjS09RS1JuTUs1Q3RrWTRHTzBOUFNEQmZha0FXNndUY25NY2ozbTlqSEc0TFVUSUFJ",
@@ -799,21 +797,11 @@
   "https://thehill.com/?p=6301428",
   "CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ",
   "CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw",
-  "https://thehill.com/?p=6280583"
+  "https://thehill.com/?p=6280583",
+  "https://nypost.com/?post_type=article&p=42845070",
+  "CBMijAFBVV95cUxQZG5BcHdzekFhTzJGbmQ1WVVOb2lGdzlabUZwUTI4R0hSQjJlM2NOdmVtd2psVk1JbjdQZEdZU01MR1JqUDV4NWN0c2NZWFd6MDQxS2JfODBJTGN0bVhKTjR4VkplZWlnblVPZVFwRDd4dE1nOGNleTd1SzJDMnF3MVBaVGtKd2w4M3Fnaw"
  ],
  "posts": [
-  {
-   "fp": "approval attorneys court keep power senate supreme trump weigh without",
-   "title": "Supreme Court to weigh Trump bid to keep US attorneys in power without Senate approval",
-   "source": "AP",
-   "at": "2026-12-11T22:56:30.712420+00:00"
-  },
-  {
-   "fp": "election forged meant minimum officials petition signatures thousands toss wage",
-   "title": "DC election officials toss thousands of forged signatures meant for minimum wage petition",
-   "source": "Washington Examiner",
-   "at": "2026-12-11T22:56:32.537500+00:00"
-  },
   {
    "fp": "avert bill funding government passes senate shutdown",
    "title": "Senate passes funding bill to avert US government shutdown",
@@ -3201,11 +3189,21 @@
    "title": "AI is already fueling human trafficking \u2014 Congress must act",
    "source": "The Hill",
    "at": "2026-12-24T18:21:30.032940+00:00"
+  },
+  {
+   "fp": "coaster died emergency family grandpa grandson medical park roller seeking studio thrill universal",
+   "title": "Thrill-seeking grandpa who died after medical emergency on Universal Studio roller coaster was at park with grandson: family",
+   "source": "New York Post",
+   "at": "2026-12-24T21:19:22.745128+00:00"
+  },
+  {
+   "fp": "carolina davidson emergency home north officer police responding shot",
+   "title": "Police officer shot responding to an emergency at a home in Davidson, North Carolina",
+   "source": "AP",
+   "at": "2026-12-24T21:19:24.440307+00:00"
   }
  ],
  "titles": [
-  "approval attorneys court keep power senate supreme trump weigh without",
-  "election forged meant minimum officials petition signatures thousands toss wage",
   "avert bill funding government passes senate shutdown",
   "about know milwaukee mosque shooting",
   "alexis alleged attack daughter ohanian serena sued swim teacher violent williams",
@@ -3603,6 +3601,8 @@
   "accuses column demands journal libel opinion retraction sayed street wall",
   "advance china extend stocks trade truce",
   "ahead christmas gains megacap optimism rises street trade wall",
-  "already congress fueling human must trafficking"
+  "already congress fueling human must trafficking",
+  "coaster died emergency family grandpa grandson medical park roller seeking studio thrill universal",
+  "carolina davidson emergency home north officer police responding shot"
  ]
 }
