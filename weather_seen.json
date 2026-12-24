@@ -1599,8 +1599,17 @@
    "message_id": "1585706130653581375",
    "event": "Freeze Warning",
    "area": "Western Clark and Southern Nye County",
-   "expired": false,
+   "expired": true,
    "posted_at": "2026-12-24T17:10:02+00:00",
+   "expired_at": "2026-12-24T22:00:18+00:00"
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.b1a9e8247c1da44b2fb7115e9ddf34c005804a27.001.2",
+   "message_id": "1585779170552713337",
+   "event": "Freeze Warning",
+   "area": "Inland Harris; Chambers; Wharton; Fort Bend; Inland Jackson; Inland Matagorda; Inland Brazoria; Inland Galveston; Coastal Harris; Coastal Jackson; Coastal Matagorda; Coastal Brazoria; Coastal Galveston",
+   "expired": false,
+   "posted_at": "2026-12-24T22:00:16+00:00",
    "expired_at": null
   }
  ]
