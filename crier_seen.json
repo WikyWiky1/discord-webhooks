@@ -1,6 +1,5 @@
 {
  "ids": [
-  "CBMijwFBVV95cUxQZzZBTkVsVXo2NVo5WmF4NXlRZnpidUVLNE1ZX25XbHFLUm1RamtHODdMRWJYTWJDSVlFRmlfSDI5dGVGVEQ1ZHItNVhoLWFhX0M2eGxVTHdtUExfMUxEc1p2S3ZTVkJuTVd0TUYxXy04UEJnOXFldDE2ZHMzMDEyeXcyMkNpdlpHamVDRmtpVQ",
   "CBMibEFVX3lxTE1ZWHJqVGFrR1hzNVFwNjI1VVNqbzhXaWE4SVI5VEFYTDlSWllnY19Ha3E2WEFkMXRqaXludDhvUXVQaTR2NC1WeWFWNWpZQ3cwcWc0RXNTM3QtOFFKTGRLaTBENUNMXzlfd1RFUg",
   "https://www.theguardian.com/australia-news/live/2026/nov/24/labor-penny-wong-us-china-anthony-albanese-final-sitting-week-ntwnfb",
   "https://thehill.com/?p=6238640",
@@ -799,15 +798,10 @@
   "CBMiqwFBVV95cUxQU3dGLXlfa3Fscl9tcExDcU94YkpxTVJjbHN0dkE3MXBHc3pIWnFELUdXaW1YWnRwMFNmUlJPb2V1QzlRUTBoTDdwRzU5ekZjZElyVk1reUoxbkRSSERJMGxBOFRCVWlkd0pSRTlmVmxrakY1YlQtQ2NZaEwyRkg2OWFMR3FkQ0lFaGVMSlc0SU9SSjJhSEpXSzYtV3J5aGlrdWs0OWVoNXU2ZEk",
   "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
   "https://www.foxnews.com/world/zelenskyy-reports-violations-russian-side-trump-brokered-ukraine-ceasefire-goes-effect",
-  "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates"
+  "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+  "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers"
  ],
  "posts": [
-  {
-   "fp": "bill funding government looming potential senate shutdown vote",
-   "title": "With a potential shutdown looming, Senate will vote on government funding bill",
-   "source": "NPR News",
-   "at": "2026-12-11T10:55:49.525191+00:00"
-  },
   {
    "fp": "active attack critical emergency flaw issues microsoft under",
    "title": "Microsoft issues emergency fix for critical flaw under active attack",
@@ -3201,10 +3195,15 @@
    "title": "Russia has violated Christmas ceasefire but most parts are \u2018calm\u2019, says Zelenskyy \u2013 as it happened",
    "source": "Guardian World",
    "at": "2026-12-24T16:02:04.975226+00:00"
+  },
+  {
+   "fp": "centers change data dramatically launches million night spacex",
+   "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+   "source": "NPR Science",
+   "at": "2026-12-24T17:36:44.498258+00:00"
   }
  ],
  "titles": [
-  "bill funding government looming potential senate shutdown vote",
   "active attack critical emergency flaw issues microsoft under",
   "attorneys confirmation court senate serve supreme trump weigh whether without",
   "calls decision lift postpone rodriguez sanctions spain venezuela",
@@ -3603,6 +3602,7 @@
   "africa injures kills lightning soccer south strike tournament",
   "accuse ceasefire christmas each other russia ukraine violating",
   "brokered ceasefire effect goes reports russian side trump ukraine violations zelenskyy",
-  "calm ceasefire christmas happened parts russia violated zelenskyy"
+  "calm ceasefire christmas happened parts russia violated zelenskyy",
+  "centers change data dramatically launches million night spacex"
  ]
 }
