@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://thehill.com/?p=6238198",
   "https://thehill.com/?p=6240650",
   "https://thehill.com/?p=6240652",
   "CBMikwFBVV95cUxQbEdHU1ZWMjgzb1lYODBaTEJpdWNXUXVpUmlDTmVxSTBjUVlOYlBBWmZXSzVrMWR3SE9NYTg5cVNuemZFZHlJdU1PdGdybnh1NUFQVTVINkJUUk1Sb0hmNnI5YS1LQTl5SUJibWpWekVQU1BqR3NuQWhVeHZlUVJ3bDEtRmZZNmVHWVFFRTA2RUhFcTQ",
@@ -799,15 +798,10 @@
   "CBMijAFBVV95cUxOOW5VUlN4MHM5RTVVYXZ5WDhQSWN0MzZsQmE4TlEyOUpaNGtKMlFpcWFENW5nQk9pVU92YmtCS3dydU9kUUNBSDBzc1JxV2ZVc2VLNGdLQ01FVFJrRk8tc0RSSTgxb0I0WGhIMExURVNIdzFRT2lPYk9EcFI1ZWoxZko2MW10clJaUXpQMg",
   "CBMifEFVX3lxTE5ibWJWazhodHg4QWk3cWZiYUlicHp5eGhRblV0UEtHSk1ybXRnc09XeTRVY1BEX3ZManZ3VFk5TmlINTJHUU93VGw1SFJIMDJ5Mm1pMkt4OGRjZ2ZMMTluYmVaTW5tVWpGTDVXWW0yT25RTFYyaGpOZXQwYm8",
   "CBMinwFBVV95cUxPMFlxRDlZMjlOSjdmR05KaGtfVnFBdE50bFl3dWZmNlhsVlE3elhLOTBzRUhjazZkS3lNemREOWllTzhBeFdSWFU3d24xWUdsMHNqaWVhMkJqa3FEeGJaUGxyRVRLY3NVTml1Q0RYQjc1TUJMRHJkcWFsNW5hckdsbTRrNFh3bl9sRk1JbjY3ay1YOTMzU3FOMG03eTlEYmM",
-  "CBMimAFBVV95cUxPSDdJRV93VUh6NExzNzJwYUppTUVSbEEyak1KYWM0OXRIQUJxWnVJUmxub2hRT0V5WHA1OFc4dU0zdWNoSnpzUzhMSDViQ214MVhTUDhONkY2YXhnOHlRS0FXaXdGQ2lULUF2dFZPeWticDRNa2VMS1NhLXhXQU1oNXpocWJrVC0xSUt3N3dTZDQ1ZVdZeDg4dw"
+  "CBMimAFBVV95cUxPSDdJRV93VUh6NExzNzJwYUppTUVSbEEyak1KYWM0OXRIQUJxWnVJUmxub2hRT0V5WHA1OFc4dU0zdWNoSnpzUzhMSDViQ214MVhTUDhONkY2YXhnOHlRS0FXaXdGQ2lULUF2dFZPeWticDRNa2VMS1NhLXhXQU1oNXpocWJrVC0xSUt3N3dTZDQ1ZVdZeDg4dw",
+  "https://nypost.com/?post_type=article&p=42843882"
  ],
  "posts": [
-  {
-   "fp": "another attack dead injured milwaukee mosque person targeted",
-   "title": "One person dead and another injured in \u2018targeted attack\u2019 on Milwaukee mosque",
-   "source": "Guardian World",
-   "at": "2026-12-12T03:55:10.654392+00:00"
-  },
   {
    "fp": "another gunman kills milwaukee mosque person shooting suspected wounds",
    "title": "Suspected Gunman Kills One Person and Wounds Another in Milwaukee Mosque Shooting",
@@ -3201,10 +3195,15 @@
    "title": "Cubans find little to celebrate this holiday season as hardships mount with sanctions and blockade",
    "source": "AP",
    "at": "2026-12-25T01:05:55.521266+00:00"
+  },
+  {
+   "fp": "animal attack botched chimney claims cops fleeing heist santa stuck",
+   "title": "\u2018Bad Santa\u2019 stuck in chimney during botched heist claims he was fleeing animal attack: cops",
+   "source": "New York Post",
+   "at": "2026-12-25T01:27:09.985520+00:00"
   }
  ],
  "titles": [
-  "another attack dead injured milwaukee mosque person targeted",
   "another gunman kills milwaukee mosque person shooting suspected wounds",
   "concerns daughter fighting girls lawyer police school shooting suspect took",
   "another attack injures kills milwaukee mosque police targeted year",
@@ -3603,6 +3602,7 @@
   "fall return stocks worries",
   "accounts donated elon land musk shares spacex trump",
   "finish rise second stocks straight week winning",
-  "blockade celebrate cubans find hardships holiday little mount sanctions season"
+  "blockade celebrate cubans find hardships holiday little mount sanctions season",
+  "animal attack botched chimney claims cops fleeing heist santa stuck"
  ]
 }
