@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://nypost.com/?post_type=article&p=42102929",
   "https://www.theguardian.com/uk-news/2026/nov/24/burnham-inquiry-nuclear-bomb-test-veterans",
   "https://www.theguardian.com/us-news/2026/nov/24/social-media-not-liable-2022-buffalo-mass-shooting",
   "CBMiowFBVV95cUxQS0FKNHlHNndoa1p1a08zekt3aUZXNkJ3SkF2ckQtYy1NTVFoVHRXdHliYThvNzk2M2E1RlhxOUZ3MEVnR2JvR3phc2JERXRBWXlEQkZ0djM1bnlxb2g2blJ6MWtvYjlmNzhPQUE3TU9pNEkyajFhLThzT053d25Oby1BRFhRTlA1cHhNVS0zdEdBM3FwMzZTb0pPTDcwWklkTFdB",
@@ -799,15 +798,10 @@
   "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire",
   "https://nypost.com/?post_type=article&p=42854259",
   "CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc",
-  "CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0"
+  "CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0",
+  "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood"
  ],
  "posts": [
-  {
-   "fp": "defend drone guard laser summit system threats weapons",
-   "title": "Laser weapons system to guard over G20 summit to defend drone threats",
-   "source": "Washington Examiner",
-   "at": "2026-12-12T13:51:09.358910+00:00"
-  },
   {
    "fp": "betrayed biggest fail fans feeling merger musk spacex talks tesla",
    "title": "After SpaceX-Tesla Merger Talks Fail, Musk\u2019s Biggest Fans Are Feeling Betrayed",
@@ -3201,10 +3195,15 @@
    "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
    "source": "Reuters",
    "at": "2026-12-25T15:45:51.399928+00:00"
+  },
+  {
+   "fp": "adulthood amazing china makes panda rare survival white",
+   "title": "Rare all-white panda in China makes \u2018amazing\u2019 survival into adulthood",
+   "source": "Guardian World",
+   "at": "2026-12-25T17:32:34.733873+00:00"
   }
  ],
  "titles": [
-  "defend drone guard laser summit system threats weapons",
   "betrayed biggest fail fans feeling merger musk spacex talks tesla",
   "belgium budget failed minister negotiations prime resigns",
   "bill funding government preventing shutdown signs trump",
@@ -3603,6 +3602,7 @@
   "blame ceasefire christmas drone russia strikes trade ukraine violating",
   "daughter dead finds holidays house murder suicide visiting",
   "attack border cross ethiopia military repels sudan",
-  "christmas crowd crush false food handout kills nigeria report"
+  "christmas crowd crush false food handout kills nigeria report",
+  "adulthood amazing china makes panda rare survival white"
  ]
 }
