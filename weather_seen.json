@@ -1608,8 +1608,17 @@
    "message_id": "1585779170552713337",
    "event": "Freeze Warning",
    "area": "Inland Harris; Chambers; Wharton; Fort Bend; Inland Jackson; Inland Matagorda; Inland Brazoria; Inland Galveston; Coastal Harris; Coastal Jackson; Coastal Matagorda; Coastal Brazoria; Coastal Galveston",
-   "expired": false,
+   "expired": true,
    "posted_at": "2026-12-24T22:00:16+00:00",
+   "expired_at": "2026-12-25T09:25:20+00:00"
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.da320787193addf9edcae6ec8a5112bd80929011.002.1",
+   "message_id": "1585951564193865759",
+   "event": "Freeze Warning",
+   "area": "Inland Harris; Chambers; Wharton; Fort Bend; Inland Jackson; Inland Matagorda; Inland Brazoria; Inland Galveston; Coastal Harris; Coastal Jackson; Coastal Matagorda; Coastal Brazoria; Coastal Galveston",
+   "expired": false,
+   "posted_at": "2026-12-25T09:25:18+00:00",
    "expired_at": null
   }
  ]
