@@ -1617,9 +1617,9 @@
    "message_id": "1585951564193865759",
    "event": "Freeze Warning",
    "area": "Inland Harris; Chambers; Wharton; Fort Bend; Inland Jackson; Inland Matagorda; Inland Brazoria; Inland Galveston; Coastal Harris; Coastal Jackson; Coastal Matagorda; Coastal Brazoria; Coastal Galveston",
-   "expired": false,
+   "expired": true,
    "posted_at": "2026-12-25T09:25:18+00:00",
-   "expired_at": null
+   "expired_at": "2026-12-25T16:46:40+00:00"
   }
  ]
 }
