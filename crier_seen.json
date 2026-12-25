@@ -1,10 +1,5 @@
 {
  "ids": [
-  "https://nypost.com/?post_type=article&p=42078963",
-  "https://www.bbc.co.uk/news/articles/c9x2er1ry2mzo#0",
-  "CBMilwFBVV95cUxPTno4Y1I0UnZqSU1JaG15VG5qTm1HNjhQbUpab2ZIbDQ4YTY1YTdxMkxWenVxOUFOMWhXQUlTT1NIVGZYUGJrRUdkXzdxLXZEMzFmLVlxelhRRXlWbFVQQ1JuVTlBZDhjS09RS1JuTUs1Q3RrWTRHTzBOUFNEQmZha0FXNndUY25NY2ozbTlqSEc0TFVUSUFJ",
-  "CBMitwFBVV95cUxPQXlLNG9FZFJ0SjJ6YmxybS03UEdTTDZuMUpzQ1pHdmZQUG1WRVdMRktKZ3ptRVVCNXkxdm92eEVBZ0N5c0pDemw5M3NOLUpxWV9tZHdQRWtJM2NnQnZZZVljOEtaRjQzdlRDR2hjM2VIWU9MZS12QmkwbDkyUl9mNGxRRUk4WW5IVm1QVWJuQWhyYS1jN1FMQzBmOHdhLWhTMjRHUnJhOVplSnY4Nm9YMmNfUHdqbms",
-  "CBMirAFBVV95cUxOTzIzWjZLTEdiVXRtR0I1cEJ3MFVCUzF5ZktKdWRUQlNtMEVDTnQ4Mk5xU2tvODVlRUJFeE5KOGlieGxsYkp5c1dhZklONzRZNW1VWTR4OVM1MGFQM0cxRXBaQm93b1lhWG1qR3F0ZGV2VTRRRGxtbTRkU1VYQ2c2dEtHckpXQmJCbmpYZlNKeFVrNW8zVjBldDFEWGc1TmIzRTJTM0ozNy1yanVq",
   "https://thehill.com/?p=6238198",
   "https://thehill.com/?p=6240650",
   "https://thehill.com/?p=6240652",
@@ -799,39 +794,14 @@
   "CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw",
   "https://thehill.com/?p=6280583",
   "https://nypost.com/?post_type=article&p=42845070",
-  "CBMijAFBVV95cUxQZG5BcHdzekFhTzJGbmQ1WVVOb2lGdzlabUZwUTI4R0hSQjJlM2NOdmVtd2psVk1JbjdQZEdZU01MR1JqUDV4NWN0c2NZWFd6MDQxS2JfODBJTGN0bVhKTjR4VkplZWlnblVPZVFwRDd4dE1nOGNleTd1SzJDMnF3MVBaVGtKd2w4M3Fnaw"
+  "CBMijAFBVV95cUxQZG5BcHdzekFhTzJGbmQ1WVVOb2lGdzlabUZwUTI4R0hSQjJlM2NOdmVtd2psVk1JbjdQZEdZU01MR1JqUDV4NWN0c2NZWFd6MDQxS2JfODBJTGN0bVhKTjR4VkplZWlnblVPZVFwRDd4dE1nOGNleTd1SzJDMnF3MVBaVGtKd2w4M3Fnaw",
+  "https://thehill.com/?p=6301977",
+  "CBMijAFBVV95cUxOOW5VUlN4MHM5RTVVYXZ5WDhQSWN0MzZsQmE4TlEyOUpaNGtKMlFpcWFENW5nQk9pVU92YmtCS3dydU9kUUNBSDBzc1JxV2ZVc2VLNGdLQ01FVFJrRk8tc0RSSTgxb0I0WGhIMExURVNIdzFRT2lPYk9EcFI1ZWoxZko2MW10clJaUXpQMg",
+  "CBMifEFVX3lxTE5ibWJWazhodHg4QWk3cWZiYUlicHp5eGhRblV0UEtHSk1ybXRnc09XeTRVY1BEX3ZManZ3VFk5TmlINTJHUU93VGw1SFJIMDJ5Mm1pMkt4OGRjZ2ZMMTluYmVaTW5tVWpGTDVXWW0yT25RTFYyaGpOZXQwYm8",
+  "CBMinwFBVV95cUxPMFlxRDlZMjlOSjdmR05KaGtfVnFBdE50bFl3dWZmNlhsVlE3elhLOTBzRUhjazZkS3lNemREOWllTzhBeFdSWFU3d24xWUdsMHNqaWVhMkJqa3FEeGJaUGxyRVRLY3NVTml1Q0RYQjc1TUJMRHJkcWFsNW5hckdsbTRrNFh3bl9sRk1JbjY3ay1YOTMzU3FOMG03eTlEYmM",
+  "CBMimAFBVV95cUxPSDdJRV93VUh6NExzNzJwYUppTUVSbEEyak1KYWM0OXRIQUJxWnVJUmxub2hRT0V5WHA1OFc4dU0zdWNoSnpzUzhMSDViQ214MVhTUDhONkY2YXhnOHlRS0FXaXdGQ2lULUF2dFZPeWticDRNa2VMS1NhLXhXQU1oNXpocWJrVC0xSUt3N3dTZDQ1ZVdZeDg4dw"
  ],
  "posts": [
-  {
-   "fp": "avert bill funding government passes senate shutdown",
-   "title": "Senate passes funding bill to avert US government shutdown",
-   "source": "BBC World",
-   "at": "2026-12-12T03:55:01.474423+00:00"
-  },
-  {
-   "fp": "about know milwaukee mosque shooting",
-   "title": "What we know about the Milwaukee mosque shooting",
-   "source": "The Hill",
-   "at": "2026-12-12T03:55:03.397906+00:00"
-  },
-  {
-   "fp": "alexis alleged attack daughter ohanian serena sued swim teacher violent williams",
-   "title": "Serena Williams and Alexis Ohanian sued by daughter\u2019s swim teacher over alleged violent dog attack",
-   "source": "New York Post",
-   "at": "2026-12-12T03:55:05.133472+00:00"
-  },
-  {
-   "fp": "across affect attacks cyber declares emergency government maryland state websites",
-   "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
-   "source": "Guardian World",
-   "at": "2026-12-12T03:55:06.872657+00:00"
-  },
-  {
-   "fp": "bearing dead gunman kills milwaukee mosque shot swastika then",
-   "title": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead",
-   "source": "Reuters",
-   "at": "2026-12-12T03:55:08.647596+00:00"
-  },
   {
    "fp": "another attack dead injured milwaukee mosque person targeted",
    "title": "One person dead and another injured in \u2018targeted attack\u2019 on Milwaukee mosque",
@@ -3201,14 +3171,39 @@
    "title": "Police officer shot responding to an emergency at a home in Davidson, North Carolina",
    "source": "AP",
    "at": "2026-12-24T21:19:24.440307+00:00"
+  },
+  {
+   "fp": "anthracite coal documents imposing percent signs tariff trump",
+   "title": "Trump signs documents imposing 100 percent tariff on anthracite coal",
+   "source": "The Hill",
+   "at": "2026-12-25T01:05:48.126764+00:00"
+  },
+  {
+   "fp": "fall return stocks worries",
+   "title": "U.S. Stocks Fall as AI, War Worries Return",
+   "source": "WSJ",
+   "at": "2026-12-25T01:05:50.077800+00:00"
+  },
+  {
+   "fp": "accounts donated elon land musk shares spacex trump",
+   "title": "SpaceX Shares Donated by Elon Musk Land in Trump Accounts",
+   "source": "WSJ",
+   "at": "2026-12-25T01:05:51.956988+00:00"
+  },
+  {
+   "fp": "finish rise second stocks straight week winning",
+   "title": "US stocks rise to the finish of a second straight winning week",
+   "source": "AP",
+   "at": "2026-12-25T01:05:53.791364+00:00"
+  },
+  {
+   "fp": "blockade celebrate cubans find hardships holiday little mount sanctions season",
+   "title": "Cubans find little to celebrate this holiday season as hardships mount with sanctions and blockade",
+   "source": "AP",
+   "at": "2026-12-25T01:05:55.521266+00:00"
   }
  ],
  "titles": [
-  "avert bill funding government passes senate shutdown",
-  "about know milwaukee mosque shooting",
-  "alexis alleged attack daughter ohanian serena sued swim teacher violent williams",
-  "across affect attacks cyber declares emergency government maryland state websites",
-  "bearing dead gunman kills milwaukee mosque shot swastika then",
   "another attack dead injured milwaukee mosque person targeted",
   "another gunman kills milwaukee mosque person shooting suspected wounds",
   "concerns daughter fighting girls lawyer police school shooting suspect took",
@@ -3603,6 +3598,11 @@
   "ahead christmas gains megacap optimism rises street trade wall",
   "already congress fueling human must trafficking",
   "coaster died emergency family grandpa grandson medical park roller seeking studio thrill universal",
-  "carolina davidson emergency home north officer police responding shot"
+  "carolina davidson emergency home north officer police responding shot",
+  "anthracite coal documents imposing percent signs tariff trump",
+  "fall return stocks worries",
+  "accounts donated elon land musk shares spacex trump",
+  "finish rise second stocks straight week winning",
+  "blockade celebrate cubans find hardships holiday little mount sanctions season"
  ]
 }
