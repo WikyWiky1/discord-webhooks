@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://thehill.com/?p=6240650",
-  "https://thehill.com/?p=6240652",
   "CBMikwFBVV95cUxQbEdHU1ZWMjgzb1lYODBaTEJpdWNXUXVpUmlDTmVxSTBjUVlOYlBBWmZXSzVrMWR3SE9NYTg5cVNuemZFZHlJdU1PdGdybnh1NUFQVTVINkJUUk1Sb0hmNnI5YS1LQTl5SUJibWpWekVQU1BqR3NuQWhVeHZlUVJ3bDEtRmZZNmVHWVFFRTA2RUhFcTQ",
   "CBMiYkFVX3lxTE9ld09uU0NkOGkzT2NzSVk1em1pNDVKNkVSTGtySmVoeDhMMzdUVlF0VUlod3IzaGpUUnRkTGNuZFRZczRCMVFPbHJwLXktVmhCMjhtYzFlVXh0YUhwYmM2T0Nn",
   "CBMi5AFBVV95cUxQTi1aWEc4NWZDc1BNNzZNM3ZQbXh1ZlJYVXRsUEpRby1YWDJNZFBib0RMRjM4WWVnT3RFNUxqX2NZWDBjcHYzdHFaQ3ZOajd0MFlPMkdPQWtWbjRjQ0lMVzlUNmxvMk94dTQzbzhqN0FvTkJpcXZiOXZ1UlFCdUhKU2x3RTFtRnlpSlZaTi12Um5oS0t4V2V4eEFUNWFubmVHTWQ5RXpITDgtRUI2U0JfNWlNck8yOXZSVjNNam5PUHMwRC1ZVER0aFM2Zm95WllUdElxaVIwcnA3Q2RMbEtBRDhQYzU",
@@ -799,21 +797,11 @@
   "CBMifEFVX3lxTE5ibWJWazhodHg4QWk3cWZiYUlicHp5eGhRblV0UEtHSk1ybXRnc09XeTRVY1BEX3ZManZ3VFk5TmlINTJHUU93VGw1SFJIMDJ5Mm1pMkt4OGRjZ2ZMMTluYmVaTW5tVWpGTDVXWW0yT25RTFYyaGpOZXQwYm8",
   "CBMinwFBVV95cUxPMFlxRDlZMjlOSjdmR05KaGtfVnFBdE50bFl3dWZmNlhsVlE3elhLOTBzRUhjazZkS3lNemREOWllTzhBeFdSWFU3d24xWUdsMHNqaWVhMkJqa3FEeGJaUGxyRVRLY3NVTml1Q0RYQjc1TUJMRHJkcWFsNW5hckdsbTRrNFh3bl9sRk1JbjY3ay1YOTMzU3FOMG03eTlEYmM",
   "CBMimAFBVV95cUxPSDdJRV93VUh6NExzNzJwYUppTUVSbEEyak1KYWM0OXRIQUJxWnVJUmxub2hRT0V5WHA1OFc4dU0zdWNoSnpzUzhMSDViQ214MVhTUDhONkY2YXhnOHlRS0FXaXdGQ2lULUF2dFZPeWticDRNa2VMS1NhLXhXQU1oNXpocWJrVC0xSUt3N3dTZDQ1ZVdZeDg4dw",
-  "https://nypost.com/?post_type=article&p=42843882"
+  "https://nypost.com/?post_type=article&p=42843882",
+  "https://nypost.com/?post_type=article&p=42852844",
+  "CBMixAFBVV95cUxPdS1xZm43bE5VMHpsRzRkSmFvc21faHBOdjFCdDJPUzFUUXlwY2RsTU5Va0hWcm4wTE1lY3Vqck9xMXFZUmlRZGw4d2RYZlFkeEtpWUN2TnAxNTNmT1U0bm0yNGRVeDdGY01WNDkwMlpVOW5pX3VRLWl5XzBNd1lIbFN5d3RpazU1aFBlYV9kc201UVp3VVA0WENSUDlrN3d3cWpuRFlTVzNBYllJRlFXRjUzWkJvd3RYMFFleGFrTGNzRlhB"
  ],
  "posts": [
-  {
-   "fp": "another gunman kills milwaukee mosque person shooting suspected wounds",
-   "title": "Suspected Gunman Kills One Person and Wounds Another in Milwaukee Mosque Shooting",
-   "source": "WSJ",
-   "at": "2026-12-12T03:55:12.428845+00:00"
-  },
-  {
-   "fp": "concerns daughter fighting girls lawyer police school shooting suspect took",
-   "title": "Suspect in shooting of 2 girls fighting her daughter took concerns to police and school, lawyer says",
-   "source": "AP",
-   "at": "2026-12-12T03:55:14.210652+00:00"
-  },
   {
    "fp": "another attack injures kills milwaukee mosque police targeted year",
    "title": "19-year-old man kills 1 and injures another in a \u2018targeted attack\u2019 at a Milwaukee mosque, police say",
@@ -3201,11 +3189,21 @@
    "title": "\u2018Bad Santa\u2019 stuck in chimney during botched heist claims he was fleeing animal attack: cops",
    "source": "New York Post",
    "at": "2026-12-25T01:27:09.985520+00:00"
+  },
+  {
+   "fp": "billowing erupts explosion fire massive plant power sends smoke",
+   "title": "NYC Con Ed power plant erupts in fire after explosion sends massive smoke billowing into sky",
+   "source": "New York Post",
+   "at": "2026-12-25T08:02:33.168843+00:00"
+  },
+  {
+   "fp": "brief call ceasefire front holiday line respite soldiers ukrainian welcome",
+   "title": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite",
+   "source": "Reuters",
+   "at": "2026-12-25T08:02:34.830441+00:00"
   }
  ],
  "titles": [
-  "another gunman kills milwaukee mosque person shooting suspected wounds",
-  "concerns daughter fighting girls lawyer police school shooting suspect took",
   "another attack injures kills milwaukee mosque police targeted year",
   "avoid bill government live passes senate shutdown updates",
   "avoid government measure passes senate short shutdown term",
@@ -3603,6 +3601,8 @@
   "accounts donated elon land musk shares spacex trump",
   "finish rise second stocks straight week winning",
   "blockade celebrate cubans find hardships holiday little mount sanctions season",
-  "animal attack botched chimney claims cops fleeing heist santa stuck"
+  "animal attack botched chimney claims cops fleeing heist santa stuck",
+  "billowing erupts explosion fire massive plant power sends smoke",
+  "brief call ceasefire front holiday line respite soldiers ukrainian welcome"
  ]
 }
