@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://nypost.com/?post_type=article&p=42137479",
-  "CBMijgFBVV95cUxOeEh3VHJBUW9yQzVjTncwWGNBRkN2U0wtbkJxWHpkU2JXSmE2Ukc2Q25aUXZ3ZVVsN2lPd1JUTnE4ZUNxTDNIMXEwRXJZV01ZVGVwaERxdXdjMTZjWGQxaVpXSTBIWEtoTDNhZXdBcW5ESVdvUGhiLVpXYUFUMHRJQkVWZmNDM29CUS04cUx3",
-  "https://www.bbc.co.uk/news/articles/cqx2wrkyrdn8o#3",
   "https://www.washingtonexaminer.com/?p=4815974",
   "CBMikwFBVV95cUxQdVFZQmxpUGVXLUtXYzR6ZzYzX0Njd0I2bzBVbkJMb2JhcDJkRHJnVGV5eC1Ma0o2djdvZUhROXVpYjRzbTVQUGliYlRINU1kdnJVOXpRd21KdlJYcFQySlR5aWRCc0ZLMjZESjdYOWlrZEpiR0owcTRILVhqNVZZeGtweUNoM21XQndPZEl4Ym1OeTQ",
   "CBMikgFBVV95cUxPOFdEWUhGNDRFUGdCb3hwQ0E2a3g5QTZsUUp3aUQzYU0zS055eUlLdXBfeFI1bUV2elNXMm1najVWVGhaR0owN2lwUlRIZWtqbWZXR0JkVXdNSGRzbVBEbTZjQVFFRkpWZ21SZS1BTlppZTcyQ2gwakZmaGFvOWZMdDVWOW15REZraEZWeU5YenVHdw",
@@ -799,27 +796,12 @@
   "https://nypost.com/?post_type=article&p=42870579",
   "CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA",
   "CBMiswFBVV95cUxPanhYNmVoWjRDUFJFQ0dtNElFZFRjM3ZzenNiN1RwN2NwWXpFb3B5UXpYY19WLS1iYlNpVGRzOGVTWG1Hbm5mbDhzTk9ZeHIxdzFvY2VrNlpYWDdBTzBERU05NlVnMFVLVmhITC1vTU55UEpGV1NnbnVmUE95eG40R2s1aXBBWTlpajlsbk8zM2RLWmdWaFJlbVlWd0lyNFlwQkZaN2JULU9XQmh2bDZJTEhSVQ",
-  "https://nypost.com/?post_type=article&p=42861596"
+  "https://nypost.com/?post_type=article&p=42861596",
+  "CBMipwFBVV95cUxQUmRySTdCamd2MEZHOGxDbmFpbXJSdHFiMUZHYXJZS2xJUXNxMnpSbUVDeVlLSkcwZ21PTmJjUmlYbFFQUjE3NEJ3WE5IWTE1ajRRajctOENSZ2ZmcWVkNW5hZXYxSjRnUXVzamppb1ZaMzRlTnBqRkkzaTZVcDh4cFVhU0pkZFBUWHlwcDNzdkMxNmRQTDdwWlVZUjF0OGZ1M3hiaWZycw",
+  "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+  "https://nypost.com/?post_type=article&p=42873612"
  ],
  "posts": [
-  {
-   "fp": "aside families liberal nominated party schumer senate stepped weeks working",
-   "title": "Liberal Working Families Party nominated AOC for Senate weeks before Schumer stepped aside",
-   "source": "New York Post",
-   "at": "2026-12-13T20:57:55.973097+00:00"
-  },
-  {
-   "fp": "around dispute india litres million released scotch tariff whisky",
-   "title": "UK says around 1 million litres of Scotch whisky released after India tariff dispute",
-   "source": "Reuters",
-   "at": "2026-12-13T20:57:57.812978+00:00"
-  },
-  {
-   "fp": "burnham confront hopes putin summit ukraine",
-   "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
-   "source": "Guardian World",
-   "at": "2026-12-13T20:57:59.609253+00:00"
-  },
   {
    "fp": "angeles democratic mayor nithya raman socialist sworn",
    "title": "Democratic socialist Nithya Raman to be sworn in as Los Angeles mayor",
@@ -3201,12 +3183,27 @@
    "title": "Dems in Congress need to park the anti-Donald Trump hysteria and help the state",
    "source": "New York Post",
    "at": "2026-12-26T21:26:26.492729+00:00"
+  },
+  {
+   "fp": "apartment children florida killed stabbing three",
+   "title": "Three children are among 4 killed in a stabbing at an apartment in Florida",
+   "source": "AP",
+   "at": "2026-12-26T22:34:24.757241+00:00"
+  },
+  {
+   "fp": "beirut breach ceasefire hits israel june military near target worst",
+   "title": "Israel hits \u2018military target\u2019 near Beirut in worst breach of June ceasefire",
+   "source": "Guardian World",
+   "at": "2026-12-26T22:34:26.891971+00:00"
+  },
+  {
+   "fp": "about bragging christmas dead hustle inside like tech torched",
+   "title": "SF tech bro torched for bragging about Christmas Day hustle: \u2018What\u2019s it like to be dead inside?\u2019",
+   "source": "New York Post",
+   "at": "2026-12-26T22:34:28.639104+00:00"
   }
  ],
  "titles": [
-  "aside families liberal nominated party schumer senate stepped weeks working",
-  "around dispute india litres million released scotch tariff whisky",
-  "burnham confront hopes putin summit ukraine",
   "angeles democratic mayor nithya raman socialist sworn",
   "2028 democratic field harris leads poll primary rubio tied vance",
   "broadcaster dead life mouth padres saves",
@@ -3603,6 +3600,9 @@
   "authorities blaze christmas fueled home inferno kills nursing oxygen residents tanks",
   "houthi intercepted killed missile riyadh shrapnel women",
   "fire gaza israeli kills least mideast news other people",
-  "anti congress dems donald help hysteria need park state trump"
+  "anti congress dems donald help hysteria need park state trump",
+  "apartment children florida killed stabbing three",
+  "beirut breach ceasefire hits israel june military near target worst",
+  "about bragging christmas dead hustle inside like tech torched"
  ]
 }
