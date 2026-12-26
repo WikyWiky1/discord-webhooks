@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://nypost.com/?post_type=article&p=42115167",
   "https://nypost.com/?post_type=article&p=42137479",
   "CBMijgFBVV95cUxOeEh3VHJBUW9yQzVjTncwWGNBRkN2U0wtbkJxWHpkU2JXSmE2Ukc2Q25aUXZ3ZVVsN2lPd1JUTnE4ZUNxTDNIMXEwRXJZV01ZVGVwaERxdXdjMTZjWGQxaVpXSTBIWEtoTDNhZXdBcW5ESVdvUGhiLVpXYUFUMHRJQkVWZmNDM29CUS04cUx3",
   "https://www.bbc.co.uk/news/articles/cqx2wrkyrdn8o#3",
@@ -799,15 +798,10 @@
   "CBMiZ0FVX3lxTFA4c3VLTnBNOWtnNmNqVFdDV3NucGNKNDJZYXpCS2d5cXd0MXZOdW9zNFRvRWJJa0Y0bEFyM0NWbERURGZEVnlHQVhHcjlycVl3dGhpYzQ5SnlBamtRRDVLRk1LZHljUFE",
   "https://nypost.com/?post_type=article&p=42870579",
   "CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA",
-  "CBMiswFBVV95cUxPanhYNmVoWjRDUFJFQ0dtNElFZFRjM3ZzenNiN1RwN2NwWXpFb3B5UXpYY19WLS1iYlNpVGRzOGVTWG1Hbm5mbDhzTk9ZeHIxdzFvY2VrNlpYWDdBTzBERU05NlVnMFVLVmhITC1vTU55UEpGV1NnbnVmUE95eG40R2s1aXBBWTlpajlsbk8zM2RLWmdWaFJlbVlWd0lyNFlwQkZaN2JULU9XQmh2bDZJTEhSVQ"
+  "CBMiswFBVV95cUxPanhYNmVoWjRDUFJFQ0dtNElFZFRjM3ZzenNiN1RwN2NwWXpFb3B5UXpYY19WLS1iYlNpVGRzOGVTWG1Hbm5mbDhzTk9ZeHIxdzFvY2VrNlpYWDdBTzBERU05NlVnMFVLVmhITC1vTU55UEpGV1NnbnVmUE95eG40R2s1aXBBWTlpajlsbk8zM2RLWmdWaFJlbVlWd0lyNFlwQkZaN2JULU9XQmh2bDZJTEhSVQ",
+  "https://nypost.com/?post_type=article&p=42861596"
  ],
  "posts": [
-  {
-   "fp": "chuck congress fueled leaves legacy radical rage schumer shameful",
-   "title": "Chuck Schumer leaves a radical, rage-fueled Congress as his shameful legacy",
-   "source": "New York Post",
-   "at": "2026-12-13T20:57:54.194823+00:00"
-  },
   {
    "fp": "aside families liberal nominated party schumer senate stepped weeks working",
    "title": "Liberal Working Families Party nominated AOC for Senate weeks before Schumer stepped aside",
@@ -3201,10 +3195,15 @@
    "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
    "source": "AP",
    "at": "2026-12-26T18:55:40.033292+00:00"
+  },
+  {
+   "fp": "anti congress dems donald help hysteria need park state trump",
+   "title": "Dems in Congress need to park the anti-Donald Trump hysteria and help the state",
+   "source": "New York Post",
+   "at": "2026-12-26T21:26:26.492729+00:00"
   }
  ],
  "titles": [
-  "chuck congress fueled leaves legacy radical rage schumer shameful",
   "aside families liberal nominated party schumer senate stepped weeks working",
   "around dispute india litres million released scotch tariff whisky",
   "burnham confront hopes putin summit ukraine",
@@ -3603,6 +3602,7 @@
   "children families five floods grieve killed kinshasa",
   "authorities blaze christmas fueled home inferno kills nursing oxygen residents tanks",
   "houthi intercepted killed missile riyadh shrapnel women",
-  "fire gaza israeli kills least mideast news other people"
+  "fire gaza israeli kills least mideast news other people",
+  "anti congress dems donald help hysteria need park state trump"
  ]
 }
