@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.theguardian.com/australia-news/2026/nov/24/nine-datacentre-projects-awaiting-approval-victoria-election",
-  "CBMiqwFBVV95cUxNenVjUUFKNWN2MmhnTlZNMVFwMWJFWDZqYUltX1UyRDhDNGsxSjVadWVYbWhyZEVaYmRhWW41Z2trakUwTG5YMmtGb25kQlRsTjZ1Unl3N2FlSVFMS21XS1BDMGpXb0tjenAyblkxUzcwRzdYYmJESTcxT1VpLVVERzFFQXZodXJjcGoyYzFUUm45Rm8yb3IxSGUza2F3VEhsRW1hNzNtOHU2Y0U",
-  "https://nypost.com/?post_type=article&p=42109173",
   "CBMiugFBVV95cUxNdUdBTGhVT2V5cDcydUZMX2NTdTkxVDBJSHdCMUgwNXBibGhQc28zdktpLXA2dGVUYzRzV3hpMld1U29KempSNUswd2dNYVdITlFxV2NycEkwbnlpZkdPSDNicVRKM3NCU2l0M0hoWU13UTZkbTAtX2JFempxaUtFbjdTZGMxT2lXM2g3dkR4cy1UYnVfZ09kOWpTNGxtUEZZOTRPaXhENlZ6OGt2ZF94d0RCVjdOSldfc0E",
   "CBMiYkFVX3lxTE9VVXdTYThQUmRRUjRqRy1nQmNua3U0TjVxZUwxR3BLcFdnZzV5MXctZkdNNHl3eUdlaWg0aGVfakEzcUM5cmJUR2pnUkhQTWlBa2hFa0ZkMmFRdnVjS0hvOUpn",
   "https://thehill.com/?p=6240523",
@@ -799,27 +796,12 @@
   "CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ",
   "https://nypost.com/?post_type=article&p=42862137",
   "CBMimwFBVV95cUxNQXBtN1g2NXBES0lfRnhsQXJJa3FrN0VURlpOS0NIYlNmeTYzTTZBRU05U1R0ODZLbDBtT1NqcWNaOHQxNk9RVzBnbVFNcFphbEY4bG43RjVFTDZmRW9ham9JelJGbUZsdUY3eXRHQTE3TXhSZ1E4eEowNnJ2Y2d1bWRPWEd2SlNtclBZRmZ6WFhJU2VJTThadXE0QQ",
-  "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo#0"
+  "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo#0",
+  "CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn",
+  "https://www.washingtonexaminer.com/?p=4844800",
+  "https://www.bbc.co.uk/news/articles/cmy5530nvexxo#1"
  ],
  "posts": [
-  {
-   "fp": "agree belgian budget cost cutting failure government resigns",
-   "title": "Belgian government resigns after failure to agree cost-cutting budget",
-   "source": "Guardian World",
-   "at": "2026-12-12T19:10:24.414675+00:00"
-  },
-  {
-   "fp": "blasts explosives injure kill plant serbian",
-   "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700",
-   "source": "Reuters",
-   "at": "2026-12-12T19:10:26.132692+00:00"
-  },
-  {
-   "fp": "averts bill deadline government keeps march next open shutdown signs trump",
-   "title": "Trump signs bill that keeps the government open and averts shutdown. The next deadline is in March",
-   "source": "AP",
-   "at": "2026-12-12T19:10:27.887259+00:00"
-  },
   {
    "fp": "army attends avoid bill funding game live navy shutdown signs trump updates",
    "title": "Live updates: Trump attends Army-Navy game, signs funding bill to avoid shutdown",
@@ -3201,12 +3183,27 @@
    "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
    "source": "BBC World",
    "at": "2026-12-26T01:14:14.463346+00:00"
+  },
+  {
+   "fp": "army attack boko chadian haram kills soldiers statement",
+   "title": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
+   "source": "Reuters World",
+   "at": "2026-12-26T07:19:16.230876+00:00"
+  },
+  {
+   "fp": "ceasefire christmas ends kyiv launches russia shortly strikes",
+   "title": "Russia launches strikes on Kyiv shortly after Christmas ceasefire ends",
+   "source": "Washington Examiner",
+   "at": "2026-12-26T07:19:17.954995+00:00"
+  },
+  {
+   "fp": "brazil elderly fire home killed least retirement southern",
+   "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+   "source": "BBC World",
+   "at": "2026-12-26T07:19:19.755231+00:00"
   }
  ],
  "titles": [
-  "agree belgian budget cost cutting failure government resigns",
-  "blasts explosives injure kill plant serbian",
-  "averts bill deadline government keeps march next open shutdown signs trump",
   "army attends avoid bill funding game live navy shutdown signs trump updates",
   "blasts describe explosion homes rocking screams serbia survivors waking",
   "ahead dead golf joining oklahoma prospect ryan sister state",
@@ -3603,6 +3600,9 @@
   "ceasefire christmas kyiv mayor missiles struck",
   "blaze christmas destroyed family fast home killed moving",
   "ceasefire christmas ends hour missiles russian ukraine",
-  "attack ceasefire christmas expires kyiv launches missile russia"
+  "attack ceasefire christmas expires kyiv launches missile russia",
+  "army attack boko chadian haram kills soldiers statement",
+  "ceasefire christmas ends kyiv launches russia shortly strikes",
+  "brazil elderly fire home killed least retirement southern"
  ]
 }
