@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.theguardian.com/us-news/live/2026/nov/25/donald-trump-jensen-huang-nvidia-pardon-senate-hearing-iowa-abdul-el-sayed-latest-news-updates",
-  "https://www.theguardian.com/business/2026/nov/25/poundland-administration-jobs-at-risk-gordon-brothers",
-  "CBMitAFBVV95cUxQYlhQMFFISGFSRC1TVkJtS2FtWXl1anZubHJfTnY1VzdiaG5fV2J3MGlWZk84RWUtQUQtRG1DR3Z2b2swWjdacE8zRG1xcHFHN0p3Q25GX3dMTHByRTBnSGl6dHBkcDQxZHF3VF8tMmVLVG5jRm50aGtndHBhWEFaUkFaaVJoZkp1aW8zMDFpVlZlODhqeXhwVG1TV0VNd2Frb2ZsUmg1R0wyb2VxclNscVVRMzc",
   "https://thehill.com/?p=6240832",
   "https://www.bbc.co.uk/news/articles/ckp80mjr9emyo#1",
   "CBMilAFBVV95cUxPa3Jzb2VHSk9lV2k4UlRIWXRJdHBSUzE5a2JjYjc0dWVIRlpmY0dmVjNCSGk5MktVREE1UnNXaHZEb2c2bUFBeV9Oa0tuR2JwYU1rYzdJYXNSVEt3dEJ3cHhnNzZxaFE2YjRJM1FISE0zQlNzWHhQMHRmaW10cGNxamJabUExME9sSFpqMHJpc19kTm9X",
@@ -799,27 +796,12 @@
   "https://nypost.com/?post_type=article&p=42869400",
   "CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3",
   "CBMilgFBVV95cUxOekJwZUhjRVJ1ejVwQ3U4Z1JlYmtkMG82WmJWRW5HTFJoNTZLNlczYVV4YXhaNUQ4YnF6dVhHbThjZHJucDV5ck9sd1YybnAzOEdfekpPenRQeU91MHJEUXhTQWxDZWFWeFl2LWJ1R3BiQkEwWlM5WkpBdFdnVnVNd3RJNjRKdGJuTW9HZWlhd3ZkLWFGa2c",
-  "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline"
+  "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+  "https://nypost.com/?post_type=article&p=42800177",
+  "CBMiZ0FVX3lxTFBJMzVld21PclRyTVZMWFN3b3Q1MUdPTmtpMHpEalZwai1naXBKcHRfbGF4STdtMXNXcUl2VU9pMGdfSk43b09HV3k5TGxkUFFpZDUwV2pfQlRqNkZJcnZwcXd5bVc4eFE",
+  "https://thehill.com/?p=6302553"
  ],
  "posts": [
-  {
-   "fp": "edition journal print street wall",
-   "title": "Print Edition | Wall Street Journal",
-   "source": "WSJ",
-   "at": "2026-12-13T05:49:52.719723+00:00"
-  },
-  {
-   "fp": "ahead decision stocks",
-   "title": "U.S. Stocks Up Ahead of Fed Decision",
-   "source": "WSJ",
-   "at": "2026-12-13T05:49:54.465900+00:00"
-  },
-  {
-   "fp": "blake flips house louisiana miguez redistricted runoff seat",
-   "title": "Blake Miguez flips redistricted House seat in Louisiana runoff",
-   "source": "Washington Examiner",
-   "at": "2026-12-13T05:49:56.161140+00:00"
-  },
   {
    "fp": "congressional district firment gabe louisiana media projects republican runoff wins",
    "title": "Republican Gabe Firment wins runoff for Louisiana's 5th Congressional District, US media projects",
@@ -3201,12 +3183,27 @@
    "title": "China hopes boosting childcare will address looming demographic crisis",
    "source": "Guardian World",
    "at": "2026-12-26T16:47:52.820697+00:00"
+  },
+  {
+   "fp": "congress democracy dems even move taking wreck",
+   "title": "Dems move to wreck democracy even before taking over Congress",
+   "source": "New York Post",
+   "at": "2026-12-26T17:23:31.639620+00:00"
+  },
+  {
+   "fp": "accelerating bayer discovery empowering people",
+   "title": "Bayer's CEO on AI: Empowering people, accelerating discovery",
+   "source": "Reuters World",
+   "at": "2026-12-26T17:23:33.418945+00:00"
+  },
+  {
+   "fp": "action builds congress cuba live military potential tension updates",
+   "title": "Live updates: Tension builds up in Congress over potential military action in Cuba",
+   "source": "The Hill",
+   "at": "2026-12-26T17:23:35.356216+00:00"
   }
  ],
  "titles": [
-  "edition journal print street wall",
-  "ahead decision stocks",
-  "blake flips house louisiana miguez redistricted runoff seat",
   "congressional district firment gabe louisiana media projects republican runoff wins",
   "elections following house louisiana midterms pair republicans runoff seats shellacking",
   "firment gabe house letlow louisiana republican runoff succeed wins",
@@ -3603,6 +3600,9 @@
   "another argument christmas cops dead diners house injured leaves shooting waffle",
   "killed medical school seven sources strike taiz yemen",
   "attack energy europe grid guard races",
-  "address boosting childcare china crisis demographic hopes looming"
+  "address boosting childcare china crisis demographic hopes looming",
+  "congress democracy dems even move taking wreck",
+  "accelerating bayer discovery empowering people",
+  "action builds congress cuba live military potential tension updates"
  ]
 }
