@@ -1,0 +1,72 @@
+name: Announce Lull Water
+
+# Manual button only. There is no schedule, so it never posts by itself.
+# It borrows Free Game Alert's look and channel, but it does not change
+# free_games.py, freegames.yml or seen.json.
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'What should this run do?'
+        type: choice
+        required: true
+        default: 'preview (no posting)'
+        options:
+          - 'preview (no posting)'
+          - 'post to Discord'
+
+# Read only: this workflow cannot commit anything to the repo.
+permissions:
+  contents: read
+
+concurrency:
+  group: announce-lull-water
+  cancel-in-progress: false
+
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v5
+
+      - name: Announce Lull Water
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.GAMES_WEBHOOK }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.error
+          import free_games as fg
+
+          embed = fg.build_embed(fg.make_offer(
+              title="Lull Water",
+              url="https://wikywiky1.github.io/Pocket-Angler/",
+              description=(
+                  "A calm 3D fishing game made for your phone. Wander, cast, "
+                  "let it go. Start in the islands, then unlock the Amazon, a "
+                  "fjord, Japan and the Ozarks. No download, no account, just "
+                  "tap and play."
+              ),
+              image="https://wikywiky1.github.io/Pocket-Angler/share.jpg",
+              ends=None,
+              store="WikyWiky Studios",
+              ends_text="free forever",
+          ))
+
+          if os.environ.get("MODE") != "post to Discord":
+              print("--- preview only, nothing was posted ---")
+              print(json.dumps(embed, indent=2, ensure_ascii=False))
+              sys.exit(0)
+
+          webhook = os.environ.get("DISCORD_WEBHOOK", "").strip()
+          if not webhook:
+              sys.exit("GAMES_WEBHOOK is not set.")
+          try:
+              fg.post(webhook, [embed], content=fg.HEADER)
+          except urllib.error.HTTPError as err:
+              sys.exit(f"Discord rejected the post: HTTP {err.code}")
+          PY
