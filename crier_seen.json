@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://thehill.com/?p=6240998",
-  "https://www.washingtonexaminer.com/?p=4815558",
   "https://www.theguardian.com/world/live/2026/nov/27/zelenskyy-putin-trump-comments-russia-ukraine-latest-news-updates",
   "CBMivAFBVV95cUxQZlFOVkZidW11cWF5bnp4dktKSGE0MG43eWZhOGxuckt4QnlxcHNNTHlSTlFnR2lFWDVRNzlvcEdyZk5DdlM0Y3BDdzJGQVlkQXFCN0VmMVRTeXNHT3F6bU0zb3hwbkZoT1ExV2VfZnNQR2lBRER1bDVWZ010OFFqZTNWRElaRG43dlNfQVN3RGNqS1JFcWlSY0dLbU5LOGRWZ01SdHoxTF8xNEFORk1vLXRUYkVlMTBRekFLTQ",
   "CBMiiwFBVV95cUxQYWpQZWdrVnR3WVdQSnc3NGNodkN1S3FFSnEtbmNkVXJYbFNZTkRUUk1qdG9Ub0tlc0pKLWotZXNOM1hCTFEyX3dvMWJJNmpma1ZpbFlXdTFoZ2VZQ3FZT3NRR0VyVTY5VGJhandDWTZ1Z1RiVDgyTVE5a1IwSlBtRGxXRUVQODhibWVN",
@@ -799,21 +797,11 @@
   "CBMirgFBVV95cUxONDFmWEpMREw4bnNHSUxFZndSaml6MkUtd2tmYTQ0cHBVMHk4Ymt2azZhbUNVUkJqNE5ONkZBQVhzTTcwRDZkVzdaa2s4ZXlqNmFDNUZnenU2a0lxT0Jkc2JlSFFBaHBzUldWZVNHTW5DZURxSXRGaVN1OGVLNUkyU1Y2bC1rR0Q4QzlIWV9Hbmx4MjBkSzBpMXFXOXo5YlVxaFU0SjhGNEtDbTUxRkE",
   "CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY",
   "https://nypost.com/?post_type=article&p=42886195",
-  "https://pagesix.com/?post_type=article&p=9626030"
+  "https://pagesix.com/?post_type=article&p=9626030",
+  "CBMitAFBVV95cUxQVW5FaU16ZGNmVmFxbm9DOUFtbk5wYnBmWEQ0TTluWVIzNGgzamdXcFlyTEpBSkdaSElhOHF3NHFGMHlrbzVIekowandJNDNGd3dJZjhmbFl1ckhiSFh1UjUtUG41V1lVbm1YZGVrTm9zS2Y2b09UMkJKUmcyX2dsX2ZuQnhFRGRHQ0lNOGJVbFBZY3VxY2hsQnR6c1NyanU3eDB4NXc2S1lraEtXdXVVSnlqOVQ",
+  "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail"
  ],
  "posts": [
-  {
-   "fp": "back backed college house overhaul senate sends sports trump",
-   "title": "House sends Trump-backed college sports overhaul back to Senate",
-   "source": "Washington Examiner",
-   "at": "2026-12-16T05:36:50.571868+00:00"
-  },
-  {
-   "fp": "athletes bill buyouts coaches college house international limits passes revised sports",
-   "title": "House passes revised college sports bill with limits on international athletes and coaches\u2019 buyouts",
-   "source": "AP",
-   "at": "2026-12-16T05:36:52.245481+00:00"
-  },
   {
    "fp": "2025 angeles chemicals forever found high levels wake wildfires",
    "title": "High levels of \u2018forever chemicals\u2019 found in wake of 2025 Los Angeles wildfires",
@@ -3201,11 +3189,21 @@
    "title": "\u2018Making the Band\u2019 star Denosh Bennett dead at 50",
    "source": "New York Post",
    "at": "2026-12-27T19:58:41.120086+00:00"
+  },
+  {
+   "fp": "ahead cameroon concert french kills least people rapper stampede tiakola",
+   "title": "A stampede ahead of French rapper Tiakola\u2019s concert in Cameroon kills at least 21 people",
+   "source": "AP",
+   "at": "2026-12-27T23:31:17.139114+00:00"
+  },
+  {
+   "fp": "accused crash driving family home jail killed wrongfully",
+   "title": "US family killed in crash while driving wrongfully accused son home from jail",
+   "source": "Guardian World",
+   "at": "2026-12-27T23:31:18.926673+00:00"
   }
  ],
  "titles": [
-  "back backed college house overhaul senate sends sports trump",
-  "athletes bill buyouts coaches college house international limits passes revised sports",
   "2025 angeles chemicals forever found high levels wake wildfires",
   "coastguard collapse head officers plan rescue resigns strip",
   "alex charges enough frey murder pretti shooting",
@@ -3603,6 +3601,8 @@
   "attack claim houthis power responsibility saudi station",
   "attack cuba democrats republicans trump warn",
   "another appalachia case coach football fugitive manhunt murder stirs vanished",
-  "band bennett dead denosh making star"
+  "band bennett dead denosh making star",
+  "ahead cameroon concert french kills least people rapper stampede tiakola",
+  "accused crash driving family home jail killed wrongfully"
  ]
 }
