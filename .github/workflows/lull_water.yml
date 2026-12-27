@@ -56,6 +56,32 @@ jobs:
               store="WikyWiky Studios",
               ends_text="free forever",
           ))
+          embed["fields"] = [
+              {
+                  "name": "📱 Make it an app on iPhone",
+                  "value": (
+                      "1. Open the link in **Safari**, not inside Discord\n"
+                      "2. Tap **•••**, then **Share**\n"
+                      "3. Scroll down (or tap **More**) and tap "
+                      "**Add to Home Screen**\n"
+                      "4. Leave **Open as Web App** on, then tap **Add**"
+                  ),
+              },
+              {
+                  "name": "🤖 On Android",
+                  "value": (
+                      "Open it in **Chrome**, tap **⋮**, then "
+                      "**Add to Home screen**"
+                  ),
+              },
+              {
+                  "name": "💾 Do this before you start fishing",
+                  "value": (
+                      "The app may keep its own journal, separate from "
+                      "the browser."
+                  ),
+              },
+          ]
 
           if os.environ.get("MODE") != "post to Discord":
               print("--- preview only, nothing was posted ---")
