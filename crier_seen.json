@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://www.theguardian.com/world/live/2026/nov/27/zelenskyy-putin-trump-comments-russia-ukraine-latest-news-updates",
-  "CBMivAFBVV95cUxQZlFOVkZidW11cWF5bnp4dktKSGE0MG43eWZhOGxuckt4QnlxcHNNTHlSTlFnR2lFWDVRNzlvcEdyZk5DdlM0Y3BDdzJGQVlkQXFCN0VmMVRTeXNHT3F6bU0zb3hwbkZoT1ExV2VfZnNQR2lBRER1bDVWZ010OFFqZTNWRElaRG43dlNfQVN3RGNqS1JFcWlSY0dLbU5LOGRWZ01SdHoxTF8xNEFORk1vLXRUYkVlMTBRekFLTQ",
   "CBMiiwFBVV95cUxQYWpQZWdrVnR3WVdQSnc3NGNodkN1S3FFSnEtbmNkVXJYbFNZTkRUUk1qdG9Ub0tlc0pKLWotZXNOM1hCTFEyX3dvMWJJNmpma1ZpbFlXdTFoZ2VZQ3FZT3NRR0VyVTY5VGJhandDWTZ1Z1RiVDgyTVE5a1IwSlBtRGxXRUVQODhibWVN",
   "https://pagesix.com/?post_type=article&p=9445629",
   "https://news.sky.com/story/son-of-hamas-chief-and-his-family-survive-israeli-airstrike-group-says-13617394",
@@ -799,21 +797,11 @@
   "https://nypost.com/?post_type=article&p=42886195",
   "https://pagesix.com/?post_type=article&p=9626030",
   "CBMitAFBVV95cUxQVW5FaU16ZGNmVmFxbm9DOUFtbk5wYnBmWEQ0TTluWVIzNGgzamdXcFlyTEpBSkdaSElhOHF3NHFGMHlrbzVIekowandJNDNGd3dJZjhmbFl1ckhiSFh1UjUtUG41V1lVbm1YZGVrTm9zS2Y2b09UMkJKUmcyX2dsX2ZuQnhFRGRHQ0lNOGJVbFBZY3VxY2hsQnR6c1NyanU3eDB4NXc2S1lraEtXdXVVSnlqOVQ",
-  "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail"
+  "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
+  "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+  "https://thehill.com/?p=6303159"
  ],
  "posts": [
-  {
-   "fp": "2025 angeles chemicals forever found high levels wake wildfires",
-   "title": "High levels of \u2018forever chemicals\u2019 found in wake of 2025 Los Angeles wildfires",
-   "source": "Guardian World",
-   "at": "2026-12-16T14:59:25.233514+00:00"
-  },
-  {
-   "fp": "coastguard collapse head officers plan rescue resigns strip",
-   "title": "Head of UK coastguard resigns after collapse of plan to strip rescue officers of pay",
-   "source": "Guardian World",
-   "at": "2026-12-16T14:59:27.150204+00:00"
-  },
   {
    "fp": "alex charges enough frey murder pretti shooting",
    "title": "Frey: Murder charges in Alex Pretti shooting 'not enough'",
@@ -3201,11 +3189,21 @@
    "title": "US family killed in crash while driving wrongfully accused son home from jail",
    "source": "Guardian World",
    "at": "2026-12-27T23:31:18.926673+00:00"
+  },
+  {
+   "fp": "declares election newcomer political presidential serbia victory",
+   "title": "Political newcomer Sai\u010di\u0107 declares victory in Serbia\u2019s presidential election",
+   "source": "Guardian World",
+   "at": "2026-12-28T00:37:46.304812+00:00"
+  },
+  {
+   "fp": "cuba economic likely sanctions schmitt stick",
+   "title": "Schmitt says US likely to stick with economic sanctions on Cuba",
+   "source": "The Hill",
+   "at": "2026-12-28T00:37:48.057166+00:00"
   }
  ],
  "titles": [
-  "2025 angeles chemicals forever found high levels wake wildfires",
-  "coastguard collapse head officers plan rescue resigns strip",
   "alex charges enough frey murder pretti shooting",
   "baby charged couple florida kills nursery raccoon",
   "aging collapse corrupt cuba revolution verge",
@@ -3603,6 +3601,8 @@
   "another appalachia case coach football fugitive manhunt murder stirs vanished",
   "band bennett dead denosh making star",
   "ahead cameroon concert french kills least people rapper stampede tiakola",
-  "accused crash driving family home jail killed wrongfully"
+  "accused crash driving family home jail killed wrongfully",
+  "declares election newcomer political presidential serbia victory",
+  "cuba economic likely sanctions schmitt stick"
  ]
 }
