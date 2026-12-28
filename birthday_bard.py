@@ -7,14 +7,15 @@ Never mentions age or birth year — just the celebration. 🎂
 
 Environment variables:
   BIRTHDAY_BARD_WEBHOOK   (required)  Discord webhook URL
+  BIRTHDAY_LIST           (required)  the birthday list, as one line of JSON
   BARD_MODE               (optional)  check | force | online | preview | list
   BARD_NAME               (optional)  name to use with preview mode
 
 Usage:
   python birthday_bard.py                    # normal daily check
   python birthday_bard.py --online           # posts "Birthday Bard is online."
-  python birthday_bard.py --preview WikyWiky # preview one person's greeting
-  python birthday_bard.py --list             # print upcoming birthdays (no post)
+  python birthday_bard.py --preview TheirName # preview one person's greeting
+  python birthday_bard.py --list             # check the list loads (no names, no post)
   python birthday_bard.py --force            # post today, ignore floor + dedup
 """
 
@@ -38,27 +39,33 @@ except ImportError:  # pragma: no cover
 
 
 # ══════════════════════════════════════════════════════════════════════
-#  🎂  THE BIRTHDAY LIST  —  EDIT THIS PART
+#  🎂  THE BIRTHDAY LIST  —  NOT IN THIS FILE
 # ══════════════════════════════════════════════════════════════════════
 #
-#  To add someone, copy a line and change it. Only two things are required:
+#  This repo is public, so the list lives in a GitHub secret named
+#  BIRTHDAY_LIST. It is one line of JSON:
 #
-#      {"name": "TheirName", "date": "MM/DD"},
+#      [{"name": "TheirName", "date": "MM/DD"}, {"name": ...}]
 #
-#  Optional extras you can tack on:
+#  Optional extras for each person:
 #
 #      "id":   "123456789012345678"   -> @pings them (right-click user →
 #                                        Copy User ID; needs Developer Mode on)
 #      "note": "custom line for them" -> a personal message under the greeting
+#
+#  To change it, edit your private copy and paste the WHOLE list back into
+#  the secret, then run the workflow in 'list' mode to check it.
 #
 #  Dates are MONTH/DAY. The year is deliberately not stored — the Bard
 #  never announces anyone's age.
 #
 #  Feb 29 birthdays are automatically celebrated on Feb 28 in non-leap years.
 #
+#  Logs are public too: never print a name, date or note from this list.
+#
 # ══════════════════════════════════════════════════════════════════════
 
-BIRTHDAYS = []
+BIRTHDAYS: list[dict] = []   # filled from the secret when the script starts
 
 
 # ══════════════════════════════════════════════════════════════════════
@@ -141,11 +148,12 @@ def load_state() -> dict:
             if not isinstance(data, dict):
                 raise ValueError("state file is not a JSON object")
             data.setdefault("last_run_date", None)
-            data.setdefault("last_posted_date", None)
+            # Older versions stored this. It gave away birthdays publicly.
+            data.pop("last_posted_date", None)
             return data
         except (json.JSONDecodeError, OSError, ValueError) as exc:
             print(f"[Birthday Bard] ⚠️  Could not read state ({exc}); starting fresh.")
-    return {"last_run_date": None, "last_posted_date": None}
+    return {"last_run_date": None}
 
 
 def save_state(state: dict) -> None:
@@ -170,7 +178,6 @@ def print_diagnostics(state: dict) -> None:
     print(f"[Birthday Bard]   Chicago now : {now_local:%Y-%m-%d %H:%M %Z}")
     print(f"[Birthday Bard]   fire floor  : {FIRE_HOUR_MIN:02d}:00 local (no ceiling)")
     print(f"[Birthday Bard]   last run    : {state.get('last_run_date')}")
-    print(f"[Birthday Bard]   last posted : {state.get('last_posted_date')}")
     print("[Birthday Bard] ─────────────────────────────────────────────")
 
 
@@ -197,24 +204,47 @@ def parse_md(raw: str) -> tuple[int, int] | None:
     return month, day
 
 
+def load_birthdays() -> bool:
+    """Fill BIRTHDAYS from the secret. Prints what went wrong, never the contents."""
+    raw = os.environ.get("BIRTHDAY_LIST", "").strip()
+    if not raw:
+        print("[Birthday Bard] ❌  BIRTHDAY_LIST is not set.")
+        return False
+    try:
+        people = json.loads(raw)
+    except ValueError as exc:
+        where = f" near character {exc.pos}" if isinstance(exc, json.JSONDecodeError) else ""
+        print(f"[Birthday Bard] ❌  BIRTHDAY_LIST is not valid JSON{where}.")
+        return False
+    if not isinstance(people, list) or not people:
+        print("[Birthday Bard] ❌  BIRTHDAY_LIST must be a list with at least one person.")
+        return False
+    BIRTHDAYS[:] = people
+    return True
+
+
 def validate_list() -> list[str]:
-    """Return a list of human-readable problems with BIRTHDAYS."""
+    """Drop unusable entries from BIRTHDAYS and describe them by position only."""
     problems: list[str] = []
     seen_names: set[str] = set()
+    good: list[dict] = []
 
     for i, person in enumerate(BIRTHDAYS, start=1):
-        name = str(person.get("name", "")).strip()
-        if not name:
-            problems.append(f"Entry #{i}: missing a 'name'.")
+        if not isinstance(person, dict):
+            problems.append(f"Entry #{i}: not a person entry.")
             continue
-        if name.lower() in seen_names:
-            problems.append(f"Entry #{i} ({name}): duplicate name.")
-        seen_names.add(name.lower())
+        name = person.get("name")
+        if not isinstance(name, str) or not name.strip():
+            problems.append(f"Entry #{i}: missing a 'name'.")
+        elif name.strip().lower() in seen_names:
+            problems.append(f"Entry #{i}: duplicate name.")
+        elif parse_md(person.get("date", "")) is None:
+            problems.append(f"Entry #{i}: bad date — expected \"MM/DD\".")
+        else:
+            seen_names.add(name.strip().lower())
+            good.append(person)
 
-        if parse_md(person.get("date", "")) is None:
-            problems.append(
-                f"Entry #{i} ({name}): bad date {person.get('date')!r} — expected \"MM/DD\"."
-            )
+    BIRTHDAYS[:] = good
     return problems
 
 
@@ -233,26 +263,6 @@ def celebrates_today(person: dict, today: date) -> bool:
 
 def todays_birthdays(today: date) -> list[dict]:
     return [p for p in BIRTHDAYS if celebrates_today(p, today)]
-
-
-def days_until(person: dict, today: date) -> int | None:
-    md = parse_md(person.get("date", ""))
-    if md is None:
-        return None
-    month, day = md
-    if month == 2 and day == 29 and not calendar.isleap(today.year):
-        month, day = 2, 28
-
-    try:
-        upcoming = date(today.year, month, day)
-    except ValueError:
-        return None
-    if upcoming < today:
-        try:
-            upcoming = date(today.year + 1, month, day)
-        except ValueError:
-            upcoming = date(today.year + 1, 2, 28)
-    return (upcoming - today).days
 
 
 # ══════════════════════════════════════════════════════════════════════
@@ -338,7 +348,7 @@ def fire_webhook(payload: dict) -> bool:
         print("[Birthday Bard] ✅  Webhook fired successfully.")
         return True
 
-    print(f"[Birthday Bard] ❌  Discord returned {r.status_code}: {r.text[:400]}")
+    print(f"[Birthday Bard] ❌  Discord returned {r.status_code}.")
     return False
 
 
@@ -351,38 +361,30 @@ def mode_online() -> int:
     return 0 if fire_webhook({"embeds": [build_online_embed()]}) else 1
 
 
+def preview_name_from_event() -> str:
+    """Read the name typed into the Run workflow box. It comes from GitHub's
+    event file because anything passed through 'env:' is printed in the log."""
+    try:
+        with open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8") as f:
+            return str((json.load(f).get("inputs") or {}).get("name") or "").strip()
+    except (KeyError, OSError, ValueError, AttributeError):
+        return ""
+
+
 def mode_preview(name: str) -> int:
     target = name.strip().lower()
-    match = next((p for p in BIRTHDAYS if p["name"].lower() == target), None)
+    match = next((p for p in BIRTHDAYS if p["name"].strip().lower() == target), None)
 
     if not match:
-        close = [p["name"] for p in BIRTHDAYS if target in p["name"].lower()]
-        print(f"[Birthday Bard] ❌  No one named {name!r} on the list.")
-        if close:
-            print(f"[Birthday Bard] 💡  Did you mean: {', '.join(close)}?")
-        else:
-            print(f"[Birthday Bard] 📋  Names: {', '.join(p['name'] for p in BIRTHDAYS)}")
+        print("[Birthday Bard] ❌  That name is not on the list. Nothing was posted.")
         return 1
 
-    print(f"[Birthday Bard] 👀  Previewing greeting for {match['name']}.")
+    print("[Birthday Bard] 👀  Previewing one greeting.")
     return 0 if fire_webhook(build_payload([match])) else 1
 
 
 def mode_list() -> int:
-    today = datetime.now(TIMEZONE).date()
-    rows = []
-    for p in BIRTHDAYS:
-        d = days_until(p, today)
-        rows.append((d if d is not None else 9999, p))
-    rows.sort(key=lambda x: x[0])
-
-    print(f"\n🎂  Birthday list — {len(BIRTHDAYS)} people (today is {today:%b %d})\n")
-    print(f"    {'NAME':<16} {'DATE':<8} {'UP NEXT IN'}")
-    print("    " + "─" * 40)
-    for d, p in rows:
-        when = "today! 🎉" if d == 0 else (f"{d} days" if d != 9999 else "⚠️ bad date")
-        print(f"    {p['name']:<16} {p['date']:<8} {when}")
-    print()
+    print(f"[Birthday Bard] 📋  {len(BIRTHDAYS)} birthday(s) loaded and ready. Nothing was posted.")
     return 0
 
 
@@ -420,13 +422,10 @@ def mode_check(forced: bool) -> int:
     people = todays_birthdays(today)
 
     if not people:
-        print(f"[Birthday Bard] 🌙  No birthdays today ({today:%b %d}). Resting.")
+        print("[Birthday Bard] 🌙  No birthdays today. Resting.")
         state["last_run_date"] = today_str
         save_state(state)
         return 0
-
-    names = ", ".join(p["name"] for p in people)
-    print(f"[Birthday Bard] 🎂  Birthday today ({today:%b %d}): {names}")
 
     if not fire_webhook(build_payload(people)):
         # State stays untouched so a later run retries instead of
@@ -434,7 +433,6 @@ def mode_check(forced: bool) -> int:
         return 1
 
     state["last_run_date"] = today_str
-    state["last_posted_date"] = today_str
     save_state(state)
     return 0
 
@@ -450,34 +448,38 @@ def main() -> int:
     parser.add_argument("--preview", metavar="NAME",
                         help="Post a preview greeting for one person.")
     parser.add_argument("--list", action="store_true",
-                        help="Print the birthday list to the console (posts nothing).")
+                        help="Check that the birthday list loads (posts nothing).")
     parser.add_argument("--force", action="store_true",
                         help="Post today's birthdays, ignoring the floor and dedup.")
     args = parser.parse_args()
 
     # Env vars let the GitHub Actions workflow drive the same modes
     env_mode = os.environ.get("BARD_MODE", "").strip().lower()
-    env_name = os.environ.get("BARD_NAME", "").strip()
+    env_name = os.environ.get("BARD_NAME", "").strip() or preview_name_from_event()
+
+    if not load_birthdays():
+        return 1
 
     # Validate the list before doing anything else
     problems = validate_list()
     if problems:
-        print("[Birthday Bard] ⚠️  Problems found in BIRTHDAYS:")
+        print("[Birthday Bard] ⚠️  Problems found in BIRTHDAY_LIST:")
         for p in problems:
             print(f"    • {p}")
         print("[Birthday Bard] ⚠️  Those entries will be skipped.\n")
 
     if args.list or env_mode == "list":
-        return mode_list()
+        result = mode_list()
+    elif args.online or env_mode == "online":
+        result = mode_online()
+    elif args.preview or env_mode == "preview":
+        result = mode_preview(args.preview or env_name)
+    else:
+        result = mode_check(forced=args.force or env_mode == "force")
 
-    if args.online or env_mode == "online":
-        return mode_online()
-
-    name = args.preview or (env_name if env_mode == "preview" else None)
-    if name:
-        return mode_preview(name)
-
-    return mode_check(forced=args.force or env_mode == "force")
+    # Everyone else still gets their greeting, but a skipped entry marks the
+    # run as failed so it gets noticed and fixed.
+    return result or (1 if problems else 0)
 
 
 if __name__ == "__main__":

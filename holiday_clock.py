@@ -10,6 +10,7 @@ Easter and Thanksgiving are calculated, not hardcoded.
 
 import json
 import os
+import re
 import sys
 import urllib.error
 import urllib.request
@@ -106,6 +107,10 @@ def main():
     url = os.environ.get("DISCORD_WEBHOOK", "").strip()
     if not url:
         print("DISCORD_WEBHOOK is not set.", file=sys.stderr)
+        return 1
+    if url and not re.fullmatch(r"https?://[!-~]+", url, re.I):
+        # Python's own error for this would print the private URL.
+        print("DISCORD_WEBHOOK is not a valid URL. Paste it again.", file=sys.stderr)
         return 1
 
     messages = (

@@ -165,7 +165,11 @@ def discord_request(method, path, **kwargs):
     """Wrapper with 429 handling, matching the StormWatch retry pattern."""
     url = f"{DISCORD_API}{path}"
     for attempt in range(4):
-        r = requests.request(method, url, headers=HEADERS, timeout=20, **kwargs)
+        try:
+            r = requests.request(method, url, headers=HEADERS, timeout=20, **kwargs)
+        except requests.RequestException as exc:
+            # Only the error type: the full message contains the server ID.
+            sys.exit(f"Discord request failed: {type(exc).__name__}")
         if r.status_code == 429:
             wait = r.json().get("retry_after", 2)
             print(f"  rate limited, sleeping {wait}s")

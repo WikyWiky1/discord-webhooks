@@ -317,6 +317,9 @@ def build_embed(offer):
 
 
 def post(url, embeds, content=None):
+    if not re.fullmatch(r"https?://[!-~]+", url, re.I):
+        # Python's own error for this would print the private URL.
+        sys.exit("The webhook is not a valid URL. Paste it again.")
     payload = {
         "username": BRAND,
         "allowed_mentions": {"parse": []},

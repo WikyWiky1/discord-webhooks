@@ -1040,6 +1040,10 @@ def main():
     if not webhook and not dry:
         print("CRIER_WEBHOOK is not set.", file=sys.stderr)
         return 1
+    if webhook and not re.fullmatch(r"https?://[!-~]+", webhook, re.I):
+        # Python's own error for this would print the private URL.
+        print("CRIER_WEBHOOK is not a valid URL. Paste it again.", file=sys.stderr)
+        return 1
 
     if "--test" in sys.argv:
         if dry:

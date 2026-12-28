@@ -24,7 +24,7 @@ on:
           - 'check'     # normal run: floor + once-per-day guard both apply
           - 'force'     # post today's birthdays right now, no guards
           - 'online'    # posts "Birthday Bard is online." (test)
-          - 'list'      # prints the roster to the log, posts nothing
+          - 'list'      # checks the list loads, logs only a count, posts nothing
           - 'preview'   # posts a real greeting for the name below
       name:
         description: 'Name to preview (only used when mode = preview)'
@@ -84,8 +84,8 @@ jobs:
       - name: Run Birthday Bard
         env:
           BIRTHDAY_BARD_WEBHOOK: ${{ secrets.BIRTHDAY_BARD_WEBHOOK }}
+          BIRTHDAY_LIST: ${{ secrets.BIRTHDAY_LIST }}
           BARD_MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'check' }}
-          BARD_NAME: ${{ inputs.name }}
         run: python birthday_bard.py
 
       - name: Commit updated state
