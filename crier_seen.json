@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://thehill.com/?p=6242970",
   "https://thehill.com/?p=6245941",
   "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
   "CBMisAFBVV95cUxQMmw2LTRaWkhrekF4b0RUY0J3djVhQzk3V2REZkVTRHFEaWZVUk9scjBpb3lMU0JtNlE5d1NnNk1kbTd3TlUwNWJ1YUs0ZXI3WmZWblNpOWIxWmlFNzhmaTUxclVFYllJcDJjall3YlctdkNpWDBZZXNHNWpMZnlrOHBHcjViN0JpTGhyV1pJLU5peEpuZWttM3UwTDdhdE1BdzhfbnhGZTN1RVlidUpaeQ",
@@ -799,15 +798,10 @@
   "CBMingFBVV95cUxPTWtzWm9tUGk0Y0xicExrclh6Q1dXNEZZLWliRm1iZlN1TVFGZVl4S0psYV9IemxxRlpKb3hid09nU2lFdjBHV3QtWXNlWF9jcTlDV2d1eFlUemREUFJidmNtV2NqekgtOHpxejJ6bnY4dTZheXB1ZzhXLVlMSEMySGFoNHgwVjBzcWxwaGJ3NnA4cm1wOElrc1lhVjNNUQ",
   "CBMiigFBVV95cUxPYlpmNGw2eEZfZUZpblVHeEMzeHdoSXNTLXQxcHdxcmplbkpyeU42MVVMSG9VczRpY1dJNzQ0cm5kYnVwZF9ITzVWOEZsMm55bGFpQUpGdnBWY3lhS2hoanNsVDJJRzgzRWJscmZlSXk1NmRvbHJWelFIaVlOOG42eHl4ZmktZmYtZWc",
   "CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA",
-  "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026"
+  "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+  "CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw"
  ],
  "posts": [
-  {
-   "fp": "facility four israeli kills least nepalese peacekeepers strike syria",
-   "title": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
-   "source": "Reuters",
-   "at": "2026-12-16T22:32:10.633775+00:00"
-  },
   {
    "fp": "agency artillery four israeli killed peacekeepers southern syria",
    "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
@@ -3201,10 +3195,15 @@
    "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
    "source": "Guardian World",
    "at": "2026-12-28T11:39:42.965569+00:00"
+  },
+  {
+   "fp": "anthropic court detail documents effort former lower openai researchers safety show standards",
+   "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+   "source": "Reuters",
+   "at": "2026-12-28T21:25:07.718962+00:00"
   }
  ],
  "titles": [
-  "facility four israeli kills least nepalese peacekeepers strike syria",
   "agency artillery four israeli killed peacekeepers southern syria",
   "alleges brown cleared defamation shooting university",
   "ahead china chip enriched hearing howard knives loopholes lutnick senate sharpens",
@@ -3603,6 +3602,7 @@
   "bangladesh bars deadly erupts former hasina minister prime return sheikh violence",
   "apartment building collapses dead four germany injured western",
   "attack chip cuba dollar falter lifts stocks worries",
-  "2026 choking deadly devastating extreme fires floods heat weather"
+  "2026 choking deadly devastating extreme fires floods heat weather",
+  "anthropic court detail documents effort former lower openai researchers safety show standards"
  ]
 }
