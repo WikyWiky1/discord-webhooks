@@ -373,7 +373,10 @@ def tmdb_discover(seen: set[str]) -> dict | None:
             r.raise_for_status()
             results = r.json().get("results", [])
         except (requests.RequestException, ValueError) as exc:
-            print(f"[Movie Muppet] ⚠️  TMDB discover failed: {exc}")
+            # The full message can contain the API key, so keep it out of the log.
+            status = getattr(getattr(exc, "response", None), "status_code", None)
+            detail = f" (HTTP {status})" if status else ""
+            print(f"[Movie Muppet] ⚠️  TMDB discover failed: {type(exc).__name__}{detail}")
             return None
 
         random.shuffle(results)
@@ -598,7 +601,11 @@ def fire_webhook(payload: dict) -> bool:
                 timeout=20,
             )
         except requests.RequestException as exc:
-            print(f"[Movie Muppet] ⚠️  Request failed (attempt {attempt}): {exc}")
+            # Only the error type: the full message can contain the private URL.
+            print(
+                f"[Movie Muppet] ⚠️  Request failed (attempt {attempt}): "
+                f"{type(exc).__name__}"
+            )
             time.sleep(5 * attempt)
             continue
 

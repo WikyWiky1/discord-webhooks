@@ -330,7 +330,8 @@ def fire_webhook(payload: dict) -> bool:
             timeout=20,
         )
     except requests.RequestException as exc:
-        print(f"[Birthday Bard] ❌  Request failed: {exc}")
+        # Only the error type: the full message can contain the private URL.
+        print(f"[Birthday Bard] ❌  Request failed: {type(exc).__name__}")
         return False
 
     if r.status_code in (200, 204):

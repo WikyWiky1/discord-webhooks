@@ -58,7 +58,7 @@ POST_GAP_SECONDS = 1.5
 # UGC county codes: 2-letter state + "C" + 3-digit FIPS county code.
 # Run --check to confirm each of these resolves to the county you expect.
 ZONES = {
-    "MOC077": "Greene County, MO (Springfield / Republic)",
+    "MOC077": "Greene County, MO (Springfield)",
     "MOC043": "Christian County, MO",
     "KSC173": "Sedgwick County, KS (Wichita)",
     "KSC191": "Sumner County, KS",

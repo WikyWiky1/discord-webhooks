@@ -257,7 +257,8 @@ def post_webhook(embed, label):
         if r.status_code not in (200, 204):
             print(f"  webhook failed [{r.status_code}]: {r.text[:200]}")
     except Exception as exc:
-        print(f"  webhook error: {exc}")
+        # Only the error type: the full message can contain the private URL.
+        print(f"  webhook error: {type(exc).__name__}")
 
 
 def announce_new(ev):

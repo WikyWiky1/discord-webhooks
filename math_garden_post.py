@@ -122,12 +122,16 @@ def main():
     if not webhook:
         sys.exit("[Math Garden] ❌ MATH_GARDEN_WEBHOOK is not set.")
 
-    r = requests.post(
-        webhook,
-        data={"payload_json": json.dumps(payload)},
-        files={"files[0]": (filename, img.content, "image/jpeg")},
-        timeout=60,
-    )
+    try:
+        r = requests.post(
+            webhook,
+            data={"payload_json": json.dumps(payload)},
+            files={"files[0]": (filename, img.content, "image/jpeg")},
+            timeout=60,
+        )
+    except requests.RequestException as exc:
+        # Only the error type: the full message can contain the private URL.
+        sys.exit(f"[Math Garden] ❌ Request failed: {type(exc).__name__}")
     if r.status_code >= 300:
         sys.exit(f"[Math Garden] ❌ Discord said {r.status_code}: {r.text[:300]}")
 
