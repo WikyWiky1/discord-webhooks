@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://pagesix.com/?post_type=article&p=9445629",
-  "https://news.sky.com/story/son-of-hamas-chief-and-his-family-survive-israeli-airstrike-group-says-13617394",
-  "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb",
   "CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt",
   "CBMibEFVX3lxTE1mS2l6TkJDTGFkMUJVd3BicElFSnBmeHJxNGdHaUwwNUR0cFlmeUlLUWdwX01HWDFYdUlhbjBiU1Q0bDdabDd6R1hVaFlCd1hEX3VvaF9na0VFS0hYeWphZkhCZTVTc2tyYm00OQ",
   "https://www.bbc.co.uk/news/articles/cm5y10yydln3o#0",
@@ -799,27 +796,12 @@
   "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
   "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
   "https://thehill.com/?p=6303159",
-  "CBMimgFBVV95cUxQcVZ3SlAyT0RmY25jRndDMlhibUxkV1ZFdUp2aUdwa09KcW1uQzJLVHFWbmVSOWFiNVJtOW1EdVNCZnpPUlhicmtwR1Y1NlJ0WmZST2xuNW9FRTQ0RDFiRW1ZSkdUSW1naEVVdkFmNGVJaTJ3Sk5CUnl2VTNVRVRodDJpbllpdEJaUUZ6d2pwMFJMUkRXU1hGZkxn"
+  "CBMimgFBVV95cUxQcVZ3SlAyT0RmY25jRndDMlhibUxkV1ZFdUp2aUdwa09KcW1uQzJLVHFWbmVSOWFiNVJtOW1EdVNCZnpPUlhicmtwR1Y1NlJ0WmZST2xuNW9FRTQ0RDFiRW1ZSkdUSW1naEVVdkFmNGVJaTJ3Sk5CUnl2VTNVRVRodDJpbllpdEJaUUZ6d2pwMFJMUkRXU1hGZkxn",
+  "CBMirwFBVV95cUxNYkp6OE5PUEZBcXV6RHdXMGVpUVZ6OThCNy1ld0tPZzRfalNZTi1ibGhmNlA1bHZyajA4eGkxNFMtMXJsTS11NDBERTZPWHBOOWs1TmpCa1BRY0J3UXg1OTQwVktlWGI0R1E3cjg3dnNJN01SVEdUU2J3TjJyVjA4dzl1SHR6UjZ4TDIyenF1ZGNfN2c5XzNfcHQteVZ6R29ZalVNd3B0bjU4ampJbDk0",
+  "CBMid0FVX3lxTE5VV01PWkVsNkNBWXZnblFjeUxFbU5oVl9fR1FvWGVReXE4a2stZkZzUjJiRV9zNXNzR1RlZDRiV0U0YXpHWUxPcDl4ZEI0NlptX0tFUVBueUc4V3h4dVI4NEk4YjNlNmw5LTZHWmVxWElZOW1RWTlB",
+  "CBMiowFBVV95cUxNcHI3SU03eUpQRzJzcjhMZl9hZTRFQnZtS3VVbVQ4X0lXczZMbzE0UFdROWF1X3Q0MTJUTGNlWmtoLUZvZ1dtS3ByZGc1aGVxMFUwaWRSc05uNjcwWmp3M1hETEpJa0xZbDFxZFpNRWc4WWhYWmtTUDVKWENUQXJKd1dmdi11LU4xR1RYai1PZmZiR21UTjZpYTlmcnNOSzlzM3FF"
  ],
  "posts": [
-  {
-   "fp": "baby charged couple florida kills nursery raccoon",
-   "title": "Florida couple charged after pet raccoon kills baby at nursery",
-   "source": "BBC World",
-   "at": "2026-12-16T14:59:30.791429+00:00"
-  },
-  {
-   "fp": "aging collapse corrupt cuba revolution verge",
-   "title": "Cuba\u2019s aging, corrupt revolution is on the verge of collapse",
-   "source": "The Hill",
-   "at": "2026-12-16T14:59:32.749884+00:00"
-  },
-  {
-   "fp": "attack bomb construction drive fears plans poland russian shelter",
-   "title": "Poland plans bomb shelter construction drive amid fears of Russian attack",
-   "source": "Reuters",
-   "at": "2026-12-16T14:59:34.526948+00:00"
-  },
   {
    "fp": "anthrax hippo hospital infected kenya kills meat others people sends",
    "title": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
@@ -3201,12 +3183,27 @@
    "title": "Japanese education minister resigns over fundraising scandal",
    "source": "Reuters",
    "at": "2026-12-28T03:14:03.400976+00:00"
+  },
+  {
+   "fp": "cruise cuba early extended fall hours stocks strike",
+   "title": "U.S. Cruise Stocks Fall in Early Extended Hours After Cuba Strike",
+   "source": "WSJ",
+   "at": "2026-12-28T10:54:18.122849+00:00"
+  },
+  {
+   "fp": "financials journal street therapeutics wall zevra zvra",
+   "title": "Zevra Therapeutics Inc. (ZVRA) Financials - The Wall Street Journal",
+   "source": "WSJ",
+   "at": "2026-12-28T10:54:19.831836+00:00"
+  },
+  {
+   "fp": "course election kemi next queen warrior",
+   "title": "Warrior Queen Kemi is on course to win the next election",
+   "source": "Telegraph",
+   "at": "2026-12-28T10:54:21.551164+00:00"
   }
  ],
  "titles": [
-  "baby charged couple florida kills nursery raccoon",
-  "aging collapse corrupt cuba revolution verge",
-  "attack bomb construction drive fears plans poland russian shelter",
   "anthrax hippo hospital infected kenya kills meat others people sends",
   "even falls higher leads market nvidia stock street wall",
   "akzo axalta billion details exclusive merger nobel outline",
@@ -3603,6 +3600,9 @@
   "accused crash driving family home jail killed wrongfully",
   "declares election newcomer political presidential serbia victory",
   "cuba economic likely sanctions schmitt stick",
-  "education fundraising japanese minister resigns scandal"
+  "education fundraising japanese minister resigns scandal",
+  "cruise cuba early extended fall hours stocks strike",
+  "financials journal street therapeutics wall zevra zvra",
+  "course election kemi next queen warrior"
  ]
 }
