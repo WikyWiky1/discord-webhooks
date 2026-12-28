@@ -1,13 +1,5 @@
 {
  "ids": [
-  "https://thehill.com/?p=6245941",
-  "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
-  "CBMisAFBVV95cUxQMmw2LTRaWkhrekF4b0RUY0J3djVhQzk3V2REZkVTRHFEaWZVUk9scjBpb3lMU0JtNlE5d1NnNk1kbTd3TlUwNWJ1YUs0ZXI3WmZWblNpOWIxWmlFNzhmaTUxclVFYllJcDJjall3YlctdkNpWDBZZXNHNWpMZnlrOHBHcjViN0JpTGhyV1pJLU5peEpuZWttM3UwTDdhdE1BdzhfbnhGZTN1RVlidUpaeQ",
-  "https://www.washingtonexaminer.com/?p=4815560",
-  "https://nypost.com/?post_type=article&p=42202815",
-  "CBMioAFBVV95cUxQYUdxZjZEaFhYLUZhZmVabm1iOU8xdHRCWEtLa1h5X2k4SHM5NUJzalZaenhPa0NyTWtJeU1SWVRzUmlRQjVVcHZSYmszbXE0LUhPb1NQcVA2R1hPUGFjZUVMNmdvWmdEcGZNOFBKMi16RjRzMUlMb3NLcFFCQVJvWkh4S3NzdVFYOTlxQWtiWmtDVk9udHN0di1IT2RiSndV",
-  "CBMimwFBVV95cUxQcEhWdmg3Qk02QTJudW5iazY2X21peHNBNG5rTWw5NjJtR29pQVNPVDJ1NVBmOGFkc0hxRmRvVUNVQlFKWWZqLUx3TkFPM1dXczk0b2xWSm9WMmtpQXdBaTFHNklRQVlNa1NacmRJWGF3dmxGTlhpUmdsT3RDdTFVaWJrWGtmdS1pTTZmQ0c1UUJQRkR0RWVVcTVmaw",
-  "https://nypost.com/?post_type=article&p=42202167",
   "CBMinwFBVV95cUxQZWdvQy0tbTFzc1NpOThzZHp6T1lkRE9QM0J6QjRHMEx4MkY2cTBJMHowNG9NQlpURE1uRlp3dEo1QVpHLUxWdHhrQkNmTUEwSnI4dEl0YktpOG8zNEJ2OWZScFlNeUNTNlUtTTRTdFRjSkdCYVZhVGNORkZzS21XSHZYUHEwNWc1aXNZY2ZFb2c5QVNwdlhNS2ZNREtJYU0",
   "CBMiowFBVV95cUxPNTJVYXRsLVpTSldYdHE5QnJnazlBdE1TZ0hTSVZRY3RzbXV3QllTc0JHMGMwQ2NyMnE3dzQ0UlFqSUcwZmp2Rk1FcXBuNFZPM296TmlVcWRuWnJkN1k3VEotLVZpRzNUZi0yeUd4eDlkY05QOXpXQUpUbDc5Qm1YSzB0WWltVXJjMXU3WUp0Y2RkTkJXY0E0MnlwczlMYTVjUk1B",
   "https://www.washingtonexaminer.com/?p=4816874",
@@ -799,57 +791,17 @@
   "CBMiigFBVV95cUxPYlpmNGw2eEZfZUZpblVHeEMzeHdoSXNTLXQxcHdxcmplbkpyeU42MVVMSG9VczRpY1dJNzQ0cm5kYnVwZF9ITzVWOEZsMm55bGFpQUpGdnBWY3lhS2hoanNsVDJJRzgzRWJscmZlSXk1NmRvbHJWelFIaVlOOG42eHl4ZmktZmYtZWc",
   "CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA",
   "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
-  "CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw"
+  "CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw",
+  "https://nypost.com/?post_type=article&p=42910159",
+  "CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00",
+  "CBMikAFBVV95cUxPUzNkQXY1UjhZZE1KYURKOVVpMjA1VVV6UGlvRDRuYVBGaEJBcGpPdnZLODFJUzRFczFJTWpCV1BtZ2FTQkFLd1ZiSUdsOUVUdmxjbjNBeUNGOEhmTnlkTHplcVFMbWxLSWZfaWRxMXdWY1VYaHJ3WHhtaDlmLXlKYWdsOThEc3dqczlZdDJlU3o",
+  "https://nypost.com/?post_type=article&p=42909373",
+  "https://thehill.com/?p=6304903",
+  "CBMilgFBVV95cUxNVzlIQ3k4TThaZ1Y0dnhGX0dnNmJTT1hrTXliRWtfRndxY0pWeGZ2M004WkZ5ODhZT2ViNmh3MHJRcXpwZ2N6Qk9XTnhENEpUa3FrcGtqRTBNSnRKRlczcnBfaXZJMVNaTUxLZkZwbV94NHdMakpuTmJKd0FXT1lUSXZRRGlzWUh3NnRJVk1jbmozZDBPYXc",
+  "https://nypost.com/?post_type=article&p=42909569",
+  "CBMilgFBVV95cUxQMXFQRHcwTFVBUkQ3WWxUWVdnVW1WMVRuNFFhdlhrM0pPV2JuN1ZVLXA3RmZwbHVtZlMzQTJZVjRVeGpBb3h2TklkRGtjUFlETnhCWlRYMHB3cE41RlVQaFhUeVI4REE0V3huZm1XdnoxNHNzcG1TUW5NdlN2eW5Hd2ZGVndvUnZJaVR2eTlRdldERkZYYnc"
  ],
  "posts": [
-  {
-   "fp": "agency artillery four israeli killed peacekeepers southern syria",
-   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-   "source": "BBC World",
-   "at": "2026-12-16T22:32:12.455084+00:00"
-  },
-  {
-   "fp": "alleges brown cleared defamation shooting university",
-   "title": "Man cleared in Brown University shooting alleges defamation",
-   "source": "The Hill",
-   "at": "2026-12-16T22:32:14.241076+00:00"
-  },
-  {
-   "fp": "ahead china chip enriched hearing howard knives loopholes lutnick senate sharpens",
-   "title": "GOP sharpens knives ahead of Howard Lutnick Senate hearing over AI chip \u2018loopholes\u2019 that enriched China",
-   "source": "New York Post",
-   "at": "2026-12-16T23:46:59.021908+00:00"
-  },
-  {
-   "fp": "defense hearing lutnick plays preparation senate",
-   "title": "Lutnick plays defense in preparation for Senate hearing",
-   "source": "The Hill",
-   "at": "2026-12-16T23:47:00.694574+00:00"
-  },
-  {
-   "fp": "claims democrat oversight profiting summit trump",
-   "title": "Top Oversight Democrat claims Trump 'is profiting' from G20 summit",
-   "source": "The Hill",
-   "at": "2026-12-16T23:47:02.372188+00:00"
-  },
-  {
-   "fp": "beijing china chips claims computer congress crackdown export give trump weighs",
-   "title": "China claims Trump will give Beijing more computer chips as Congress weighs export crackdown",
-   "source": "New York Post",
-   "at": "2026-12-16T23:47:03.981306+00:00"
-  },
-  {
-   "fp": "coalition election final greens labor legislation nation pass rely results show victorian",
-   "title": "Final Victorian election results show Coalition to rely on One Nation, Greens or Labor to pass legislation",
-   "source": "Guardian World",
-   "at": "2026-12-16T23:47:05.879645+00:00"
-  },
-  {
-   "fp": "broadcom chip developing exclusive house sources spacex",
-   "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
-   "source": "Reuters",
-   "at": "2026-12-16T23:47:07.521127+00:00"
-  },
   {
    "fp": "abandoning council deserve federal impeachment judge judicial post texas",
    "title": "Texas federal judge may deserve impeachment for abandoning post, judicial council says",
@@ -3201,17 +3153,57 @@
    "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
    "source": "Reuters",
    "at": "2026-12-28T21:25:07.718962+00:00"
+  },
+  {
+   "fp": "california issued life mountain moves storm threatening town urgent warning",
+   "title": "Urgent warning issued for California mountain town as \u2018life-threatening\u2019 storm moves in",
+   "source": "New York Post",
+   "at": "2026-12-28T21:40:59.037511+00:00"
+  },
+  {
+   "fp": "appetite attack cuba dampens lower nasdaq risk",
+   "title": "Nasdaq, S&P 500 end lower as Cuba attack dampens risk appetite",
+   "source": "Reuters",
+   "at": "2026-12-28T21:41:01.312235+00:00"
+  },
+  {
+   "fp": "attack awoken come cubans explosions fear havana next sounds",
+   "title": "Awoken by the sounds of explosions, Cubans fear what will come next after US attack on Havana",
+   "source": "AP",
+   "at": "2026-12-28T21:41:02.983912+00:00"
+  },
+  {
+   "fp": "attack case cuba dictator hours maduro teases trump venezuela",
+   "title": "Trump teases new case against ex-Venezuela dictator Maduro hours after US attack on Cuba",
+   "source": "New York Post",
+   "at": "2026-12-28T21:41:04.764755+00:00"
+  },
+  {
+   "fp": "attack chief cuba discussed illegal mamdani",
+   "title": "Mamdani says he discussed 'illegal' Cuba attack with UN chief",
+   "source": "The Hill",
+   "at": "2026-12-28T21:41:06.588876+00:00"
+  },
+  {
+   "fp": "across americas attack cuba disruptions flight ripple",
+   "title": "Flight disruptions ripple across the Americas after US attack on Cuba",
+   "source": "AP",
+   "at": "2026-12-28T21:41:08.401561+00:00"
+  },
+  {
+   "fp": "california despair explosion families forced hotels landfill toxic",
+   "title": "California families despair as they\u2019re forced out of hotels after toxic landfill explosion",
+   "source": "New York Post",
+   "at": "2026-12-28T21:41:10.247131+00:00"
+  },
+  {
+   "fp": "calls cuba facing impeachment trump",
+   "title": "Trump facing impeachment calls over Cuba",
+   "source": "Telegraph",
+   "at": "2026-12-28T21:41:12.022355+00:00"
   }
  ],
  "titles": [
-  "agency artillery four israeli killed peacekeepers southern syria",
-  "alleges brown cleared defamation shooting university",
-  "ahead china chip enriched hearing howard knives loopholes lutnick senate sharpens",
-  "defense hearing lutnick plays preparation senate",
-  "claims democrat oversight profiting summit trump",
-  "beijing china chips claims computer congress crackdown export give trump weighs",
-  "coalition election final greens labor legislation nation pass rely results show victorian",
-  "broadcom chip developing exclusive house sources spacex",
   "abandoning council deserve federal impeachment judge judicial post texas",
   "benefit bill divided groups house passes previously veteran veterans",
   "australia drops losses rate recent reversing unemployment",
@@ -3603,6 +3595,14 @@
   "apartment building collapses dead four germany injured western",
   "attack chip cuba dollar falter lifts stocks worries",
   "2026 choking deadly devastating extreme fires floods heat weather",
-  "anthropic court detail documents effort former lower openai researchers safety show standards"
+  "anthropic court detail documents effort former lower openai researchers safety show standards",
+  "california issued life mountain moves storm threatening town urgent warning",
+  "appetite attack cuba dampens lower nasdaq risk",
+  "attack awoken come cubans explosions fear havana next sounds",
+  "attack case cuba dictator hours maduro teases trump venezuela",
+  "attack chief cuba discussed illegal mamdani",
+  "across americas attack cuba disruptions flight ripple",
+  "california despair explosion families forced hotels landfill toxic",
+  "calls cuba facing impeachment trump"
  ]
 }
