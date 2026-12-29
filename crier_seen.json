@@ -1,12 +1,5 @@
 {
  "ids": [
-  "https://www.bbc.co.uk/news/articles/cmd7122nrnygo#0",
-  "https://www.theguardian.com/australia-news/2026/nov/29/labor-reckoning-victorian-election-result-party-insiders-hubris",
-  "https://www.theguardian.com/australia-news/2026/nov/29/coffee-office-and-photos-with-the-police-commissioner-jess-wilson-straight-to-work-after-victorian-election-win",
-  "CBMizAFBVV95cUxNM1MzT3BJb0JlQ2xzdTJRZi12MllDSlBzS3IwMlZkYVZhV2NuUnpPWGV3LW9lVUg3MTg5QzZ5amhpRTZMeThEYXpLSHc5Q1RJdkh0RVVmMmd0aEQ4OHZIYTBWZ0JiWV9FU2dPbnNjQ1c4LXpfNFZaWmlMckdqWkl1U2Nvb1NoZUdlYVNNQ2xYVHNPc2ZQY05qS0xTd1lUUkowaHdEQUlLVGhJYjdPM01JMFByUDV3QjRhQmJ4aThsSDhSQTIwSUpfMy1UZlE",
-  "CBMirgFBVV95cUxQSEMzTmtSVlJMOWcxZmprS0pkei0xOUtBbE1nX2pUYXNWVlJCaXY2YlREaUJKLTFmck1qN1FhOTZoRWpkYk1KMHdEbkhmTnFwUFVwNFd0c3p1UGR4YzI0eW9rVzNGS3ZGNXRYUThtcG1leFc1LXIwajZrMWVWWkpFZmhGMUMxSVR4VnV5Ulh4VHB5aV9EdkZmQnlubmR4NzhvZUdJdXdFd2lSemNYbGc",
-  "CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA",
-  "CBMipAFBVV95cUxNckFzRjNSWnZhR0ItSWhpblBfOF93UkpwSklPWTJxY0stZjROdU01RXk3VWNEYUpndENVVmV6T1o0dkotMXlEbVZKTzhRY0s4NEFoVEdkVFd6WGd6XzFiNE1vdzMtT00zT0RsV2N1WnY2T0oycEhtVW9MblJQSDQ3UUNUaG5Ccko1dkFQUXpoS2tXUXdtTW1zcG5CSkdCQ0NFQ01mZA",
   "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule",
   "https://nypost.com/?post_type=article&p=42216064",
   "https://www.washingtonexaminer.com/?p=4817089",
@@ -799,51 +792,16 @@
   "CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ",
   "CBMipAFBVV95cUxNdVF6N1dQZExjejlkRzlUVmhWZW9SUnhwaXZRYkJ4ck9JU3E2UmtRcEVBbnRTN2FFZTRtQ0lrWVFCbVRxLVdGeVZ5OHJlMG81VjlpanNBZUFUdFoyVmlTQ1dFc0xGYU5Tc3JXQjhaY2tYb3VLUmtzZFY0TmtTSVBVeE1Mcmk2RG1fZUJFelNORExDSzd0UklqWjNvc2d6c3hVbXZFQg",
   "https://thehill.com/?p=6305235",
-  "CBMia0FVX3lxTE9lQVJCdUhQRHJjby1pa2VhaDZ3cTZkUzhNSG1vdXhhQ3ZoTGM1aUwyY2JlZ3VOWmIwVlUtVzJ5MXZTOGcyV3NoeXRyWmFKcTRTZlJGdkhhT2xPank0Nmt4ZW9vLTdZRG85dk1V"
+  "CBMia0FVX3lxTE9lQVJCdUhQRHJjby1pa2VhaDZ3cTZkUzhNSG1vdXhhQ3ZoTGM1aUwyY2JlZ3VOWmIwVlUtVzJ5MXZTOGcyV3NoeXRyWmFKcTRTZlJGdkhhT2xPank0Nmt4ZW9vLTdZRG85dk1V",
+  "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+  "CBMirAFBVV95cUxPc1ZQOWJ1bkRIWVVtdG52emxDUzUwQnM1NV9GemlycmlkLUEtcTM5TGxhWWtSUV9xNVFvdV9qWXlicEJFc3AzbndvNnNpWng3NVZ0cjFMZjlXa0tSUWpXMnBUdEJ6cTZYaVpYTnBwYnY4VVRiNk8tVGhzb1czR2VFblduQkhKYW1la1hZX2V4VkktNG5qUVY5VHZlSUFLX1JmbGNXZzc5M3ZuVmlT",
+  "CBMioAFBVV95cUxOVUNTQ19BSTlhamJIMTZqVnQtZkR4eTNRUFNLSlpjcWFvS1FRS0JxSGJlQlRvRS1JaFk5eVc5TWRBeWxzNVBkZWNmV2MyUFB3dE9TS3YxLWFHZEhydHdNM1o4VzVnV3VlNjF0bDNjTVcxUkIyWXBtNl84VmhldjEtWFpmeW8ydDdRRHRpVmwzc0kzMzdqRUpqd1F3bmRDZnhM",
+  "CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg",
+  "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+  "CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA",
+  "CBMitAFBVV95cUxQbzNKWlVrSEpqZkFxcTB5QTdpR0hGX2Q3OUMtLTJISmF2dk42VU1NRjhuaVhkT2FDbEkzMWYtNC1hdVZSTWktekp6NWlpY0VDN1c5a1pFdlNWeTRpZjkybkhnZTNPVFlFQlZ4bm9fZ0JLcEdSUDlabkhsS0YyaTFHVjV5TGtFYTMwY05ZTm1vUlJvZG9uV0FGRUhjbW9URm0tZU83VThIZ3h3MmRFWVQ4QjlNSWk"
  ],
  "posts": [
-  {
-   "fp": "citizens congress democrats heavy lift overturn united",
-   "title": "Can Democrats overturn Citizens United in the new Congress? It would be a \u2018heavy lift\u2019",
-   "source": "Washington Examiner",
-   "at": "2026-12-17T12:28:10.265422+00:00"
-  },
-  {
-   "fp": "battle coal dead desperate explosion following gases hunt indian left mine rescue survivors teams toxic",
-   "title": "Indian rescue teams battle toxic gases in desperate hunt for survivors following coal mine explosion that left 33 dead",
-   "source": "New York Post",
-   "at": "2026-12-17T15:50:29.527469+00:00"
-  },
-  {
-   "fp": "alice businesswoman chinese huang indicted lutnick nvidia scandal soon",
-   "title": "Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
-   "source": "AP",
-   "at": "2026-12-17T15:50:31.316883+00:00"
-  },
-  {
-   "fp": "alice expects huang indicted lutnick soon very",
-   "title": "Lutnick says he expects Alice Huang to be indicted \u2018very, very soon\u2019",
-   "source": "Washington Examiner",
-   "at": "2026-12-17T15:50:33.080491+00:00"
-  },
-  {
-   "fp": "dozens eight kharkiv killed russian strikes ukraine wounded zaporizhzhia",
-   "title": "Eight killed, dozens wounded in Russian strikes on Ukraine's Zaporizhzhia, Kharkiv",
-   "source": "Reuters",
-   "at": "2026-12-17T15:50:35.297141+00:00"
-  },
-  {
-   "fp": "coal dead grimmer grows india many mine missing rescue",
-   "title": "India coal mine rescue grows grimmer; 33 dead, many missing",
-   "source": "Reuters",
-   "at": "2026-12-17T15:50:37.039713+00:00"
-  },
-  {
-   "fp": "2028 duterte impeachment philippines race sara takeaways trial",
-   "title": "Sara Duterte out of 2028 race: Takeaways from Philippines impeachment trial",
-   "source": "Reuters World",
-   "at": "2026-12-17T15:50:38.998194+00:00"
-  },
   {
    "fp": "alice huang indicted official soon trump",
    "title": "Alice Huang to be indicted in US soon, says Trump official",
@@ -3201,16 +3159,51 @@
    "title": "Neo-Concept International Group Holdings Ltd. (NCI) Historical Prices - The Wall Street Journal",
    "source": "WSJ",
    "at": "2026-12-29T06:05:07.038255+00:00"
+  },
+  {
+   "fp": "attack cuba further live strikes support threatens trump",
+   "title": "UK \u2018can\u2019t support\u2019 US attack on Cuba as Trump threatens further strikes \u2013 live",
+   "source": "Guardian World",
+   "at": "2026-12-29T12:38:42.729005+00:00"
+  },
+  {
+   "fp": "administration casualty heads high latest poundstretcher street",
+   "title": "Poundstretcher is latest high street casualty as it heads for administration",
+   "source": "Telegraph",
+   "at": "2026-12-29T12:38:44.458912+00:00"
+  },
+  {
+   "fp": "american around attack critics cuba dominance globe reassert rebuke seeks trump",
+   "title": "Critics around the globe rebuke US attack on Cuba as Trump seeks to reassert American dominance",
+   "source": "AP",
+   "at": "2026-12-29T12:38:46.202373+00:00"
+  },
+  {
+   "fp": "airstrike houthis kills mocha saudi yemen",
+   "title": "Yemen's Houthis say Saudi airstrike kills 28 in Mocha",
+   "source": "Reuters",
+   "at": "2026-12-29T12:38:48.026717+00:00"
+  },
+  {
+   "fp": "attack council cuba emergency hold meeting security trump",
+   "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+   "source": "NPR News",
+   "at": "2026-12-29T12:38:49.762471+00:00"
+  },
+  {
+   "fp": "attack cuba markets rise shrug stocks",
+   "title": "Stocks rise as markets shrug off US attack on Cuba",
+   "source": "Reuters",
+   "at": "2026-12-29T12:38:51.563082+00:00"
+  },
+  {
+   "fp": "building collapsed german people rescuers rubble search",
+   "title": "German rescuers search for six people in rubble of collapsed building",
+   "source": "Reuters",
+   "at": "2026-12-29T12:38:53.354268+00:00"
   }
  ],
  "titles": [
-  "citizens congress democrats heavy lift overturn united",
-  "battle coal dead desperate explosion following gases hunt indian left mine rescue survivors teams toxic",
-  "alice businesswoman chinese huang indicted lutnick nvidia scandal soon",
-  "alice expects huang indicted lutnick soon very",
-  "dozens eight kharkiv killed russian strikes ukraine wounded zaporizhzhia",
-  "coal dead grimmer grows india many mine missing rescue",
-  "2028 duterte impeachment philippines race sara takeaways trial",
   "alice huang indicted official soon trump",
   "alex fatal former hiding immigration likely marshal officer pretti shooting",
   "conman dismembered friend jailed killed least years",
@@ -3603,6 +3596,13 @@
   "blockade ended iran lifted naval sanctions talks unless",
   "attractive earnings emerging equities gain growth market poised valuations",
   "calls committee coons foreign publicly relations rubio senate testify",
-  "concept group historical holdings international journal prices street wall"
+  "concept group historical holdings international journal prices street wall",
+  "attack cuba further live strikes support threatens trump",
+  "administration casualty heads high latest poundstretcher street",
+  "american around attack critics cuba dominance globe reassert rebuke seeks trump",
+  "airstrike houthis kills mocha saudi yemen",
+  "attack council cuba emergency hold meeting security trump",
+  "attack cuba markets rise shrug stocks",
+  "building collapsed german people rescuers rubble search"
  ]
 }
