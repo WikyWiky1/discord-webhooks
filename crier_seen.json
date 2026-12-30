@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://www.washingtonexaminer.com/?p=4818442",
   "https://nypost.com/?post_type=article&p=42279572",
   "https://www.washingtonexaminer.com/?p=4819613",
   "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
@@ -799,15 +798,10 @@
   "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
   "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
   "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
-  "CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E"
+  "CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E",
+  "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo#0"
  ],
  "posts": [
-  {
-   "fp": "agriculture bill farm food passes senate sending shore support trump year",
-   "title": "Senate passes 5-year farm bill to shore up food and agriculture support, sending it to Trump",
-   "source": "AP",
-   "at": "2026-12-18T17:26:33.547401+00:00"
-  },
   {
    "fp": "finish last rise stocks toward week winning",
    "title": "US stocks rise toward the finish of their first winning week in the last 3",
@@ -3201,10 +3195,15 @@
    "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
    "source": "AP",
    "at": "2026-12-30T16:28:39.523682+00:00"
+  },
+  {
+   "fp": "awake kept mission night space",
+   "title": "'The space mission that's kept me awake at night'",
+   "source": "BBC Science",
+   "at": "2026-12-30T18:20:45.038320+00:00"
   }
  ],
  "titles": [
-  "agriculture bill farm food passes senate sending shore support trump year",
   "finish last rise stocks toward week winning",
   "bill bipartisan desk farm heads senate trump vote",
   "approves await bill extension farm fisa live massive nominations senate updates votes",
@@ -3603,6 +3602,7 @@
   "administration attack casts cuba defiance doubt live president pressure reason trump vows",
   "attack drone huge missile peace putin trump ukraine wants",
   "again breaking global havoc record rise temperatures wreaks",
-  "attacks begins brief ceasefire despite mutual prisoners russia swap ukraine"
+  "attacks begins brief ceasefire despite mutual prisoners russia swap ukraine",
+  "awake kept mission night space"
  ]
 }
