@@ -1,11 +1,5 @@
 {
  "ids": [
-  "https://nypost.com/?post_type=article&p=42222463",
-  "CBMitAFBVV95cUxPNzBYZElxMzBUajhKLVhndWRYYmJRN0VscUxvS0x3Y1lXV1RzbmdkVkNUa3BlM0hFaW1zVDItek1CWkRRZVN4MkxGaVRXR3haZHNNTTJTMjRRVXZNb1g0YlNQSkdhOGhmVFBWcm44aHp0XzljODIyekxvTFUwcXgwdURuVmFPWWJrekJmcXJLWmtNVEdDNFZlZUVXYnBjY1pBV1VUWm9UVzB2VWRqdnhsNTJRRFQ",
-  "CBMitAFBVV95cUxOUExHQi0xbmJjUy1ONlpueXNsR21oOVRfSDRabmx1RkptUV9rSjNjT01zN1pQbEUwRm1SazQ5Z0ItaS0zb1l6N2p2SWM4UnB6NDF3aENLNXIxTFl0T3pqcy1fUFZjdkxWMFlSM053QTgyRzNabTRBS1RVRHNCbHNCdFFlX2VJTWM3RkZuUVJ4RUY1UTd0NFBTazNEUFFZZDRDTFFDWDFFcy1JR3ZpUHJkMFVJcG8",
-  "https://www.theguardian.com/australia-news/2026/nov/30/what-victorian-election-results-mean-for-upper-house-legislative-council-one-nation-ntwnfb",
-  "https://nypost.com/?post_type=article&p=42232857",
-  "CBMihAFBVV95cUxPdFR5T1daeTNONDl5dlFqX3NsMFJXOExocXhMbU9SYWRKY05lMklNYWlHaHNra0hyUUhIWFpwYzJuTS05RnFjOW5xc2NEcEV0dHZHbDR0WmwzTS1VaFlZcDJTcFc3QzZDWnRFM1hxRks2TlJYU1lIN2F1TUd3THFuWWZVVFM",
   "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
   "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo#0",
   "https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea",
@@ -799,45 +793,15 @@
   "https://www.washingtonexaminer.com/?p=4847237",
   "https://thehill.com/?p=6306695",
   "CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB",
-  "CBMilgFBVV95cUxPdzdZOEZRZktMNWpKaVpsWFVHSDRuSG9hejhDa1N6QkhjT1ZGM2oxei1hMTBJRU9Id3V6TldoSEZFU0ZUbU10MHVSeGVmVW9xcVZVYnRvdkp0TWZWbXBkUG9nLXkyR2pUMk81RlBCaVd3b0hfMGxjb2lVQm9EUk9Idk9GZFNwSEQyMTFSMG9lbHRZVDVZZkE"
+  "CBMilgFBVV95cUxPdzdZOEZRZktMNWpKaVpsWFVHSDRuSG9hejhDa1N6QkhjT1ZGM2oxei1hMTBJRU9Id3V6TldoSEZFU0ZUbU10MHVSeGVmVW9xcVZVYnRvdkp0TWZWbXBkUG9nLXkyR2pUMk81RlBCaVd3b0hfMGxjb2lVQm9EUk9Idk9GZFNwSEQyMTFSMG9lbHRZVDVZZkE",
+  "CBMibEFVX3lxTFBUM0VmeFZ2SjF1RGJlVENLazFvbHZxWjRIYUlNMFlKal9sRW1ySS1UQWo4djh3cWpLcXJLWWFuWXBmdkllMTd2aVRhWF9YZFM5ZGRmN3pxZW5nWERXMjREbTVDeGF2RXRfM3ZTUw",
+  "https://nypost.com/?post_type=article&p=42944205",
+  "CBMia0FVX3lxTE1EVjNOSmIyTzVZUW1UcjlWT0dfT3pFaFo2WHA0UjNpdGlaYldJczNKc0RQRXowaDROY3dzN1NabjVta1FxSUJXajRtTmpfSnJMVnFpYmpRczlQcU9abEV5QVBQTzV4aDJ1c053",
+  "CBMigwFBVV95cUxQQzY0bGlIWGxHbnc1azJiSnR5T00zcTFCWmdiM3BxY1dkUnlxRDRtR0tEeDdCdGNkMkdkQlFxWFBlXzdwVnE0YjBfOHpHaGdnOE95QmxrMXpQVEtiSmY0all1UlNJaW1UZF9EOGxjbjJWUlZBUGR3MEhUTVV1cy0yNU9Ybw",
+  "https://thehill.com/?p=6304721",
+  "CBMioAFBVV95cUxQR294THNrZzE4RFBKelhJRGNNNVlVSmtyU1RIdnI4bzBLVXFjWkxVdldDdVJMTjJ5dW1iVi1yRTZfR25sQ3IyaFRGWW5fYm1iS1FTMWN4dmNISDFCQjZFQ2tFVlB2WEpEak5RNjhTUjltc1BtWXZVWkEyUTk0elRyRWdOOXBLdDdXTTYwMEVXUmJENnNQSEYtVEg2UFVXNG90"
  ],
  "posts": [
-  {
-   "fp": "accused advice chatgpt court home records rihanna shooting show sought woman",
-   "title": "Woman accused of shooting at Rihanna\u2019s home sought advice from ChatGPT, court records show",
-   "source": "Guardian World",
-   "at": "2026-12-18T02:43:25.675924+00:00"
-  },
-  {
-   "fp": "accreditation college degree facing himself kills maine online president program review",
-   "title": "President of Maine college facing accreditation review over online degree program kills himself",
-   "source": "New York Post",
-   "at": "2026-12-18T02:43:27.536836+00:00"
-  },
-  {
-   "fp": "conduct council federal impeachment judge judicial reprimands texas warrant",
-   "title": "Judicial council reprimands Texas federal judge and says her conduct may warrant impeachment",
-   "source": "AP",
-   "at": "2026-12-18T02:43:29.736517+00:00"
-  },
-  {
-   "fp": "antisemitism attack bondi counter extra inquiry prevented resources terror",
-   "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-   "source": "BBC World",
-   "at": "2026-12-18T09:01:29.845798+00:00"
-  },
-  {
-   "fp": "49ers another chargers even invasion level rams stronger",
-   "title": "49ers\u2019 fan invasion of Chargers on another level: \u2018Even stronger\u2019 than vs. Rams",
-   "source": "New York Post",
-   "at": "2026-12-18T09:01:32.286588+00:00"
-  },
-  {
-   "fp": "deal firm gambles holds israel nuclear recognition riyadh saudi trump",
-   "title": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm",
-   "source": "Reuters",
-   "at": "2026-12-18T09:01:34.245860+00:00"
-  },
   {
    "fp": "coal death eastern explosion india mine rises toll",
    "title": "Death toll at explosion-hit coal mine in eastern India rises to 42",
@@ -3201,15 +3165,45 @@
    "title": "North Korean leader vows to expand nuclear arsenal and condemns US over Cuba strike",
    "source": "AP",
    "at": "2026-12-30T01:32:32.247277+00:00"
+  },
+  {
+   "fp": "2026 election house results",
+   "title": "2026 U.S. House Election Results",
+   "source": "AP",
+   "at": "2026-12-30T05:09:22.564099+00:00"
+  },
+  {
+   "fp": "collision congress course cuba democratic goodwin intensify iran looming michael strikes trump venezuela",
+   "title": "Michael Goodwin: Trump\u2019s Cuba, Iran and Venezuela strikes intensify his collision course with looming Democratic Congress",
+   "source": "New York Post",
+   "at": "2026-12-30T05:09:24.397609+00:00"
+  },
+  {
+   "fp": "corp historical journal nokia prices street wall",
+   "title": "Nokia Corp. ADR (NOK) Historical Prices - The Wall Street Journal",
+   "source": "WSJ",
+   "at": "2026-12-30T05:09:26.578510+00:00"
+  },
+  {
+   "fp": "european financials general gesi investments journal strategic street wall",
+   "title": "General European Strategic Investments Inc. (GESI) Financials - The Wall Street Journal",
+   "source": "WSJ",
+   "at": "2026-12-30T05:09:28.314578+00:00"
+  },
+  {
+   "fp": "centers data launching space spacex voters",
+   "title": "Voters said no to data centers. Now SpaceX is launching them into space.",
+   "source": "The Hill",
+   "at": "2026-12-30T05:09:30.089492+00:00"
+  },
+  {
+   "fp": "constitution judge likely posts social street trump truth violates wall",
+   "title": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+   "source": "AP",
+   "at": "2026-12-30T05:09:31.860985+00:00"
   }
  ],
  "titles": [
-  "accused advice chatgpt court home records rihanna shooting show sought woman",
-  "accreditation college degree facing himself kills maine online president program review",
-  "conduct council federal impeachment judge judicial reprimands texas warrant",
-  "antisemitism attack bondi counter extra inquiry prevented resources terror",
-  "49ers another chargers even invasion level rams stronger",
-  "deal firm gambles holds israel nuclear recognition riyadh saudi trump",
   "coal death eastern explosion india mine rises toll",
   "deaths explosion fade finding hopes india mine rise survivors",
   "alleged attack battle christmas haines helen life message sends supporters toughest",
@@ -3603,6 +3597,12 @@
   "bernie calling ceos congress frank joins pallone sanders testify",
   "assignments committee democrats land senate",
   "attack buildings kyiv mayor russian strikes",
-  "arsenal condemns cuba expand korean leader north nuclear strike vows"
+  "arsenal condemns cuba expand korean leader north nuclear strike vows",
+  "2026 election house results",
+  "collision congress course cuba democratic goodwin intensify iran looming michael strikes trump venezuela",
+  "corp historical journal nokia prices street wall",
+  "european financials general gesi investments journal strategic street wall",
+  "centers data launching space spacex voters",
+  "constitution judge likely posts social street trump truth violates wall"
  ]
 }
