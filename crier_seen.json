@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://nypost.com/?post_type=article&p=42358526",
   "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo#0",
   "CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3",
   "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
@@ -799,15 +798,10 @@
   "CBMiswFBVV95cUxPMmpyeWYySHl6UF9hNk5WZ2NZRktPLUtuQTZ0R0wycmxMSFY1c25KNmctUkFwMnE3eFBVd1pLQ1czZURyaDFsQWNWendEY19ndHRGVmh0THBSaDBYMmhQTjEzalVRaDZCUUI3YU8xcmZ0QVV3dkdWQ2V1RUZiNEZ3RFhBZ05ZejJrTVY4U3VDMmpaT1Jnd0dWNnNGX3lMdGFneWZmdUdpcVRLSkdrMndXeGJkTQ",
   "https://www.foxnews.com/world/peacekeeping-mission-ends-new-years-eve-terrorists-still-armed-half-century-later",
   "CBMi1AFBVV95cUxNQ3pzcnhVYWh0QWFrMkd1eURKUk9qdFNiSVBCekpCN3FrRURQZWVuZXZadHJYbFpZWllBamNYWTl1eFFCWk5vWWkweDBjMXkwSjJPeGRnZzBYTENleDJkNXFkLURjVGNKTW5BLVZMTUh4cy0xRjRvMlBaLUtkbEFGcEx5eWtRZUlSMDNTdGJkVWpLTDZ0VmhNTkxsY0FlYnJVdm1JNk9JYThIUlFraEpHLVo3bUVfV01SbkpuNVZRNjNzUzNwUDJWQ0l6dDE5anJtRnJ0aA",
-  "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+  "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+  "https://www.npr.org/2026/12/30/nx-s1-6081743/a-tiny-shrew-a-spotted-cat-and-2026s-other-animal-discoveries"
  ],
  "posts": [
-  {
-   "fp": "bomb charges commander killed kyiv military suspect ukraine",
-   "title": "Ukraine charges suspect in Kyiv car bomb that killed a military commander",
-   "source": "AP",
-   "at": "2026-12-19T15:09:19.811784+00:00"
-  },
   {
    "fp": "anger blast death grief india mine mount rises toll",
    "title": "Grief and anger mount as death toll rises to 50 in India mine blast",
@@ -3201,10 +3195,15 @@
    "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
    "source": "Guardian World",
    "at": "2026-12-31T13:57:24.400571+00:00"
+  },
+  {
+   "fp": "2026 animal discoveries other shrew spotted tiny",
+   "title": "A tiny shrew, a spotted cat and 2026's other animal discoveries",
+   "source": "NPR News",
+   "at": "2026-12-31T18:33:00.733368+00:00"
   }
  ],
  "titles": [
-  "bomb charges commander killed kyiv military suspect ukraine",
   "anger blast death grief india mine mount rises toll",
   "children death including italy migrant rises shipwreck toll",
   "behind essay hollywood multiverse obsession physics quantum real",
@@ -3603,6 +3602,7 @@
   "2027 ahead data early jobs jolt provide stocks wall week",
   "armed century ends half later mission peacekeeping still terrorists year",
   "400s expects lifting made removed restrictions russian sanctions start turkey",
-  "2042 banning bill chinese least sales signs trump until"
+  "2042 banning bill chinese least sales signs trump until",
+  "2026 animal discoveries other shrew spotted tiny"
  ]
 }
