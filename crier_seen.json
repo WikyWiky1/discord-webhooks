@@ -1,11 +1,5 @@
 {
  "ids": [
-  "https://www.bbc.co.uk/news/articles/cmwy8161dg59o#0",
-  "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/03/blackout-fears-bad-price-signals-and-a-resignation-too-much-chaos-in-energy-land",
-  "CBMiekFVX3lxTE1zNEtiRTVCWmNDaGhtSmNkMGtEMXhVbnN2MDJ1ZzF5N2FhRWtLZXBzdFVDOXFzMUJSTXRjWVVucDlfVFpBQ3lseVo5NjY2T3VFdWtqZFZWdEF1YnpwNml2ZjZrS1QzUGhTQmlfcjFRS0djeWh3LUJLM0ZR",
-  "CBMitgFBVV95cUxQcWRwc3RUaXpta1F4TE1zN3lwNWZxUVdHTTZVTnNXWWYxcElFakJLYnQxeWhUSXItdlJkUTRrZzhhbDliY0h4b0M5X2NYcFJQNDFOc1UzeDJWOUlwZGltWVc1QnI4ZkphOWg1bEtQUTJ5SUZZZng0VzNTVXNSN0RqTkNiaFdlVnBKQkZpVFBnR1dhbk10X1pvWmRmc2VaaDN0bzVJRmxsU19mRE9jQ2l3a0dnTGFPUQ",
-  "CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA",
-  "https://nypost.com/?post_type=article&p=42358572",
   "https://nypost.com/?post_type=article&p=42358526",
   "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo#0",
   "CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3",
@@ -799,45 +793,15 @@
   "CBMivwFBVV95cUxQZDAwc21qMlRfUEQxZ0ttb1Robjd3cDVENlZBZmYxbnVlS2pIZk5qODRfbGhGSU5nbWp3cXU3TkNoWENHMFMzY2xHMTZ2bG1pbDBNeWQ0c29iRUVkUHNEem1tREM3cmk1bHhScHNVTnoxdC1fRWtMM0RxNzd2cDN2UEszZUNXSnpiN251WkFUbzdRb2lJd1VVcW5Fa1k4NU5hcXN4ODVMZVYxWWNuY05OYmRFYUZET05xT04yay1YTQ",
   "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
   "https://nypost.com/?post_type=article&p=42975523",
-  "https://nypost.com/?post_type=article&p=42975454"
+  "https://nypost.com/?post_type=article&p=42975454",
+  "https://www.theguardian.com/education/2026/dec/31/wiped-off-the-face-of-the-earth-meet-the-uk-man-on-a-mission-to-bring-back-polytechnics",
+  "CBMivAFBVV95cUxPN1ZIZmJXMHlaejhMYTJKYnlBVElMN1IxS0JsTFB2MDFEY3huYXJwcGJuNzZOXzJJOVFXbk5RZnpadGdhYWFtcWpGdGNfUmVQYU1wam82YU93RWZ3NGJOUDdTZTkxeVJEZGNDM090YUdxcVdMLU1Rd05RVDI5bFYtOUNZZ1FzaUc3ay04eWF0SFFHenBfSUZKYkx3bFl5R3djb29nRUJSVjRLd1g5d3loUnlQMlpzRVUxNTE4Mg",
+  "CBMiswFBVV95cUxPMmpyeWYySHl6UF9hNk5WZ2NZRktPLUtuQTZ0R0wycmxMSFY1c25KNmctUkFwMnE3eFBVd1pLQ1czZURyaDFsQWNWendEY19ndHRGVmh0THBSaDBYMmhQTjEzalVRaDZCUUI3YU8xcmZ0QVV3dkdWQ2V1RUZiNEZ3RFhBZ05ZejJrTVY4U3VDMmpaT1Jnd0dWNnNGX3lMdGFneWZmdUdpcVRLSkdrMndXeGJkTQ",
+  "https://www.foxnews.com/world/peacekeeping-mission-ends-new-years-eve-terrorists-still-armed-half-century-later",
+  "CBMi1AFBVV95cUxNQ3pzcnhVYWh0QWFrMkd1eURKUk9qdFNiSVBCekpCN3FrRURQZWVuZXZadHJYbFpZWllBamNYWTl1eFFCWk5vWWkweDBjMXkwSjJPeGRnZzBYTENleDJkNXFkLURjVGNKTW5BLVZMTUh4cy0xRjRvMlBaLUtkbEFGcEx5eWtRZUlSMDNTdGJkVWpLTDZ0VmhNTkxsY0FlYnJVdm1JNk9JYThIUlFraEpHLVo3bUVfV01SbkpuNVZRNjNzUzNwUDJWQ0l6dDE5anJtRnJ0aA",
+  "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
  ],
  "posts": [
-  {
-   "fp": "bills chip ditch effort last makes pass senate",
-   "title": "Senate makes last-ditch effort to pass chip bills",
-   "source": "The Hill",
-   "at": "2026-12-19T11:32:55.918699+00:00"
-  },
-  {
-   "fp": "companies lifts nine sanctions tankers treasury",
-   "title": "US Treasury lifts sanctions on six companies and nine tankers",
-   "source": "Reuters",
-   "at": "2026-12-19T11:32:57.664020+00:00"
-  },
-  {
-   "fp": "cast fall fears long outlook shadow stocks tech",
-   "title": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow",
-   "source": "WSJ",
-   "at": "2026-12-19T11:32:59.391769+00:00"
-  },
-  {
-   "fp": "about attack facebook migrants post sacked southport worker",
-   "title": "Bus worker sacked over Facebook post about migrants after Southport attack",
-   "source": "Telegraph",
-   "at": "2026-12-19T15:09:14.423142+00:00"
-  },
-  {
-   "fp": "attack base bungled covert exclusive iran phase signaled",
-   "title": "Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran\u2019s Covert War",
-   "source": "WSJ",
-   "at": "2026-12-19T15:09:16.293803+00:00"
-  },
-  {
-   "fp": "cycle dead energy former infielder loved mets mike phillips",
-   "title": "Former Mets infielder Mike Phillips, who hit for cycle, dead at 76: \u2018Loved his energy\u2019",
-   "source": "New York Post",
-   "at": "2026-12-19T15:09:18.076359+00:00"
-  },
   {
    "fp": "bomb charges commander killed kyiv military suspect ukraine",
    "title": "Ukraine charges suspect in Kyiv car bomb that killed a military commander",
@@ -3201,15 +3165,45 @@
    "title": "Iran says new US attack would threaten whole region",
    "source": "New York Post",
    "at": "2026-12-31T11:05:28.011782+00:00"
+  },
+  {
+   "fp": "back bring earth face meet mission polytechnics wiped",
+   "title": "\u2018Wiped off the face of the earth\u2019: meet the UK man on a mission to bring back polytechnics",
+   "source": "Guardian World",
+   "at": "2026-12-31T13:57:15.391791+00:00"
+  },
+  {
+   "fp": "congress control critical democrats focus street taking wall",
+   "title": "Democrats Taking Control of Congress to Put Critical Focus on Wall Street",
+   "source": "WSJ",
+   "at": "2026-12-31T13:57:17.093755+00:00"
+  },
+  {
+   "fp": "2027 ahead data early jobs jolt provide stocks wall week",
+   "title": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks",
+   "source": "Reuters",
+   "at": "2026-12-31T13:57:18.828292+00:00"
+  },
+  {
+   "fp": "armed century ends half later mission peacekeeping still terrorists year",
+   "title": "Peacekeeping mission ends on New Year\u2019s Eve with terrorists still armed half a century later",
+   "source": "Fox News World",
+   "at": "2026-12-31T13:57:20.873770+00:00"
+  },
+  {
+   "fp": "400s expects lifting made removed restrictions russian sanctions start turkey",
+   "title": "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed",
+   "source": "Reuters",
+   "at": "2026-12-31T13:57:22.642927+00:00"
+  },
+  {
+   "fp": "2042 banning bill chinese least sales signs trump until",
+   "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+   "source": "Guardian World",
+   "at": "2026-12-31T13:57:24.400571+00:00"
   }
  ],
  "titles": [
-  "bills chip ditch effort last makes pass senate",
-  "companies lifts nine sanctions tankers treasury",
-  "cast fall fears long outlook shadow stocks tech",
-  "about attack facebook migrants post sacked southport worker",
-  "attack base bungled covert exclusive iran phase signaled",
-  "cycle dead energy former infielder loved mets mike phillips",
   "bomb charges commander killed kyiv military suspect ukraine",
   "anger blast death grief india mine mount rises toll",
   "children death including italy migrant rises shipwreck toll",
@@ -3603,6 +3597,12 @@
   "around avalanche dead decades feared indian kashmir snowfall worst",
   "ceasefire enter prisoners russia swap ukraine year",
   "750k allegedly bond collapses court friend killing murder ohio playstation suspect",
-  "attack iran region threaten whole"
+  "attack iran region threaten whole",
+  "back bring earth face meet mission polytechnics wiped",
+  "congress control critical democrats focus street taking wall",
+  "2027 ahead data early jobs jolt provide stocks wall week",
+  "armed century ends half later mission peacekeeping still terrorists year",
+  "400s expects lifting made removed restrictions russian sanctions start turkey",
+  "2042 banning bill chinese least sales signs trump until"
  ]
 }
