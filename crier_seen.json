@@ -1,8 +1,5 @@
 {
  "ids": [
-  "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo#0",
-  "CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3",
-  "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
   "https://www.bbc.co.uk/news/articles/c8zx9325q13eo#0",
   "CBMiqAFBVV95cUxQVU1xY1FpeG03SjZiWE9KanhoelZMem5yVklidEFCOGUzTndHN2ZsdFJ2alcwU1BiVmVVdEFiWERhcUhlbWM0ZWQyU21Xc2JOdGxXTFZsUFk0RlhMVTl5ZFFpVE9lUFlpM0dnUXF5UGxRM3cyR2xiSWlqdjhHRnF0N2tFMWZ6WXAyeHJGQVJ4azkzRzZVenZiWHYwRlJqc0VFakxhLUktYzI",
   "CBMiqAFBVV95cUxNVklCTHM2VmN4YS0xLUMySXpnZDFtNUd3Zm0xLU1WTVRKbzhRbjhLUVFKUm9GdHhzM2pwdm82X3p3bUFjLXo1ck1hZE1mMkJOSFlXLWdRaGd6aFU1czlaby1PT0pOWWJLRnZMRGhEdzc1TFV1SHhVMEp4WTZaNk9NLVFuU1ExSlZuRllkOHdJZHJqLWZsaElCVExHSUhGSDV3aXZrQ1doNUg",
@@ -799,27 +796,12 @@
   "https://www.foxnews.com/world/peacekeeping-mission-ends-new-years-eve-terrorists-still-armed-half-century-later",
   "CBMi1AFBVV95cUxNQ3pzcnhVYWh0QWFrMkd1eURKUk9qdFNiSVBCekpCN3FrRURQZWVuZXZadHJYbFpZWllBamNYWTl1eFFCWk5vWWkweDBjMXkwSjJPeGRnZzBYTENleDJkNXFkLURjVGNKTW5BLVZMTUh4cy0xRjRvMlBaLUtkbEFGcEx5eWtRZUlSMDNTdGJkVWpLTDZ0VmhNTkxsY0FlYnJVdm1JNk9JYThIUlFraEpHLVo3bUVfV01SbkpuNVZRNjNzUzNwUDJWQ0l6dDE5anJtRnJ0aA",
   "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-  "https://www.npr.org/2026/12/30/nx-s1-6081743/a-tiny-shrew-a-spotted-cat-and-2026s-other-animal-discoveries"
+  "https://www.npr.org/2026/12/30/nx-s1-6081743/a-tiny-shrew-a-spotted-cat-and-2026s-other-animal-discoveries",
+  "https://www.washingtonexaminer.com/?p=4848966",
+  "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+  "https://www.washingtonexaminer.com/?p=4848784"
  ],
  "posts": [
-  {
-   "fp": "anger blast death grief india mine mount rises toll",
-   "title": "Grief and anger mount as death toll rises to 50 in India mine blast",
-   "source": "Reuters",
-   "at": "2026-12-19T15:09:21.873667+00:00"
-  },
-  {
-   "fp": "children death including italy migrant rises shipwreck toll",
-   "title": "Death toll in migrant shipwreck off Italy rises to 19, including 9 children",
-   "source": "AP",
-   "at": "2026-12-19T15:09:23.626765+00:00"
-  },
-  {
-   "fp": "behind essay hollywood multiverse obsession physics quantum real",
-   "title": "Essay | The Real Quantum Physics Behind Hollywood\u2019s Multiverse Obsession",
-   "source": "WSJ",
-   "at": "2026-12-19T15:44:35.764311+00:00"
-  },
   {
    "fp": "california changing coastal employees gobbling jacking just market prices properties spacex totally wealthy",
    "title": "Wealthy SpaceX employees gobbling up California coastal properties and jacking up prices: \u2018They\u2019re totally just changing the market\u2019",
@@ -3201,12 +3183,27 @@
    "title": "A tiny shrew, a spotted cat and 2026's other animal discoveries",
    "source": "NPR News",
    "at": "2026-12-31T18:33:00.733368+00:00"
+  },
+  {
+   "fp": "cyberattacks declares emergency escalating spanberger state virginia",
+   "title": "Spanberger declares state of emergency due to escalating cyberattacks in Virginia",
+   "source": "Washington Examiner",
+   "at": "2026-12-31T18:50:34.631301+00:00"
+  },
+  {
+   "fp": "arrested attack authorities base cuban dissident havana release shortly",
+   "title": "Cuban authorities release dissident arrested shortly after US attack on Havana base",
+   "source": "Guardian World",
+   "at": "2026-12-31T18:50:36.359428+00:00"
+  },
+  {
+   "fp": "airstrikes ceasefire commences exchange holiday prisoners russia second ukraine",
+   "title": "Ukraine and Russia exchange prisoners and airstrikes as second holiday ceasefire commences",
+   "source": "Washington Examiner",
+   "at": "2026-12-31T18:50:38.230076+00:00"
   }
  ],
  "titles": [
-  "anger blast death grief india mine mount rises toll",
-  "children death including italy migrant rises shipwreck toll",
-  "behind essay hollywood multiverse obsession physics quantum real",
   "california changing coastal employees gobbling jacking just market prices properties spacex totally wealthy",
   "exclusive iran lawmaker probe senate senior took trump",
   "adjournment college fisa live past pending planned protect senate sports updates works",
@@ -3603,6 +3600,9 @@
   "armed century ends half later mission peacekeeping still terrorists year",
   "400s expects lifting made removed restrictions russian sanctions start turkey",
   "2042 banning bill chinese least sales signs trump until",
-  "2026 animal discoveries other shrew spotted tiny"
+  "2026 animal discoveries other shrew spotted tiny",
+  "cyberattacks declares emergency escalating spanberger state virginia",
+  "arrested attack authorities base cuban dissident havana release shortly",
+  "airstrikes ceasefire commences exchange holiday prisoners russia second ukraine"
  ]
 }
