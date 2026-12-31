@@ -1635,8 +1635,17 @@
    "message_id": "1587976117183189055",
    "event": "Winter Storm Warning",
    "area": "Sheep Range; Spring Mountains-Red Rock Canyon",
-   "expired": false,
+   "expired": true,
    "posted_at": "2026-12-30T23:30:09+00:00",
+   "expired_at": "2026-12-31T11:52:30+00:00"
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.5d1d942e08d37cc9669d81c915ea909d6aa3e506.004.1",
+   "message_id": "1588162926143864936",
+   "event": "Winter Storm Warning",
+   "area": "Sheep Range; Spring Mountains-Red Rock Canyon",
+   "expired": false,
+   "posted_at": "2026-12-31T11:52:28+00:00",
    "expired_at": null
   }
  ]
