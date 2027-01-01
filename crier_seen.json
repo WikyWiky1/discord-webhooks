@@ -1,8 +1,5 @@
 {
  "ids": [
-  "CBMivwFBVV95cUxOc01faEdCeVotOURaQmNwRDZfYno0Y095b2NETm12WmFaRDRnMmZhSzdEVlU1OWN4WUVCMmNPdDl3ZEk4WEFrdFZxWWZaMWdsNE5LVWhaSkVoV1Jkb05DVlk1RlctYkVxYTdZY1VjSkpFc3JLNXJyOEtKaUV6MjRuaTRJYS1ueGU0eXAwZzJEaXBENkV2TzVUcXM0RTlUb3FBVnlhWDB4cUJNMXcyLW93Si1NWHJaRC1yVmNEaTBJUQ",
-  "CBMimgFBVV95cUxQbmdkUm1rRkkzT2NSU2V2VGJBdTJwcDVkd3ZjSFZxclY1dzlmWFFkbncxV2VuOVVXV0VSVmxMcURrTEFzUkRIaS1Pci01NVZLa21FdEZzUzZza05jSGtDWnVBc1lwM2UyeUZoejV1bkFtcDJRM2F1ajBveElyclZxbGdvdXBFNktuV0MtN0tKc0d1Sm9YVjhYMHNR",
-  "CBMilwFBVV95cUxPY2Z3M2dMZkUtakFjQjFrcUtjTTFjeVdLV3pRVVo5ajNZWlpibUNtUFg2NU4wT2FpQjV2b2R2Q0lLR3dvOVdJVmtySEY2WE9ZaVFjWVhEZ3N0NTljelphell3ZjNndXVDeDBBYzg1YkZ3aXdna1ZPT2gtaVotU3RGR0VmbENsbllvOG5nOVRJWkRvR1JGMWdv",
   "https://thehill.com/?p=6260059",
   "CBMirAFBVV95cUxQOTZjZ2dyV0RDWmI2bmFEak5ZX0dxTjJYTmFFalRwaVpNVU1SRkNncXBDUTZBLVFqdFN3ZWFVVEVJYk1RazItRFRiV3NCV3RsRlowY0JuMTMyMUlYMUQyZ3p0Rk5BMkx6SEFnNTBXMDB5VnlQZDF3TjJSU0FjbTFXbXdwTjQyY09yZ2tGUTVyUENHRGh4blotQXFxNFpiVHR1c2pudjIxRHluYjBV",
   "CBMiiwFBVV95cUxOSkRTUVVycHNyX2JzRDdyZExjem1neTFubEZndi1EUEV1T2RveVk1alByNDIwMTRDV1RSSUdsams2WDV5OEJhYUNmZE1mMTg2aG03ckRveXFMcGVlSDBUTUxPUEFwOFRqMk9HYVJuQUJBZ01IZDFSQU55U0hjdmJBalVRbDNkdUNmWEp3",
@@ -799,27 +796,12 @@
   "https://nypost.com/?post_type=article&p=42989779",
   "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
   "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
-  "https://nypost.com/?post_type=article&p=42996997"
+  "https://nypost.com/?post_type=article&p=42996997",
+  "https://www.bbc.co.uk/news/articles/cxr556j571y1o#0",
+  "CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4",
+  "CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw"
  ],
  "posts": [
-  {
-   "fp": "beyond booker christmas congress judicial keep nominee stand trump until working",
-   "title": "Booker\u2019s stand on Trump judicial nominee could keep Congress working until Christmas or beyond",
-   "source": "The Hill",
-   "at": "2026-12-19T20:55:17.771652+00:00"
-  },
-  {
-   "fp": "congress prot ready roger stone",
-   "title": "He\u2019s a Roger Stone Prot\u00e9g\u00e9\u2014and Congress Isn\u2019t Ready for Him",
-   "source": "WSJ",
-   "at": "2026-12-19T20:55:19.708957+00:00"
-  },
-  {
-   "fp": "attack church deadly execute jordan media state three",
-   "title": "Jordan to execute three men over deadly church attack, state media says",
-   "source": "Reuters World",
-   "at": "2026-12-19T22:13:00.615466+00:00"
-  },
   {
    "fp": "across california deadly hospitalized killed nearly sickness surges",
    "title": "Deadly sickness surges across California as nearly 500 killed, 18K hospitalized",
@@ -3201,12 +3183,27 @@
    "title": "Storm chaos sparks dramatic California rescues as crews evacuate families and airlift stranded man",
    "source": "New York Post",
    "at": "2027-01-01T05:33:41.234916+00:00"
+  },
+  {
+   "fp": "auto canada escalation raises tariffs trade trump",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "source": "BBC World",
+   "at": "2027-01-01T05:37:22.970252+00:00"
+  },
+  {
+   "fp": "autos canadian intensifying raises tariff trade",
+   "title": "US raises tariff on Canadian autos, intensifying trade war",
+   "source": "Reuters",
+   "at": "2027-01-01T05:37:24.686951+00:00"
+  },
+  {
+   "fp": "autos boosts canada latest move protectionist tariff trump",
+   "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+   "source": "AP",
+   "at": "2027-01-01T05:37:26.375542+00:00"
   }
  ],
  "titles": [
-  "beyond booker christmas congress judicial keep nominee stand trump until working",
-  "congress prot ready roger stone",
-  "attack church deadly execute jordan media state three",
   "across california deadly hospitalized killed nearly sickness surges",
   "deadly ecuador flooding heavy missing rains searches turbocharged unleash",
   "ahead breaks change eisenkot gadi iran israel netanyahu regime summit trump",
@@ -3603,6 +3600,9 @@
   "attack food freezer glamorous hacker millions russian spoiled supermarket wanted",
   "1968 bell boys dies killed mary",
   "attack chemist customer cyber data down shuts stolen warehouse website",
-  "airlift california chaos crews dramatic evacuate families rescues sparks storm stranded"
+  "airlift california chaos crews dramatic evacuate families rescues sparks storm stranded",
+  "auto canada escalation raises tariffs trade trump",
+  "autos canadian intensifying raises tariff trade",
+  "autos boosts canada latest move protectionist tariff trump"
  ]
 }
