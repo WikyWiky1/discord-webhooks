@@ -1,12 +1,5 @@
 {
  "ids": [
-  "https://thehill.com/?p=6260059",
-  "CBMirAFBVV95cUxQOTZjZ2dyV0RDWmI2bmFEak5ZX0dxTjJYTmFFalRwaVpNVU1SRkNncXBDUTZBLVFqdFN3ZWFVVEVJYk1RazItRFRiV3NCV3RsRlowY0JuMTMyMUlYMUQyZ3p0Rk5BMkx6SEFnNTBXMDB5VnlQZDF3TjJSU0FjbTFXbXdwTjQyY09yZ2tGUTVyUENHRGh4blotQXFxNFpiVHR1c2pudjIxRHluYjBV",
-  "CBMiiwFBVV95cUxOSkRTUVVycHNyX2JzRDdyZExjem1neTFubEZndi1EUEV1T2RveVk1alByNDIwMTRDV1RSSUdsams2WDV5OEJhYUNmZE1mMTg2aG03ckRveXFMcGVlSDBUTUxPUEFwOFRqMk9HYVJuQUJBZ01IZDFSQU55U0hjdmJBalVRbDNkdUNmWEp3",
-  "CBMiugFBVV95cUxNOU1OU213cGJwWXdycFBsT1R6VXcwR0paX2Zza0J2c3Q1d2RxSVA5M2ptMWJidDlJNmlqTnRwQjZ6QjJpMGNwN0oxTm5aQ0VTWkZsMC0xaWN2X2QwWi1OQlFhNE9ycmI2dWluQWQxMkozNGFjZDBVZjczOFlhbzlMVlFXUEQ2Y1kzblhRUVpsblltX3l4RVdILTNEMl96Z1F2OTcxcWlSUHA4OUt3Q3laMlU1clBnaXRySGc",
-  "https://nypost.com/?post_type=article&p=42349174",
-  "CBMimgFBVV95cUxQRmYzYU9ZVFdYejBVRFVvcG9iLUppVnhWMmVIRERsSC1mRGd4OGwwa0pKZlVscVVFSDVsOUVpUXlrNjY1Z3ZLUHB3VlhrWDlxVFo4TGVETTNUYkp3YkRRYUNGQlFodEZCRTcteVZDdlNFem9wbGRLalhKYUhqUE9uQnRyZkJjVnZTM0JrVEs2OUpyYjFRd05xZUdB",
-  "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do#0",
   "CBMiYkFVX3lxTE5jSlF0QWV1WXVJMnlURzFqU3AwYUVScmpnTU1tUGI3Y3FvWU9TV3ByaG41YldHUE5qZFhXSEJVMkdMM1lzbmdiTWswQmVlV2hTRm5VTDVtR2NXdjJiREM2RUJn",
   "https://thehill.com/?p=6260781",
   "https://thehill.com/?p=6260691",
@@ -799,51 +792,16 @@
   "https://nypost.com/?post_type=article&p=42996997",
   "https://www.bbc.co.uk/news/articles/cxr556j571y1o#0",
   "CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4",
-  "CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw"
+  "CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw",
+  "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+  "https://nypost.com/?post_type=article&p=42998740",
+  "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+  "CBMirwFBVV95cUxQeU1tS05pQlNqTTB4UExicmVYYURxTlN6WFJBV19Ib1UtdGpQNzU4dFcyVHZNc0tiM19LTnZ3cnZXRzZ4b09yY3dkZ0FINk1YYk1zVjRQZGZ0TDM0dGdzSURNSDBOOFJpaG1VcndzNlhFa3ZIMkw4b2dMNjRmY0RpX1ZJN3hsaDhpNXp6N0RRMkw1SnY4N3RxbGZhSnNMeWFmYlNzX0NOcFJEWGlmV0M0",
+  "CBMiswFBVV95cUxPYWU2TFNHbGR4VjkxNU9JcXdyaXJtSjhXQXduQmZBcDJ6RDJhblh6akxyVW5iVlNKYXpwM2N4T2NzNnRvUUNKckVjZ3h4Sm1hcEpac1BsTUM2ZldVdkItaGYxRlA0SklFaDRUS0tZRktpWHotMTZiQVNtOG9scjliZ1V6NEIxckR3Qnl1SFNkVHdMRjhSandEWkxGTllPb2Uta0N4U2FCUTQ3UXREZjRONUNwNA",
+  "CBMitAFBVV95cUxOV0FyUjVvbjdjV1NsMUNYNkFfQ2Y0V0VBM1BqNjJNeGhGYVVsb29BQzFsamV2NlI2NllBU0xHY2psMjNhMlpTTDBOSGFSdE03S1NPSWwxX3dqZlp5ZDNkVzRwWUhyTTI1M2M0aHNPREc5OUkwX1BtYTZCYjE5Umw4MEVlaUEzazRpRExqTDJYYWlTMFJucnV0WWUxQllrTEVzV0ZjSmJQUjVBRnpFUU5WWjJmMzc",
+  "CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA"
  ],
  "posts": [
-  {
-   "fp": "across california deadly hospitalized killed nearly sickness surges",
-   "title": "Deadly sickness surges across California as nearly 500 killed, 18K hospitalized",
-   "source": "New York Post",
-   "at": "2026-12-19T22:13:02.327061+00:00"
-  },
-  {
-   "fp": "deadly ecuador flooding heavy missing rains searches turbocharged unleash",
-   "title": "Ecuador searches for the missing after heavy rains turbocharged by El Ni\u00f1o unleash deadly flooding",
-   "source": "AP",
-   "at": "2026-12-19T22:13:04.042950+00:00"
-  },
-  {
-   "fp": "ahead breaks change eisenkot gadi iran israel netanyahu regime summit trump",
-   "title": "Israel\u2019s new PM Gadi Eisenkot breaks with Netanyahu on Iran regime change ahead of Trump summit",
-   "source": "New York Post",
-   "at": "2026-12-19T23:44:01.584147+00:00"
-  },
-  {
-   "fp": "capital consulting financials group journal street vccg wall",
-   "title": "V Capital Consulting Group (VCCG) Financials - The Wall Street Journal",
-   "source": "WSJ",
-   "at": "2026-12-19T23:44:03.440174+00:00"
-  },
-  {
-   "fp": "attorney blasts crash data family flight killed recorder rules",
-   "title": "Attorney for family killed in Fla. jet crash blasts FAA flight data recorder rules",
-   "source": "New York Post",
-   "at": "2026-12-20T01:01:20.131426+00:00"
-  },
-  {
-   "fp": "coast dead humpback island long shocking sighting washes whale",
-   "title": "Dead humpback whale washes up off Long Island coast in shocking sighting",
-   "source": "New York Post",
-   "at": "2026-12-20T01:01:22.037005+00:00"
-  },
-  {
-   "fp": "behind blasts deadly explosives factory intelligence russian serbian spies",
-   "title": "Russian spies behind deadly Serbian explosives factory blasts: US intelligence",
-   "source": "New York Post",
-   "at": "2026-12-20T01:01:23.791714+00:00"
-  },
   {
    "fp": "attack beaten brutally good heartthrob identified random rushed samaritan tourist weho",
    "title": "TV heartthrob identified as good Samaritan who rushed to aid tourist brutally beaten in random WeHo attack",
@@ -3201,16 +3159,51 @@
    "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
    "source": "AP",
    "at": "2027-01-01T05:37:26.375542+00:00"
+  },
+  {
+   "fp": "ceasefire killing people russia ukraine violated year",
+   "title": "Russia violated New Year ceasefire killing six people, says Ukraine",
+   "source": "Guardian World",
+   "at": "2027-01-01T13:55:23.841734+00:00"
+  },
+  {
+   "fp": "accident arrested blames boat brazilian diogenes driver killed nanny others soccer star three wife",
+   "title": "Arrested boat driver blames wife, nanny for accident that killed Brazilian soccer star Diogenes and three others",
+   "source": "New York Post",
+   "at": "2027-01-01T13:55:25.534076+00:00"
+  },
+  {
+   "fp": "built government nuclear plant signoff south wales without",
+   "title": "Nuclear plant could be built in south Wales without UK government signoff",
+   "source": "Guardian World",
+   "at": "2027-01-01T13:55:27.311361+00:00"
+  },
+  {
+   "fp": "attack cyber freezers linked russian supermarket woman",
+   "title": "Russian woman linked to cyber attack on supermarket freezers",
+   "source": "Telegraph",
+   "at": "2027-01-01T13:55:29.039950+00:00"
+  },
+  {
+   "fp": "dead devastating fire gather remember swiss victims year",
+   "title": "Victims of devastating Swiss bar fire gather to remember dead, one year on",
+   "source": "Reuters",
+   "at": "2027-01-01T13:55:30.746125+00:00"
+  },
+  {
+   "fp": "attacks christians deadly mozambique pope protect urges",
+   "title": "Pope Leo urges Mozambique to protect Christians after deadly attacks",
+   "source": "Reuters",
+   "at": "2027-01-01T13:55:32.420117+00:00"
+  },
+  {
+   "fp": "israeli kill mideast news other palestinians strikes",
+   "title": "Israeli strikes kill 14 Palestinians, and other Mideast news",
+   "source": "AP",
+   "at": "2027-01-01T13:55:34.078496+00:00"
   }
  ],
  "titles": [
-  "across california deadly hospitalized killed nearly sickness surges",
-  "deadly ecuador flooding heavy missing rains searches turbocharged unleash",
-  "ahead breaks change eisenkot gadi iran israel netanyahu regime summit trump",
-  "capital consulting financials group journal street vccg wall",
-  "attorney blasts crash data family flight killed recorder rules",
-  "coast dead humpback island long shocking sighting washes whale",
-  "behind blasts deadly explosives factory intelligence russian serbian spies",
   "attack beaten brutally good heartthrob identified random rushed samaritan tourist weho",
   "cheating dead exam found results sparked stunning suspicions then",
   "cyberattacks fingerprints offices state unemployment widespread",
@@ -3603,6 +3596,13 @@
   "airlift california chaos crews dramatic evacuate families rescues sparks storm stranded",
   "auto canada escalation raises tariffs trade trump",
   "autos canadian intensifying raises tariff trade",
-  "autos boosts canada latest move protectionist tariff trump"
+  "autos boosts canada latest move protectionist tariff trump",
+  "ceasefire killing people russia ukraine violated year",
+  "accident arrested blames boat brazilian diogenes driver killed nanny others soccer star three wife",
+  "built government nuclear plant signoff south wales without",
+  "attack cyber freezers linked russian supermarket woman",
+  "dead devastating fire gather remember swiss victims year",
+  "attacks christians deadly mozambique pope protect urges",
+  "israeli kill mideast news other palestinians strikes"
  ]
 }
