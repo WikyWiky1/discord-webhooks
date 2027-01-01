@@ -1,6 +1,5 @@
 {
  "ids": [
-  "https://thehill.com/?p=6260781",
   "https://thehill.com/?p=6260691",
   "CBMifEFVX3lxTE4teFBwdjFzQUxCeGRaS1ZBZE1CTWtVNXpleFl5dF9zLWo5cTZzQWZJVG5HNER6NDM3ZjNhTW1jMjhReXRlN3NDelpuX0tvSGRiWHFtYzRiQjQ2UHhydm9OWDJzZ0l2MnUzdDh4OVJrTmxZak1NRU90UHhtMHg",
   "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
@@ -799,15 +798,10 @@
   "CBMiswFBVV95cUxPYWU2TFNHbGR4VjkxNU9JcXdyaXJtSjhXQXduQmZBcDJ6RDJhblh6akxyVW5iVlNKYXpwM2N4T2NzNnRvUUNKckVjZ3h4Sm1hcEpac1BsTUM2ZldVdkItaGYxRlA0SklFaDRUS0tZRktpWHotMTZiQVNtOG9scjliZ1V6NEIxckR3Qnl1SFNkVHdMRjhSandEWkxGTllPb2Uta0N4U2FCUTQ3UXREZjRONUNwNA",
   "CBMitAFBVV95cUxOV0FyUjVvbjdjV1NsMUNYNkFfQ2Y0V0VBM1BqNjJNeGhGYVVsb29BQzFsamV2NlI2NllBU0xHY2psMjNhMlpTTDBOSGFSdE03S1NPSWwxX3dqZlp5ZDNkVzRwWUhyTTI1M2M0aHNPREc5OUkwX1BtYTZCYjE5Umw4MEVlaUEzazRpRExqTDJYYWlTMFJucnV0WWUxQllrTEVzV0ZjSmJQUjVBRnpFUU5WWjJmMzc",
   "CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA",
-  "CBMilAFBVV95cUxPNDJZdko3QXZ5YnNLWjczRloxZWJ2YlAtYTdUc3ZpdDJ5c1pjZVV0Z0xtT2dkelFuQm1pMEMxN2tUTHAzNGYxVXZRMnMwYnEtVGV3TlpWdnRfaS1CMlQ0UVladnJTdl9HdHRhME15VmprV2stN2tWZ2xLSThEYkp3T09MVDgxYlpIOFNsUGwyTmRvcjdK"
+  "CBMilAFBVV95cUxPNDJZdko3QXZ5YnNLWjczRloxZWJ2YlAtYTdUc3ZpdDJ5c1pjZVV0Z0xtT2dkelFuQm1pMEMxN2tUTHAzNGYxVXZRMnMwYnEtVGV3TlpWdnRfaS1CMlQ0UVladnJTdl9HdHRhME15VmprV2stN2tWZ2xLSThEYkp3T09MVDgxYlpIOFNsUGwyTmRvcjdK",
+  "CBMisgFBVV95cUxPYlAyczI1YzRJWUxseV9xdkt0VnlJX2I2cDhHNDlqc0hIZ0lzeTNEQU85ZjlNdGVpRWZZWTdaZWZfRFNtZ25iVkRuNThSZzlacFpheGJ2YkY5Wm1wNFFOLVlLZFlCWHlISmZMV05rdXA2Ni03SnV1X1QwcWJWbkhaT2psNUZvX3pPTHAyS1ptZk9xWDI4S2dvVEVBcVlibGNyakk0THpQUm1wcHdkWlh3NnZB"
  ],
  "posts": [
-  {
-   "fp": "cheating dead exam found results sparked stunning suspicions then",
-   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-   "source": "BBC World",
-   "at": "2026-12-20T01:01:27.268894+00:00"
-  },
   {
    "fp": "cyberattacks fingerprints offices state unemployment widespread",
    "title": "Widespread Cyberattacks With AI Fingerprints Hit State Unemployment Offices",
@@ -3201,10 +3195,15 @@
    "title": "Newly elected Democrats face pressure to deliver in Congress \u2014 once they find apartments",
    "source": "AP",
    "at": "2027-01-01T14:35:06.704345+00:00"
+  },
+  {
+   "fp": "china chipmaking curbs exclusive foreign gear loom records reliant show",
+   "title": "EXCLUSIVE: China reliant on foreign chipmaking gear as US curbs loom, records show",
+   "source": "Reuters",
+   "at": "2027-01-01T18:46:39.757029+00:00"
   }
  ],
  "titles": [
-  "cheating dead exam found results sparked stunning suspicions then",
   "cyberattacks fingerprints offices state unemployment widespread",
   "aios historical journal prices street tech wall",
   "blows congress date exit holiday override past preview rattles shows sunday trump veto",
@@ -3603,6 +3602,7 @@
   "dead devastating fire gather remember swiss victims year",
   "attacks christians deadly mozambique pope protect urges",
   "israeli kill mideast news other palestinians strikes",
-  "apartments congress deliver democrats elected face find newly once pressure"
+  "apartments congress deliver democrats elected face find newly once pressure",
+  "china chipmaking curbs exclusive foreign gear loom records reliant show"
  ]
 }
