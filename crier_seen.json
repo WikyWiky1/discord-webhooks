@@ -1,7 +1,5 @@
 {
  "ids": [
-  "https://nypost.com/?post_type=article&p=42393630",
-  "https://nypost.com/?post_type=article&p=42390726",
   "https://nypost.com/?post_type=article&p=42393194",
   "https://nypost.com/?post_type=article&p=42391903",
   "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
@@ -799,21 +797,11 @@
   "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
   "CBMi0AFBVV95cUxNQm9DQUt2cXpNd01HcUlTcXJWS3pOQWtEMW81OTAyT01yUDc5M2pXSXRyQkhra1VWMFgtYUxpS3p6dTZSNFgwZW9NSTNoQWg4S3c5MVFOYUcwa1VyZFBHR3NtbnFhTGtqTzkwcjlBNFRWbzM3YXM5bGhrSGVtWnh1Y00xSURPd1RRMEFyRUE2d2NCZHYwaDRjb244dU4zcVRlUG92VWlzVVVLTEVZU2F3am8xczRudlByUjJFLWNYR1RGY05sdk56a2QxVGJXOVFv",
   "CBMiZkFVX3lxTFBLcEdWM0JUV3B2anZYcHM1WGptREVwaXpKOWZYSlZWd3ZsS1IybW1ld1hOWHRLUHZOcEs5X2J3dzBSNVJUVTZzSEJxZ0s4NG1Dc1RJMU5SejdvRGpCVE1Dd3V2NjJvUQ",
-  "CBMidEFVX3lxTFBWSXhmZDF2cHo0QTAzeVNLRnd6S2NaQnV6UDdPWEZzbmVuZXdNcF9KMEw1RFp2dUJEZmhzc1BSMnBlRThGdjYxS1JodkRnQVZjT0t2cC1mM1R4NlR0aHA1MDdIcWliMi0xOXV3bTJWX0UxNktx"
+  "CBMidEFVX3lxTFBWSXhmZDF2cHo0QTAzeVNLRnd6S2NaQnV6UDdPWEZzbmVuZXdNcF9KMEw1RFp2dUJEZmhzc1BSMnBlRThGdjYxS1JodkRnQVZjT0t2cC1mM1R4NlR0aHA1MDdIcWliMi0xOXV3bTJWX0UxNktx",
+  "https://www.washingtonexaminer.com/?p=4841045",
+  "CBMiqwFBVV95cUxPcDdvQjY5T2FEZHZmNmZCVUVFRlE5bjFmenZTcWRrLTFyRHpJbFl3TnVqaHk4bVVxQ0VEN2FhSVUxelBvUGhmaUNEVl85Q1NXcXBnYWFrYVNvRXJnVzBfaGdTdjM1WVhxUGM5SkhMaEdmRjdwcXVub2Nhang3Wm16SWZUSGh1TGdnWlRrTGRBc2tGdVYxOVo1M0lVUFhQOE9kTm0xQXhnczJ4U2s"
  ],
  "posts": [
-  {
-   "fp": "capital explosion iran killed near vehicle",
-   "title": "Two killed in vehicle explosion near Iran's capital",
-   "source": "Reuters",
-   "at": "2026-12-20T17:34:42.016619+00:00"
-  },
-  {
-   "fp": "address ceasefire christmas cuba holiday pope prisoner release ukraine welcomes",
-   "title": "Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address",
-   "source": "Fox News World",
-   "at": "2026-12-20T17:34:43.678164+00:00"
-  },
   {
    "fp": "four iran killed nationals pakistan",
    "title": "Pakistan says four nationals killed in Iran",
@@ -3201,11 +3189,21 @@
    "title": "Eyewitness footage captures smoke and explosion in northeastern Iran",
    "source": "Reuters World",
    "at": "2027-01-02T08:55:22.176760+00:00"
+  },
+  {
+   "fp": "blue midterm millennials rise senate wave",
+   "title": "Millennials on the rise in Senate after midterm blue wave",
+   "source": "Washington Examiner",
+   "at": "2027-01-02T13:06:38.489146+00:00"
+  },
+  {
+   "fp": "about bonanza capital intense street wall",
+   "title": "The Wall Street Capital Bonanza Is About to Get More Intense",
+   "source": "WSJ",
+   "at": "2027-01-02T13:06:40.300126+00:00"
   }
  ],
  "titles": [
-  "capital explosion iran killed near vehicle",
-  "address ceasefire christmas cuba holiday pope prisoner release ukraine welcomes",
   "four iran killed nationals pakistan",
   "bangladesh clash forces former hasina killed security supporters",
   "attack church convicted executes including jordan mideast news other",
@@ -3603,6 +3601,8 @@
   "attacks chance iran israel killed launch leader live supreme trump wave",
   "debris defence dubai injured interception killed media office",
   "announces attack eisenkot iran israel israeli joint",
-  "captures explosion eyewitness footage iran northeastern smoke"
+  "captures explosion eyewitness footage iran northeastern smoke",
+  "blue midterm millennials rise senate wave",
+  "about bonanza capital intense street wall"
  ]
 }
